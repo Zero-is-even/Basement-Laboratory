@@ -1,0 +1,13 @@
+{
+  "id": "smiles-renderer",
+  "name": "SMILES Renderer",
+  "version": "2.0.0",
+  "description": "Draws chemical structures from SMILES. Supports inline `$smiles=...` and fenced smiles blocks, and follows your site's colours.",
+  "author": "Claude",
+  "scripts": [
+    "assets/smiles-renderer.js"
+  ],
+  "styles": [
+    "styles/smiles-renderer.css"
+  ]
+}

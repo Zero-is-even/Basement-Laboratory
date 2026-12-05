@@ -19,6 +19,19 @@
         "src/plugins/home-graph/templates/homeGraphScript.njk",
         "src/plugins/home-graph/test/graph-data.node-test.mjs"
       ]
+    },
+    "smiles-renderer": {
+      "repo": "Zero-is-even/SMILES-renderer-plugin",
+      "installedVersion": "2.0.0",
+      "installedRef": "main",
+      "installedAt": "2026-12-05T15:19:33.585Z",
+      "enabled": true,
+      "files": [
+        "src/plugins/smiles-renderer/README.md",
+        "src/plugins/smiles-renderer/assets/smiles-renderer.js",
+        "src/plugins/smiles-renderer/garden-plugin.json",
+        "src/plugins/smiles-renderer/styles/smiles-renderer.css"
+      ]
     }
   }
 }
