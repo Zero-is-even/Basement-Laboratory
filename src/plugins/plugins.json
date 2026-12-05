@@ -77,6 +77,21 @@
         "src/plugins/toc-settings/templates/config.njk",
         "src/plugins/toc-settings/tests/browser.test.cjs"
       ]
+    },
+    "callout-studio": {
+      "repo": "Callout-Studio/digital-garden",
+      "installedVersion": "1.0.1",
+      "installedRef": "v1.0.1",
+      "installedAt": "2026-12-05T15:31:06.122Z",
+      "enabled": true,
+      "files": [
+        "src/plugins/callout-studio/LICENSE",
+        "src/plugins/callout-studio/README.md",
+        "src/plugins/callout-studio/garden-plugin.json",
+        "src/plugins/callout-studio/head.njk",
+        "src/plugins/callout-studio/index.js",
+        "src/plugins/callout-studio/screenshot.png"
+      ]
     }
   }
 }
