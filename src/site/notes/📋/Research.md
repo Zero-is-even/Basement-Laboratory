@@ -1,0 +1,14 @@
+---
+{"tags":["categories"],"dg-publish":true,"permalink":"//research/","dgPassFrontmatter":true,"ctime":"2026-08-03T21:26:44.000+03:30","mtime":"2026-11-29T17:22:03.000+03:30","dg-note-properties":{"tags":["categories"]}}
+---
+
+
+```base
+filters:
+  and:
+    - categories.contains(link("Research"))
+views:
+  - type: table
+    name: Table
+
+```
