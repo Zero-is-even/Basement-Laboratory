@@ -1,5 +1,5 @@
 ---
-{"dg-home":true,"dg-publish":true,"permalink":"/i-have-no-idea-what-i-m-doing/","tags":["gardenEntry"],"dgPassFrontmatter":true,"ctime":"2026-11-21T14:20:45.000+03:30","mtime":"2026-11-30T11:34:27.000+03:30","dg-note-properties":{}}
+{"dg-home":true,"dg-publish":true,"permalink":"/i-have-no-idea-what-i-m-doing/","tags":["gardenEntry"],"dgPassFrontmatter":true,"created":"2026-11-21T14:20:45.000+03:30","ctime":"2026-11-21T14:20:45.000+03:30","mtime":"2026-11-30T11:34:27.000+03:30","dg-note-properties":{}}
 ---
 
 

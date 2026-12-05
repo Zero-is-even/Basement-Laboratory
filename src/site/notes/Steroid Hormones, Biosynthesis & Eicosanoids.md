@@ -1,5 +1,5 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":16,"created":"2026-11-23","categories":["[[University notes]]"],"tags":["AI"],"dg-publish":true,"permalink":"/steroid-hormones-biosynthesis-and-eicosanoids/","dgPassFrontmatter":true,"ctime":"2026-11-23T11:39:24.000+03:30","mtime":"2026-12-05T11:52:01.000+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":16,"created":"2026-11-23","categories":["[[📋/University notes]]"],"tags":["AI"]}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":16,"created":"2026-11-23T11:39:24.000+03:30","categories":["[[University notes]]"],"tags":["AI"],"dg-publish":true,"permalink":"/steroid-hormones-biosynthesis-and-eicosanoids/","dgPassFrontmatter":true,"ctime":"2026-11-23T11:39:24.000+03:30","mtime":"2026-12-05T18:36:51.152+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":16,"created":"2026-11-23","categories":["[[📋/University notes]]"],"tags":["AI"]}}
 ---
 
 ## **SECTION 1: STEROID NOMENCLATURE - CRITICAL RULES**
@@ -89,7 +89,7 @@ The order you write functional groups is determined by which functional group NA
 - Pregnan nucleus (C₂₁)
 - **Double bond between C-5 and C-6** (Δ⁵)
 - **Hydroxyl group at C-3** (β-configuration)
-- **Ketone at C-20** (hence "enolone" = one + ene)
+- **Ketone at C-20** (hence "enolone" = ene + ol + one)
 
 **Where it happens:** 
 - Mitochondria of steroid-producing cells
@@ -108,16 +108,8 @@ The order you write functional groups is determined by which functional group NA
 
 **Pregnenolone → Progesterone Requires TWO Enzymatic Steps (Both steps are done by the same enzyme):**
 
-**Step 1: Isomerase**
-- **Function:** Moves the double bond
-- **Moves from:** Δ⁵ (between C-5 and C-6)
-- **Moves to:** Δ⁴ (between C-4 and C-5)
-- **Result after Step 1:** double bonds shifting
-
-**Step 2: Dehydrogenase**
-- **Function:** Changes C-3 hydroxyl to ketone
-- **Converts:** -OH (hydroxyl) → C=O (ketone)
-- **Result after Step 2:** **PROGESTERONE**
+- Step 1 (dehydrogenase activity): 3β-OH is oxidized to a 3-ketone, double bond stays at Δ⁵ → intermediate is 5-pregnene-3,20-dione
+- Step 2 (isomerase activity): Δ⁵ double bond shifts to Δ⁴ → final product is progesterone (Δ⁴-pregnene-3,20-dione)
 
 	These by a single bifunctional enzyme that does both jobs simultaneously => 3β-HSD (3β-hydroxysteroid dehydrogenase/isomerase) 
 
@@ -244,7 +236,6 @@ The order you write functional groups is determined by which functional group NA
 
 **Testosterone Nomenclature:**
 - **Systematic:** 17β-hydroxyandroster-4-en-3-one
-- Alternative: Androster-4-ene-3,17-dione (old naming)
 - Common: Testosterone
 
 **Biological Role:**
@@ -355,7 +346,7 @@ The order you write functional groups is determined by which functional group NA
 - Increases blood volume → increases blood pressure
 
 **Comparison with ADH (Antidiuretic Hormone):**
-- **ADH:** Made in posterior pituitary
+- **ADH:** synthesized in the hypothalamus (supraoptic/paraventricular nuclei), only released from the posterior pituitary.
 - ==**Function:** Increases water reabsorption (not ions)==
 - **Result:** Also increases blood pressure but through different mechanism
 - **Both can contribute to hypertension if elevated**
@@ -467,7 +458,7 @@ The order you write functional groups is determined by which functional group NA
 
 **Biological Function of Thromboxane:**
 - When blood vessel is injured → bleeding occurs
-- Endothelial cells produce thromboxane
+- Pallets produce thromboxane
 - TXA₂ recruits platelets to injury site
 - Platelets aggregate and cause clotting
 - Prevents excessive blood loss

@@ -1,5 +1,5 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":14,"created":"2026-11-22","categories":["[[University notes]]"],"tags":["AI"],"dg-publish":true,"permalink":"/sphingolipids-glycosphingolipids-gangliosides-and-steroids/","dgPassFrontmatter":true,"ctime":"2026-11-22T19:25:50.000+03:30","mtime":"2026-12-05T11:25:05.000+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":14,"created":"2026-11-22","categories":["[[📋/University notes]]"],"tags":["AI"]}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":14,"created":"2026-11-22T19:25:50.000+03:30","categories":["[[University notes]]"],"tags":["AI"],"dg-publish":true,"permalink":"/sphingolipids-glycosphingolipids-gangliosides-and-steroids/","dgPassFrontmatter":true,"ctime":"2026-11-22T19:25:50.000+03:30","mtime":"2026-12-05T11:25:05.000+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":14,"created":"2026-11-22","categories":["[[📋/University notes]]"],"tags":["AI"]}}
 ---
 
 

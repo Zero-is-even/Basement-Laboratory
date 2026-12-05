@@ -1,5 +1,5 @@
 ---
-{"categories":["[[People]]"],"birthday":null,"org":["[[University of Tehran]]"],"created":"2026-10-13","dg-publish":true,"permalink":"/dr-safarian/","dgPassFrontmatter":true,"ctime":"2026-10-13T11:40:42.771+03:30","mtime":"2026-11-26T11:34:14.000+03:30","dg-note-properties":{"categories":["[[📋/People]]"],"birthday":null,"org":["[[University of Tehran]]"],"created":"2026-10-13"}}
+{"categories":["[[People]]"],"birthday":null,"org":["[[University of Tehran]]"],"created":"2026-10-13T11:40:42.771+03:30","dg-publish":true,"permalink":"/dr-safarian/","dgPassFrontmatter":true,"ctime":"2026-10-13T11:40:42.771+03:30","mtime":"2026-11-26T11:34:14.000+03:30","dg-note-properties":{"categories":["[[📋/People]]"],"birthday":null,"org":["[[University of Tehran]]"],"created":"2026-10-13"}}
 ---
 
 source: "https://biology.ut.ac.ir/ssafarian"

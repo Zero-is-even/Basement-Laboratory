@@ -1,5 +1,5 @@
 ---
-{"created":"2026-08-03","tags":["0🌲"],"dg-publish":true,"permalink":"/social-life/","dgPassFrontmatter":true,"ctime":"2026-08-03T00:50:17.000+03:30","mtime":"2026-11-24T20:38:23.000+03:30","dg-note-properties":{"created":"2026-08-03","tags":["0🌲"]}}
+{"created":"2026-08-03T00:50:17.000+03:30","tags":["0🌲"],"dg-publish":true,"permalink":"/social-life/","dgPassFrontmatter":true,"ctime":"2026-08-03T00:50:17.000+03:30","mtime":"2026-11-24T20:38:23.000+03:30","dg-note-properties":{"created":"2026-08-03","tags":["0🌲"]}}
 ---
 
 I tend to think I love going out, seeing people, taking to them, making friends

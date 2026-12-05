@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/ai-summary-of-ergot-form-witchcraft-to-biotechnology/","dgPassFrontmatter":true,"ctime":"2026-11-24T21:20:09.000+03:30","mtime":"2026-11-26T11:34:15.000+03:30","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/ai-summary-of-ergot-form-witchcraft-to-biotechnology/","dgPassFrontmatter":true,"created":"2026-11-24T21:20:09.000+03:30","ctime":"2026-11-24T21:20:09.000+03:30","mtime":"2026-11-26T11:34:15.000+03:30","dg-note-properties":{}}
 ---
 
 Ergot: From Witchcraft to Biotechnology

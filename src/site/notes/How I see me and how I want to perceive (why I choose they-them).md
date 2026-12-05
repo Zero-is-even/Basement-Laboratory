@@ -1,5 +1,5 @@
 ---
-{"created":null,"tags":["0🌲"],"dg-publish":true,"permalink":"/how-i-see-me-and-how-i-want-to-perceive-why-i-choose-they-them/","dgPassFrontmatter":true,"ctime":"2026-07-12T16:49:20.000+03:30","mtime":"2026-11-26T11:34:14.000+03:30","dg-note-properties":{"created":null,"tags":["0🌲"]}}
+{"created":"2026-07-12T16:49:20.000+03:30","tags":["0🌲"],"dg-publish":true,"permalink":"/how-i-see-me-and-how-i-want-to-perceive-why-i-choose-they-them/","dgPassFrontmatter":true,"ctime":"2026-07-12T16:49:20.000+03:30","mtime":"2026-11-26T11:34:14.000+03:30","dg-note-properties":{"created":null,"tags":["0🌲"]}}
 ---
 
 I dont like the assumptions that come with she/her. I dont like people assuming what I like, how I act….. . It’s the same with he/him, but less, I have relatively more interests and things in line with how society think boys should be than girls 

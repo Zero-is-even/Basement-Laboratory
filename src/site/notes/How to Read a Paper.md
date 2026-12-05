@@ -1,5 +1,5 @@
 ---
-{"categories":["[[Research]]"],"credit":["[[S. Keshav]] ]]","[[David R. Cheriton]]","School of Computer Science, University of Waterloo"],"date":"2026-08-08","Scource":"[[How to Read a Paper.pdf]]","tags":["1🔁"],"dg-publish":true,"permalink":"/how-to-read-a-paper/","dgPassFrontmatter":true,"ctime":"2026-08-08T16:46:27.000+03:30","mtime":"2026-11-26T11:34:14.000+03:30","dg-note-properties":{"categories":["[[📋/Research]]"],"credit":["[[S. Keshav]] ]]","[[David R. Cheriton]]","School of Computer Science, University of Waterloo"],"date":"2026-08-08","Scource":"[[How to Read a Paper.pdf]]","tags":["1🔁"]}}
+{"categories":["[[Research]]"],"credit":["[[S. Keshav]] ]]","[[David R. Cheriton]]","School of Computer Science, University of Waterloo"],"date":"2026-08-08","Scource":"[[How to Read a Paper.pdf]]","tags":["1🔁"],"dg-publish":true,"permalink":"/how-to-read-a-paper/","dgPassFrontmatter":true,"created":"2026-08-08T16:46:27.000+03:30","ctime":"2026-08-08T16:46:27.000+03:30","mtime":"2026-11-26T11:34:14.000+03:30","dg-note-properties":{"categories":["[[📋/Research]]"],"credit":["[[S. Keshav]] ]]","[[David R. Cheriton]]","School of Computer Science, University of Waterloo"],"date":"2026-08-08","Scource":"[[How to Read a Paper.pdf]]","tags":["1🔁"]}}
 ---
 
 Reasons researcher would read a paper:

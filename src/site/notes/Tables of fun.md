@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/tables-of-fun/","dgPassFrontmatter":true,"ctime":"2026-10-13T10:18:14.532+03:30","mtime":"2026-11-26T11:34:14.000+03:30","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/tables-of-fun/","dgPassFrontmatter":true,"created":"2026-10-13T10:18:14.532+03:30","ctime":"2026-10-13T10:18:14.532+03:30","mtime":"2026-11-26T11:34:14.000+03:30","dg-note-properties":{}}
 ---
 
 Studying list: (table no.3)

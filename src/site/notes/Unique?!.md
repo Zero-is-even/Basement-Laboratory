@@ -1,5 +1,5 @@
 ---
-{"categories":["[[Quotes]]"],"attribution":[],"source":"Me","created":"2026-09-03","topics":[],"via":null,"dg-publish":true,"permalink":"/unique/","dgPassFrontmatter":true,"ctime":"2026-09-03T01:56:01.342+03:30","mtime":"2026-11-26T11:34:15.000+03:30","dg-note-properties":{"categories":["[[Quotes]]"],"attribution":[],"source":"Me","created":"2026-09-03","topics":[],"via":null}}
+{"categories":["[[Quotes]]"],"attribution":[],"source":"Me","created":"2026-09-03T01:56:01.342+03:30","topics":[],"via":null,"dg-publish":true,"permalink":"/unique/","dgPassFrontmatter":true,"ctime":"2026-09-03T01:56:01.342+03:30","mtime":"2026-11-26T11:34:15.000+03:30","dg-note-properties":{"categories":["[[Quotes]]"],"attribution":[],"source":"Me","created":"2026-09-03","topics":[],"via":null}}
 ---
 
 > Unique?! You're just a freak, don't try to trick yourself

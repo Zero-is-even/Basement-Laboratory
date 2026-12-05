@@ -1,5 +1,5 @@
 ---
-{"categories":["[[Research]]"],"field":["[[Microbiology]]","[[Ergot]]"],"dg-publish":true,"permalink":"/ergot-s-outbreak/","dgPassFrontmatter":true,"ctime":"2026-10-01T10:02:32.000+03:30","mtime":"2026-11-26T11:34:14.000+03:30","dg-note-properties":{"categories":["[[📋/Research]]"],"field":["[[Microbiology]]","[[Ergot]]"]}}
+{"categories":["[[Research]]"],"field":["[[Microbiology]]","[[Ergot]]"],"dg-publish":true,"permalink":"/ergot-s-outbreak/","dgPassFrontmatter":true,"created":"2026-10-01T10:02:32.000+03:30","ctime":"2026-10-01T10:02:32.000+03:30","mtime":"2026-11-26T11:34:14.000+03:30","dg-note-properties":{"categories":["[[📋/Research]]"],"field":["[[Microbiology]]","[[Ergot]]"]}}
 ---
 
 ## How it Happens

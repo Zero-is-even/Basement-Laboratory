@@ -1,5 +1,5 @@
 ---
-{"Course":"[[Microbiology]]","Subject":["[[Microbiology]]"],"Professor":null,"Session/s":null,"created":null,"categories":["[[University]]","[[Projects]]"],"dg-publish":true,"permalink":"/ergot-fungi-presentation/","dgPassFrontmatter":true,"ctime":"2026-09-29T12:58:04.000+03:30","mtime":"2026-11-26T11:34:14.000+03:30","dg-note-properties":{"Course":"[[Microbiology]]","Subject":["[[Microbiology]]"],"Professor":null,"Session/s":null,"created":null,"categories":["[[📋/University]]","[[📋/Projects]]"]}}
+{"Course":"[[Microbiology]]","Subject":["[[Microbiology]]"],"Professor":null,"Session/s":null,"created":"2026-09-29T12:58:04.000+03:30","categories":["[[University]]","[[Projects]]"],"dg-publish":true,"permalink":"/ergot-fungi-presentation/","dgPassFrontmatter":true,"ctime":"2026-09-29T12:58:04.000+03:30","mtime":"2026-11-26T11:34:14.000+03:30","dg-note-properties":{"Course":"[[Microbiology]]","Subject":["[[Microbiology]]"],"Professor":null,"Session/s":null,"created":null,"categories":["[[📋/University]]","[[📋/Projects]]"]}}
 ---
 
 Research stage: ❇️

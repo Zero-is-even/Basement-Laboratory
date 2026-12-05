@@ -1,5 +1,5 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":17,"created":"2026-11-24","categories":["[[University notes]]"],"Studying":2,"dg-publish":true,"permalink":"/lipoprotein-transport-systems-and-eicosanoid-synthesis/","dgPassFrontmatter":true,"ctime":"2026-11-24T16:12:21.947+03:30","mtime":"2026-12-05T11:40:51.000+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":17,"created":"2026-11-24","categories":["[[📋/University notes]]"],"Studying":2}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":17,"created":"2026-11-24T16:12:21.947+03:30","categories":["[[University notes]]"],"Studying":2,"dg-publish":true,"tags":["AI"],"permalink":"/lipoprotein-transport-systems-and-eicosanoid-synthesis/","dgPassFrontmatter":true,"ctime":"2026-11-24T16:12:21.947+03:30","mtime":"2026-12-05T18:38:31.916+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":17,"created":"2026-11-24","categories":["[[📋/University notes]]"],"Studying":2,"tags":["AI"]}}
 ---
 
 ## Part 1: Lipoproteins — Structure, Density Classification, and Metabolic Pathways

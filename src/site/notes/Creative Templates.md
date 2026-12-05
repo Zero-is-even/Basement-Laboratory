@@ -1,5 +1,5 @@
 ---
-{"created":"2026-11-11","tags":["0🌲","1🔁"],"dg-publish":true,"permalink":"/creative-templates/","dgPassFrontmatter":true,"ctime":"2026-11-11T14:33:34.000+03:30","mtime":"2026-11-26T11:34:14.000+03:30","dg-note-properties":{"created":"2026-11-11","tags":["0🌲","1🔁"]}}
+{"created":"2026-11-11T14:33:34.000+03:30","tags":["0🌲","1🔁"],"dg-publish":true,"permalink":"/creative-templates/","dgPassFrontmatter":true,"ctime":"2026-11-11T14:33:34.000+03:30","mtime":"2026-11-26T11:34:14.000+03:30","dg-note-properties":{"created":"2026-11-11","tags":["0🌲","1🔁"]}}
 ---
 
 [Lab-Core Mood Board.pdf](/img/user/Lab-Core%20Mood%20Board.pdf)

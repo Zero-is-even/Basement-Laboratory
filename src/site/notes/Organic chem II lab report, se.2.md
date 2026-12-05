@@ -1,5 +1,5 @@
 ---
-{"share_link":"https://share.note.sx/28ql92ja#p1lS4itcpoE4lRy8bDy2hA","share_updated":"2026-11-07T21:39:53+03:30","dg-publish":true,"permalink":"/organic-chem-ii-lab-report-se-2/","dgPassFrontmatter":true,"ctime":"2026-11-07T21:14:22.000+03:30","mtime":"2026-11-26T11:34:14.000+03:30","dg-note-properties":{"share_link":"https://share.note.sx/28ql92ja#p1lS4itcpoE4lRy8bDy2hA","share_updated":"2026-11-07T21:39:53+03:30"}}
+{"share_link":"https://share.note.sx/28ql92ja#p1lS4itcpoE4lRy8bDy2hA","share_updated":"2026-11-07T21:39:53+03:30","dg-publish":true,"permalink":"/organic-chem-ii-lab-report-se-2/","dgPassFrontmatter":true,"created":"2026-11-07T21:14:22.000+03:30","ctime":"2026-11-07T21:14:22.000+03:30","mtime":"2026-11-26T11:34:14.000+03:30","dg-note-properties":{"share_link":"https://share.note.sx/28ql92ja#p1lS4itcpoE4lRy8bDy2hA","share_updated":"2026-11-07T21:39:53+03:30"}}
 ---
 
 

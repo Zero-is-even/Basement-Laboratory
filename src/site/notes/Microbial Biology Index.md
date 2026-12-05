@@ -1,5 +1,5 @@
 ---
-{"tags":["AI"],"aliases":["Index"],"Course":"[[Microbiology course]]","categories":["[[University]]"],"dg-publish":true,"permalink":"/microbial-biology-index/","dgPassFrontmatter":true,"ctime":"2026-11-28T20:00:42.000+03:30","mtime":"2026-11-28T20:39:28.000+03:30","dg-note-properties":{"tags":["AI"],"aliases":["Index"],"Course":"[[Microbiology course]]","categories":["[[📋/University]]"]}}
+{"tags":["AI"],"aliases":["Index"],"Course":"[[Microbiology course]]","categories":["[[University]]"],"dg-publish":true,"permalink":"/microbial-biology-index/","dgPassFrontmatter":true,"created":"2026-11-28T20:00:42.000+03:30","ctime":"2026-11-28T20:00:42.000+03:30","mtime":"2026-11-28T20:39:28.000+03:30","dg-note-properties":{"tags":["AI"],"aliases":["Index"],"Course":"[[Microbiology course]]","categories":["[[📋/University]]"]}}
 ---
 
 # Microbial Biology Index
