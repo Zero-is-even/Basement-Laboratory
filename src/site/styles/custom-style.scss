@@ -1,9 +1,9 @@
-    @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Lora:ital,wght@0,400;0,500;0,700;1,400&family=Special+Elite&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Lora:ital,wght@0,400;0,500;0,700;1,400&family=Special+Elite&display=swap');
 
 /* ==========================================================
    LAB-CORE — consolidated for Obsidian Digital Garden (Eleventy)
    Goes in: src/site/styles/custom-style.scss
-   Replaces v1-v11 from Forestry.md (final values only).
+   v12: body-level variable mapping, forced fonts/links, base cards
    ========================================================== */
 
 :root {
@@ -19,13 +19,6 @@
   --lc-head:'Cormorant Garamond', Georgia, serif;
   --lc-body:'Lora', Georgia, serif;
   --lc-type:'Special Elite', 'Courier New', monospace;
-
-  --background-primary:var(--lc-paper);
-  --background-secondary:var(--lc-paper-2);
-  --text-normal:var(--lc-ink);
-  --text-muted:var(--lc-ink-soft);
-  --text-accent:var(--lc-green);
-  --interactive-accent:var(--lc-green);
 }
 
 /* ---------- Night mode (follows system, or the site's theme toggle) ---------- */
@@ -53,6 +46,26 @@
   --lc-lines: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='3' height='3'%3E%3Crect width='3' height='1' fill='%23ffffff' fill-opacity='0.022'/%3E%3C/svg%3E");
 }
 
+/* ---------- Map the template's theme variables onto lab-core ----------
+   Set on :root AND body (and the theme classes) so the template's own
+   body-level values can't win. ---------- */
+:root, body, body.theme-dark, body.theme-light {
+  --background-primary:var(--lc-paper);
+  --background-primary-alt:var(--lc-paper-2);
+  --background-secondary:var(--lc-paper-2);
+  --background-secondary-alt:var(--lc-paper-2);
+  --background-modifier-border:var(--lc-rule);
+  --background-modifier-hover:var(--lc-glow);
+  --text-normal:var(--lc-ink);
+  --text-muted:var(--lc-ink-soft);
+  --text-faint:var(--lc-ink-soft);
+  --text-accent:var(--lc-green);
+  --link-color:var(--lc-green);
+  --link-color-hover:var(--lc-green);
+  --link-external-color:var(--lc-green);
+  --interactive-accent:var(--lc-green);
+}
+
 /* ---------- Page background: plain colour + tiny SVG tile (no banding, any length) ---------- */
 html {
   background-color: var(--lc-paper) !important;
@@ -66,7 +79,7 @@ body {
   background-color: transparent !important;
   background-image: none !important;
   color: var(--lc-ink) !important;
-  font-family: var(--lc-body);
+  font-family: var(--lc-body) !important;
   font-size: 18px;
   line-height: 1.8;
   min-height: 100vh;
@@ -97,7 +110,7 @@ aside, .sidebar, .filetree-sidebar, .toc, [class*="sidebar"], [class*="drawer"],
   border-color: var(--lc-rule) !important;
   position: relative;
   z-index: 5;
-  font-family: var(--lc-type);
+  font-family: var(--lc-type) !important;
   font-size: .85rem;
   line-height: 1.6;
 }
@@ -113,7 +126,7 @@ footer, footer *, [class*="powered"], [class*="badge"], [class*="theme-toggle"] 
 }
 
 /* ---------- Headings ---------- */
-h1, h2, h3, h4, h5, h6 { font-family:var(--lc-head); font-weight:700; line-height:1.2; color:var(--lc-ink); }
+h1, h2, h3, h4, h5, h6 { font-family:var(--lc-head) !important; font-weight:700; line-height:1.2; color:var(--lc-ink); }
 h1 {
   font-size:2.6em; display:block;
   color:var(--lc-green) !important;
@@ -128,19 +141,21 @@ h2 { font-size:1.9em; display:block; padding:0 0 .15em; color:var(--lc-ink) !imp
 h3 { font-size:1.45em; color:var(--lc-blue) !important; }
 h3::before { content:"§ "; color:var(--lc-green); }
 h4, h5, h6 {
-  font-family:var(--lc-type); font-weight:400; font-size:1em;
+  font-family:var(--lc-type) !important; font-weight:400; font-size:1em;
   text-transform:uppercase; letter-spacing:.1em; color:var(--lc-amber) !important;
 }
 h4::before { content:"▸ "; }
 
 /* ---------- Links ---------- */
-a, .internal-link {
-  color:var(--lc-green); text-decoration:none; font-weight:500;
+a, a.internal-link, .internal-link {
+  color:var(--lc-green) !important; text-decoration:none; font-weight:500;
   border-bottom:2px solid var(--lc-glow);
   transition:background .15s, color .15s;
 }
 a:hover, .internal-link:hover { background:var(--lc-green); color:var(--lc-paper) !important; }
-.internal-link.is-unresolved, .is-unresolved { color:var(--lc-red); border-bottom:2px dashed var(--lc-red); }
+a.is-unresolved, .internal-link.is-unresolved, .is-unresolved {
+  color:var(--lc-red) !important; border-bottom:2px dashed var(--lc-red);
+}
 
 /* ---------- Lists ---------- */
 ul { list-style:none; padding-left:1.4em; }
@@ -200,7 +215,7 @@ blockquote p { margin:.3em 0; }
 /* ---------- Tables (empty header bars hidden) ---------- */
 table {
   border-collapse:separate; border-spacing:0; width:100%; max-width:100%; box-sizing:border-box;
-  font-family:var(--lc-type); font-size:.85em; line-height:1.5;
+  font-family:var(--lc-type) !important; font-size:.85em; line-height:1.5;
   border:2px solid var(--lc-ink); border-radius:8px; overflow:hidden; margin:1.5em 0;
 }
 thead:not(:has(th:not(:empty))) { display:none; }
@@ -215,6 +230,16 @@ td:last-child { border-right:0; }
 tbody tr:first-child td { border-top:0; }
 tbody tr:nth-child(even) td { background:rgba(125,125,125,.07) !important; }
 tbody tr:hover td { background:var(--lc-glow) !important; }
+
+/* ---------- Base cards (University view) ----------
+   Class names are a best guess; adjust if the cards still look default. */
+[class*="cards-item"], [class*="bases-cards"] > *, [class*="base-card"], [class*="card"] {
+  background-color:var(--lc-paper-2) !important;
+  border:2px solid var(--lc-ink) !important;
+  border-radius:8px !important;
+  box-shadow:4px 4px 0 var(--lc-rule) !important;
+  color:var(--lc-ink) !important;
+}
 
 /* ---------- Misc ---------- */
 hr { border:0; text-align:center; margin:2.2em 0; }
@@ -234,7 +259,9 @@ input[type="search"], input[type="text"] {
   background-color:var(--lc-paper-2) !important; border:1.5px solid var(--lc-rule); border-radius:8px;
 }
 
-/* ---------- Graph (no glow) ---------- */
+/* ---------- Graph ----------
+   The graph is a canvas, so only the filter below affects it.
+   Node size and colour need a change in the graph script, not CSS. */
 canvas { filter:contrast(1.5) brightness(.6) saturate(1.2); }
 :root[data-theme="dark"] canvas, :root.theme-dark canvas, body.theme-dark canvas,
 :root:has(body.theme-dark) canvas { filter:brightness(1.7) contrast(1.3) saturate(1.1); }
@@ -243,11 +270,6 @@ canvas { filter:contrast(1.5) brightness(.6) saturate(1.2); }
     filter:brightness(1.7) contrast(1.3) saturate(1.1);
   }
 }
-[class*="graph"] svg circle, [id*="graph"] svg circle {
-  r:7px !important; fill:var(--lc-green) !important; stroke:var(--lc-ink) !important; stroke-width:2px !important; opacity:1 !important;
-}
-[class*="graph"] svg line, [id*="graph"] svg line { stroke:var(--lc-blue) !important; stroke-width:1.8px !important; stroke-opacity:.9 !important; }
-[class*="graph"] svg text, [id*="graph"] svg text { fill:var(--lc-ink) !important; font-family:var(--lc-type) !important; font-size:12px !important; }
 
 ::-webkit-scrollbar { width:10px; height:10px; }
 ::-webkit-scrollbar-track { background:var(--lc-paper-2); }
