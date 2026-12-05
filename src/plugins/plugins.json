@@ -5,7 +5,7 @@
       "repo": "oleeskild/garden-plugin-home-graph",
       "installedVersion": "1.0.0",
       "installedRef": "v1.0.0",
-      "installedAt": "2026-12-05T10:29:07.326Z",
+      "installedAt": "2026-12-05T10:30:07.548Z",
       "enabled": true,
       "files": [
         "src/plugins/home-graph/LICENSE",
