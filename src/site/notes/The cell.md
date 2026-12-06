@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/the-cell/","dgPassFrontmatter":true,"ctime":"2026-10-15T10:10:32.000+03:30","mtime":"2026-11-26T11:34:15.000+03:30","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/the-cell/","dgPassFrontmatter":true,"created":"2026-10-15T10:10:32.000+03:30","ctime":"2026-10-15T10:10:32.000+03:30","mtime":"2026-11-26T11:34:15.000+03:30","dg-note-properties":{}}
 ---
 
 # THE CELL Molecular Biology of
