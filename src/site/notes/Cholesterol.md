@@ -1,5 +1,5 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":15,"created":"2026-11-30T10:57:03.851+03:30","categories":["[[University notes]]"],"Studying":2,"dg-publish":true,"permalink":"/cholesterol/","dgPassFrontmatter":true,"ctime":"2026-11-30T10:57:03.851+03:30","mtime":"2026-12-07T21:24:42.574+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":15,"created":"2026-11-30","categories":["[[📋/University notes]]"],"Studying":2}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":15,"created":"2026-11-30T10:57:03.851+03:30","categories":["[[University notes]]"],"Studying":2,"dg-publish":true,"permalink":"/cholesterol/","dgPassFrontmatter":true,"ctime":"2026-11-30T10:57:03.851+03:30","mtime":"2026-12-07T22:21:34.050+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":15,"created":"2026-11-30","categories":["[[📋/University notes]]"],"Studying":2}}
 ---
 
 - 5$\alpha$-Cholest==a==nol derivatives
