@@ -1,5 +1,5 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":12.13,"created":"2026-11-22T12:07:36.245+03:30","categories":["[[University notes]]"],"Studying":3.5,"dg-publish":true,"permalink":"/lipids/","dgPassFrontmatter":true,"ctime":"2026-11-22T12:07:36.245+03:30","mtime":"2026-12-07T11:15:59.081+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":12.13,"created":"2026-11-22","categories":["[[📋/University notes]]"],"Studying":3.5}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":12.13,"created":"2026-11-22T12:07:36.245+03:30","categories":["[[University notes]]"],"Studying":3.5,"dg-publish":true,"permalink":"/lipids/","dgPassFrontmatter":true,"ctime":"2026-11-22T12:07:36.245+03:30","mtime":"2026-12-07T12:34:27.362+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":12.13,"created":"2026-11-22","categories":["[[📋/University notes]]"],"Studying":3.5}}
 ---
 
 - Lipids:
@@ -48,7 +48,7 @@
 |         3         |     Malonic acid     |            Propanedioic acid            |
 |         4         |    Succinic acid     |             Butandioic acid             |
 |         5         |    Glutaric acid     |            Pentanedioic acid            |
-|         5         |   Glutaconic acid    |     Cis-$\Delta^2$-pentendioic acid     |
+|         5         |   Glutaconic acid    |    Cis-$\Delta^2$-pentenedioic acid     |
 |         6         |     Adipic acid      |             Hexandioic acid             |
 |         6         |     Muconic acid     | Cis-$\Delta^{2,4}$-hexandienedioic acid |
 - CoASH + Glutaric acid = CoA-S-C(=O)-(CH$_2$)$_3$-COOH
@@ -59,7 +59,7 @@
 - Energy per 1 gram: Lipid > Carbohydrate 
 	Energy per 1 gram: Lipid $\approx$ 2 x Carbohydrate
 - Lipid’s energy is mostly related to its fatty acids 
-- Phosphotidic acid = Glycerol + Two fatty acids + Phosphate 
+- Phosphatidic acid = Glycerol + Two fatty acids + Phosphate 
 - Lipids
 	- {Main alcohol: GLYCEROL} -> Glycerolipids
 		- Triglycerides (three fatty acids connected to glycerol with ester bonds)
