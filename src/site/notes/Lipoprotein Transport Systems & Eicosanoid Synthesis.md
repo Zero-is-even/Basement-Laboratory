@@ -1,5 +1,5 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":17,"created":"2026-11-24T16:12:21.000+03:30","categories":["[[University notes]]"],"Studying":2,"dg-publish":true,"tags":["AI"],"permalink":"/lipoprotein-transport-systems-and-eicosanoid-synthesis/","dgPassFrontmatter":true,"ctime":"2026-11-24T16:12:21.000+03:30","mtime":"2026-12-07T11:49:40.449+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":17,"created":"2026-11-24","categories":["[[📋/University notes]]"],"Studying":2,"tags":["AI"]}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":17,"created":"2026-11-24T16:12:21.000+03:30","categories":["[[University notes]]"],"Studying":2,"dg-publish":true,"tags":["AI"],"permalink":"/lipoprotein-transport-systems-and-eicosanoid-synthesis/","dgPassFrontmatter":true,"ctime":"2026-11-24T16:12:21.000+03:30","mtime":"2026-12-07T21:35:42.793+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":17,"created":"2026-11-24","categories":["[[📋/University notes]]"],"Studying":2,"tags":["AI"]}}
 ---
 
 ## Part 1: Lipoproteins — Structure, Density Classification, and Metabolic Pathways
@@ -443,9 +443,10 @@ This is an **elegant self-terminating system** built into the same pathway.
 In the **cys-LT pathway**:
 1. **5-HPETE** is created
 2. **Glutathione S-transferase** adds **glutathione** to 5-HPETE
-3. The **thiol group (-SH)** of cysteine bonds to the leukotriene backbone
-4. This creates **LTC₄** (leukotriene with the **cys**teine-glycine portion still attached)
-5. Further enzymes remove:
+3. 5-HPETE -> LTA$_4$ 
+4. The **thiol group (-SH)** of cysteine bonds to the leukotriene backbone
+5. This creates **LTC₄** (leukotriene with the **cys**teine-glycine portion still attached)
+6. Further enzymes remove:
    - Glutamic acid → **LTD₄**
    - Glycine → **LTE₄**
 

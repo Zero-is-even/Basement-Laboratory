@@ -1,14 +1,13 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":15,"created":"2026-11-30T10:57:03.851+03:30","categories":["[[University notes]]"],"Studying":2,"dg-publish":true,"permalink":"/cholesterol/","dgPassFrontmatter":true,"ctime":"2026-11-30T10:57:03.851+03:30","mtime":"2026-12-07T12:35:03.661+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":15,"created":"2026-11-30","categories":["[[📋/University notes]]"],"Studying":2}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":15,"created":"2026-11-30T10:57:03.851+03:30","categories":["[[University notes]]"],"Studying":2,"dg-publish":true,"permalink":"/cholesterol/","dgPassFrontmatter":true,"ctime":"2026-11-30T10:57:03.851+03:30","mtime":"2026-12-07T21:24:42.574+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":15,"created":"2026-11-30","categories":["[[📋/University notes]]"],"Studying":2}}
 ---
 
 - 5$\alpha$-Cholest==a==nol derivatives
-	- 5-cholestene-3$\beta$-ol = Cholest-5-ene-3$\beta$-ol
-		the general name: 5$\alpha$-Cholest==e==nol
-	- Vitamin D3: Cholecalciferol
+	1. 5-cholestene-3$\beta$-ol = Cholest-5-ene-3$\beta$-ol
+	2. Vitamin D3: Cholecalciferol
 		Source: mammals
 		![Vitamin D3.jpeg](/img/user/Vitamin%20D3.jpeg)
-	- Vitamin D2: Ergocalciferol
+	3. Vitamin D2: Ergocalciferol
 		Source: fungi and supplements 
 		![Vitamin D2.jpeg](/img/user/Vitamin%20D2.jpeg)
 		this doesn’t have the same core as cholesterol, cholesterol has 27 carbons but this has 28 (the side chain has one extra carbon)
