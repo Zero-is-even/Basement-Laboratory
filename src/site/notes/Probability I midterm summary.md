@@ -1,5 +1,5 @@
 ---
-{"Course":"[[Probability I]]","Subject":["[[Probability]]"],"Professor":null,"Session/s":null,"created":"2026-11-15T21:29:38.000+03:30","categories":["[[University notes]]"],"tags":["AI","Summary"],"dg-publish":true,"permalink":"/probability-i-midterm-summary/","dgPassFrontmatter":true,"ctime":"2026-11-15T21:29:38.000+03:30","mtime":"2026-11-26T11:34:14.000+03:30","dg-note-properties":{"Course":"[[Probability I]]","Subject":["[[Probability]]"],"Professor":null,"Session/s":null,"created":"2026-11-15","categories":["[[📋/University notes]]"],"tags":["AI","Summary"]}}
+{"Course":"[[Probability I]]","Subject":["[[Probability]]"],"Professor":null,"Session/s":null,"created":"2026-11-15T21:29:38.329+03:30","categories":["[[University notes]]"],"tags":["AI","Summary"],"dg-publish":true,"permalink":"/probability-i-midterm-summary/","dgPassFrontmatter":true,"ctime":"2026-11-15T21:29:38.329+03:30","mtime":"2026-11-26T11:34:14.846+03:30","dg-note-properties":{"Course":"[[Probability I]]","Subject":["[[Probability]]"],"Professor":null,"Session/s":null,"created":"2026-11-15","categories":["[[📋/University notes]]"],"tags":["AI","Summary"]}}
 ---
 
 CLAUDE: 

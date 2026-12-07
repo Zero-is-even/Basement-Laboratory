@@ -1,5 +1,5 @@
 ---
-{"tags":["AI"],"Course":"[[Microbiology course]]","Subject":["[[Microbiology]]"],"Professor":"[[Prof. Yavari]]","Session/s":null,"created":"2026-11-28T20:00:42.000+03:30","categories":["[[University notes]]"],"dg-publish":true,"permalink":"/09-endospores/","dgPassFrontmatter":true,"ctime":"2026-11-28T20:00:42.000+03:30","mtime":"2026-11-28T20:39:04.000+03:30","dg-note-properties":{"tags":["AI"],"Course":"[[Microbiology course]]","Subject":["[[Microbiology]]"],"Professor":"[[Prof. Yavari]]","Session/s":null,"created":"2026-11-28","categories":["[[📋/University notes]]"]}}
+{"tags":["AI"],"Course":"[[Microbiology course]]","Subject":["[[Microbiology]]"],"Professor":"[[Prof. Yavari]]","Session/s":null,"created":"2026-11-28T20:00:42.000+03:30","categories":["[[University notes]]"],"dg-publish":true,"permalink":"/09-endospores/","dgPassFrontmatter":true,"ctime":"2026-11-28T20:00:42.000+03:30","mtime":"2026-11-28T20:39:04.247+03:30","dg-note-properties":{"tags":["AI"],"Course":"[[Microbiology course]]","Subject":["[[Microbiology]]"],"Professor":"[[Prof. Yavari]]","Session/s":null,"created":"2026-11-28","categories":["[[📋/University notes]]"]}}
 ---
 
 # 09 Endospores

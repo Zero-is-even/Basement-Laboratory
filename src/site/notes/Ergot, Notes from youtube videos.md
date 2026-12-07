@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/ergot-notes-from-youtube-videos/","dgPassFrontmatter":true,"created":"2026-11-09T16:12:00.000+03:30","ctime":"2026-11-09T16:12:00.000+03:30","mtime":"2026-11-26T11:34:14.000+03:30","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/ergot-notes-from-youtube-videos/","dgPassFrontmatter":true,"created":"2026-11-09T16:12:00.207+03:30","ctime":"2026-11-09T16:12:00.207+03:30","mtime":"2026-11-26T11:34:14.859+03:30","dg-note-properties":{}}
 ---
 
 ## Video: [[SciSchow\|SciSchow]]

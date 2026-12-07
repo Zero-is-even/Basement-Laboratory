@@ -1,5 +1,5 @@
 ---
-{"categories":["[[Projects]]"],"Name":["[[Project “IMMORTALITY”]]"],"start":null,"year":2026,"status":["ongoing"],"dg-publish":true,"permalink":"/aging-in-cells/","dgPassFrontmatter":true,"created":"2026-07-01T21:46:08.000+03:30","ctime":"2026-07-01T21:46:08.000+03:30","mtime":"2026-11-26T11:34:14.000+03:30","dg-note-properties":{"categories":["[[📋/Projects]]"],"Name":["[[Project “IMMORTALITY”]]"],"start":null,"year":2026,"status":["ongoing"]}}
+{"categories":["[[Projects]]"],"Name":["[[Project “IMMORTALITY”]]"],"start":null,"year":2026,"status":["ongoing"],"dg-publish":true,"permalink":"/aging-in-cells/","dgPassFrontmatter":true,"created":"2026-07-01T21:46:08.320+03:30","ctime":"2026-07-01T21:46:08.320+03:30","mtime":"2026-11-26T11:34:14.699+03:30","dg-note-properties":{"categories":["[[📋/Projects]]"],"Name":["[[Project “IMMORTALITY”]]"],"start":null,"year":2026,"status":["ongoing"]}}
 ---
 
 

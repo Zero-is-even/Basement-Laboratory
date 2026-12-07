@@ -1,5 +1,5 @@
 ---
-{"tags":["categories"],"dg-publish":true,"permalink":"//university/","dgPassFrontmatter":true,"created":"2026-08-03T21:20:38.000+03:30","ctime":"2026-08-03T21:20:38.000+03:30","mtime":"2026-11-25T12:46:37.000+03:30","dg-note-properties":{"tags":["categories"]}}
+{"tags":["categories"],"dg-publish":true,"permalink":"//university/","dgPassFrontmatter":true,"created":"2026-08-03T21:20:38.127+03:30","ctime":"2026-08-03T21:20:38.127+03:30","mtime":"2026-11-25T12:46:37.290+03:30","dg-note-properties":{"tags":["categories"]}}
 ---
 
 

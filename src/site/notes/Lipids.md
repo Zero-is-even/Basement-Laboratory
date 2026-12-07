@@ -1,5 +1,5 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":12.13,"created":"2026-11-22T12:07:36.000+03:30","categories":["[[University notes]]"],"Studying":3.5,"dg-publish":true,"permalink":"/lipids/","dgPassFrontmatter":true,"ctime":"2026-11-22T12:07:36.000+03:30","mtime":"2026-12-05T11:21:11.000+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":12.13,"created":"2026-11-22","categories":["[[📋/University notes]]"],"Studying":3.5}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":12.13,"created":"2026-11-22T12:07:36.245+03:30","categories":["[[University notes]]"],"Studying":3.5,"dg-publish":true,"permalink":"/lipids/","dgPassFrontmatter":true,"ctime":"2026-11-22T12:07:36.245+03:30","mtime":"2026-12-07T11:15:59.081+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":12.13,"created":"2026-11-22","categories":["[[📋/University notes]]"],"Studying":3.5}}
 ---
 
 - Lipids:
@@ -19,7 +19,7 @@
 |         3         |    Propionic acid    |   Propanoic acid   |
 |         4         |     Butyric acid     |   Butanoic acid    |
 |         5         |     Valeric acid     |   Pentanoic acid   |
-|         6         |    Capronic acid     |   Hexanoic acid    |
+|         6         |     Caproic acid     |   Hexanoic acid    |
 |         8         |    Caprylic acid     |   Octanoic acid    |
 |        10         |     Capric acid      |   Decanoic acid    |
 |        12         |     Lauric acid      |  Dodecanoic acid   |
@@ -67,10 +67,10 @@
 	- {Main alcohol: SPHINGOSINE}-> long-chain amino alcohol with a C18 backbone and a trans double bond at Δ4
 - Phosphoglycerides = Glycerophosphatids = phosphatidic acid + الکل فرعی
 - Phosphoglycerides:
-	- Phosphatidil cholins
-	- Phosphatidil Amines
-	- Phosphatidil Serins
-	- Phosphatidil Inositols
+	- Phosphatidylcholins
+	- Phosphatidylathanolamines
+	- Phosphatidylserins
+	- Phosphatidylinositols
 	- Diphosphatidil glycerols
 	- Plasmalogenes -> Their main head group is usually choline + the defining feature is the vinyl-ether bond specifically at sn-1, not just any double bond in the chain
 - Choline: HO–CH₂–CH₂–N⁺(CH₃)₃
@@ -101,8 +101,9 @@
 		- Produces:
 			- Diacylglycerol (DAG)
 			- A phosphorylated head group.
-	- PLB: does both PLA and PLA2 works
-		but Usually works on: 2-lysolesitine / 2-lysophosphatidic acid => it’s function/prefrence is mostly like PLA1
+	- PLB: 
+		- can hydrolyze both fatty acyl ester bonds at sn-1 and sn-2 positions. It also has lysophospholipase activity (similar to both PLA and PLA2 works)
+			but Usually works on: 2-lysolesitine / 2-lysophosphatidic acid => it’s function/prefrence is mostly like PLA1
 - sn-glycerol, L-glycerol 
 	- 1,2-diacyl-sn-glycero-3-phosphorylcholine
 		- ….-3-phosphorylcholine => phosphate group is connected to C$_3$
@@ -112,7 +113,7 @@
 	- Numbers the three carbons as sn-1, sn-2, sn-3 using a specific stereochemical convention
 	- Removes ambiguity about which carbon is which
 	What it's NOT:
-	- Not a statement about stereochemistry (L vs D)
+	- sn-numbering is a distinct stereochemical convention (based on Fischer-projection configuration), separate from the D/L system, but it does encode absolute configuration.
 	- Not an alternative name for L-glycerol
 	- Not describing the enantiomer — just the position labels
 	Why use it:
@@ -134,11 +135,17 @@
 - Cardiolipin = Diphosphotidylglycerol 
 	Also called "diphosphotidylglycerol" because it has two phosphate groups (found in inner mitochondrial membrane)
 - Plasmalogens 
-	- E.g. PAF
+	- E.g. PAF #problem-need-to-ask 
 	- Importance: selectins and cell adhesion molecules in extravasation (cells crossing vessel walls during immune response)
-- PAF = Platlet activating factor 
+- PAF = Platlet-Activating factor 
 - 1: Nutrophil passing -> 2: Nutrophils surface glycoprotein connects to E-selectin (E-selectin is on the vein’s wall) -> 3: Nutrophil slows down & stays close to endoterial cells -> 4: PAF connects to it’s receptor on neutrophil -> 5: changes happen on neutrophils membrane -> 6: neutrophil connects to ICAM-1 (on the vein’s wall)
 	- 1 and 3: Tethering 
 	- 3 and 4: Rolling
 	- 6: Firm adhesion 
+	1. Tethering — selectins (P-selectin from endothelial Weibel-Palade bodies) bind PSGL-1 on the leukocyte
+	2. Rolling — fast on/off selectin bonds; E-selectin promotes slow rolling
+	3. Activation — chemokines/PAF trigger "inside-out" integrin activation via GPCR signaling
+	4. Firm adhesion — activated integrins (LFA-1, Mac-1) bind ICAM-1/ICAM-2; VLA-4 binds VCAM-1
+	5. Locomotion/crawling
+	6. Diapedesis — PECAM-1, CD99, JAM-A/C mediate the actual transmigration
 - Diapedes $\subseteq$ Extravasation = Tethering + Rolling + Firm adhesion + Diapedes

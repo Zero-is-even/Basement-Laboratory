@@ -1,5 +1,5 @@
 ---
-{"categories":["[[University]]"],"created":"2026-08-03T15:11:14.000+03:30","start date":null,"end date":null,"source":"[[General Infromation, Curriculum & Course Syllabi, CMB, 1401.pdf]]","dg-publish":true,"permalink":"/6-semester-plan-final-en/","dgPassFrontmatter":true,"ctime":"2026-08-03T15:11:14.000+03:30","mtime":"2026-11-26T11:34:15.000+03:30","dg-note-properties":{"categories":["[[📋/University]]"],"created":"2026-08-03","start date":null,"end date":null,"source":"[[General Infromation, Curriculum & Course Syllabi, CMB, 1401.pdf]]"}}
+{"categories":["[[University]]"],"created":"2026-08-03T15:11:14.679+03:30","start date":null,"end date":null,"source":"[[General Infromation, Curriculum & Course Syllabi, CMB, 1401.pdf]]","dg-publish":true,"permalink":"/6-semester-plan-final-en/","dgPassFrontmatter":true,"ctime":"2026-08-03T15:11:14.679+03:30","mtime":"2026-11-26T11:34:15.230+03:30","dg-note-properties":{"categories":["[[📋/University]]"],"created":"2026-08-03","start date":null,"end date":null,"source":"[[General Infromation, Curriculum & Course Syllabi, CMB, 1401.pdf]]"}}
 ---
 
 ### *Farsi version of this note: [[6-semester-plan-final-FA\|6-semester-plan-final-FA]] (English version is the one being updated)*

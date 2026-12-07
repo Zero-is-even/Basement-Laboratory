@@ -1,5 +1,5 @@
 ---
-{"categories":["[[Research]]"],"field":["[[Microbiology]]","[[Ergot]]"],"dg-publish":true,"permalink":"/ergotism/","dgPassFrontmatter":true,"created":"2026-10-01T09:47:21.000+03:30","ctime":"2026-10-01T09:47:21.000+03:30","mtime":"2026-11-26T11:34:14.000+03:30","dg-note-properties":{"categories":["[[📋/Research]]"],"field":["[[Microbiology]]","[[Ergot]]"]}}
+{"categories":["[[Research]]"],"field":["[[Microbiology]]","[[Ergot]]"],"dg-publish":true,"permalink":"/ergotism/","dgPassFrontmatter":true,"created":"2026-10-01T09:47:22.000+03:30","ctime":"2026-10-01T09:47:22.000+03:30","mtime":"2026-11-26T11:34:14.383+03:30","dg-note-properties":{"categories":["[[📋/Research]]"],"field":["[[Microbiology]]","[[Ergot]]"]}}
 ---
 
 Sources used: 

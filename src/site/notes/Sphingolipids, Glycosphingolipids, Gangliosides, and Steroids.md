@@ -1,5 +1,5 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":14,"created":"2026-11-22T19:25:50.000+03:30","categories":["[[University notes]]"],"tags":["AI"],"dg-publish":true,"permalink":"/sphingolipids-glycosphingolipids-gangliosides-and-steroids/","dgPassFrontmatter":true,"ctime":"2026-11-22T19:25:50.000+03:30","mtime":"2026-12-05T11:25:05.000+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":14,"created":"2026-11-22","categories":["[[📋/University notes]]"],"tags":["AI"]}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":14,"created":"2026-11-22T19:25:50.436+03:30","categories":["[[University notes]]"],"tags":["AI"],"dg-publish":true,"permalink":"/sphingolipids-glycosphingolipids-gangliosides-and-steroids/","dgPassFrontmatter":true,"ctime":"2026-11-22T19:25:50.436+03:30","mtime":"2026-12-07T11:22:06.182+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":14,"created":"2026-11-22","categories":["[[📋/University notes]]"],"tags":["AI"]}}
 ---
 
 
@@ -16,7 +16,8 @@
 1. ==**[[Sphingosine\|Sphingosine]]** 
    - Primary alcohol 
    - Contains: Long hydrocarbon chain with TWO alcoholic groups
-	   - One is a primary alcohol group at ==position 1 and position 3
+	   - One is a primary alcohol group at ==position 1 
+	   - A secondary alcohol group at ==position 3
    - Contains secondary amino group at ==position 2 (-NH₂)
    - Forms backbone of ceramide
 
@@ -33,7 +34,7 @@
   - Fatty acid chain (from amide linkage)
   - Hydrocarbon chain of sphingosine itself
 
-**Critical Point:** These structures are ESSENTIAL for membrane proteins - they provide the hydrophobic nature needed to integrate into cell membranes (both plant and animal cells)
+**Critical Point:**  to the hydrophobic properties of the membrane. - they provide the hydrophobic nature needed to integrate into cell membranes (both plant and animal cells)
 
 ---
 
@@ -82,7 +83,7 @@
 ### **4. Blood Group Determinant Structures**
 
 **General Principle:**
-- All ABO antigens are based on glycosphingolipids
+- All ABO antigens can be based on glycosphingolipids
 - Structure = Ceramide + Multiple sugar units
 - **The FINAL sugar in the chain determines the blood type**
 
@@ -112,13 +113,12 @@
 - Same base as H antigen, but with galactose attached
 
 **AB Antigen:**
-- Contains BOTH A and B structures on same molecule
+- Individuals with blood group AB express both A and B carbohydrate determinants on their red blood cell surfaces. These determinants can occur on different glycoprotein and glycolipid molecules. (you kinda can say it contains BOTH A and B structures on same molecule
 - Has ==both N-acetylgalactosamine AND plain galactose
 
 ==**Critical Linkages:**
-- ==β(1→3) linkage (common in ABO structures)
-- ==β(1→2) linkage (variable)
-- ==β(1→4) linkage (variable depending on sugar)
+- ==$\alpha$(1→2) linkage (common in ABO structures)
+- ==$\alpha$(1→3) linkage (variable depending on sugar)
 
 ---
 
@@ -139,7 +139,7 @@
 **Structure Pattern:**
 - Ceramide + Multiple sugar units + Sialic acid
 - ==Sialic acid typically at terminal position
-- ==Usually β(2→3) or β(2→8) linkage for sialic acid
+- ==Usually $\alpha$(2→3) or $\alpha$(2→8) linkage for sialic acid
 
 ---
 
@@ -152,33 +152,35 @@
 - **M** = **Mono**sialic (one sialic acid)
 - **D** = **Di**sialic (two sialic acids)
 - **T** = **Tri**sialic (three sialic acids)
-- **Subscript number** = Type classification
+- **Subscript number** = Type classification (The subscript indicates the chromatographic migration order in the Svennerholm nomenclature, not the number of sugar units.)
 
 **Calculating Structure from Nomenclature:**
 
-**Example: GM₁ (Monosialic ganglioside type 1)**
+**Example: 
+GM₁ (Monosialic ganglioside type 1)**
 - **5 total sugar units** (standard for major gangliosides)
 - **Minus 1 sialic acid** = 4 neutral sugars
 - **Plus 1 sialic acid** = 5 total
-- Structure: 4 neutral sugars + 1 sialic acid
+- **4 neutral sugars** (5 total minus 2)
+- **1 sialic acid**
 
 **GM₂ (Monosialic ganglioside type 2)**
-- **4 neutral sugars** (5 total minus 1 sialic acid)
+- **3 neutral sugars** (5 total minus 2)
 - **1 sialic acid**
 - Differs from GM₁ in sugar composition and linkage patterns
 
 **GM₃ (Monosialic ganglioside type 3)**
-- **3 neutral sugars** (5 total minus 2 sialic acids... wait, no)
-- Actually: **3 neutral sugars + 1 sialic acid** (some sources vary)
+- **2 neutral sugars** (5 total minus 3)
+- **1 sialic acid** (some sources vary)
 
 **GD₁ (Disialic ganglioside type 1)**
-- **3 neutral sugars** (5 total minus 2 sialic acids)
+- **4 neutral sugars** (5 total minus 2 sialic acids)
 - **2 sialic acids**
-- Two sialic acids can be attached in different configurations
+- Two sialic acids can be attached in different configurations\
 
 **GD₂ (Disialic ganglioside type 2)**
-- **2 neutral sugars** (5 total minus 3... actually varies by specific structure)
-- **Multiple sialic acids**
+- **3 neutral sugars** (5 total minus 3... actually varies by specific structure)
+- **2 sialic acids** 
 
 ---
 
@@ -197,14 +199,14 @@
 - **Third sugar:** Adds to lactose structure
 - **Fourth sugar:** N-acetylglucosamine usually
 - **Fifth sugar:** Additional modifications
-- **Sialic acid:** Attached via β(2→3) or β(2→8) to various positions
+- **Sialic acid:** Attached via $\alpha$(2→3) or $\alpha$(2→8) to various positions
 
 ---
 
 ### **8. Special Ganglioside - Sialosyl Linkages**
 
 **Sialosyl (Sialyl) Attachment Pattern:**
-
+ 
 **β(2→3) Linkage:**
 - Sialic acid C-2 (anomeric carbon) linked to C-3 of another sugar
 - Most common pattern
@@ -225,7 +227,7 @@
 **Classification:** ==Lysosomal storage disease (بیماری ذخیره لیزوزومی) 
 
 **Mechanism:**
-- Lysosomal enzyme deficiency → Cannot break down ==GM₂ ganglioside
+- Lysosomal enzyme (β-hexosaminidase A, encoded by the HEXA gene) deficiency → Cannot break down ==GM₂ ganglioside
 - [[GM₂\|GM₂]] [[ganglioside\|ganglioside]] accumulates in lysosomes
 - Cannot be properly metabolized → Builds up in cells
 
@@ -278,7 +280,7 @@
 ### **11. [[Plasmalogens\|Plasmalogens]] - Structure Overview**
 
 **Definition:**
-- Modified glycerosphingolipids
+- Ether glycerophospholipids
 - Contain ==ether linkage instead of ester linkage at certain positions==
 - =="Plasmal" = derived from protoplasm
 
@@ -402,7 +404,7 @@
 ### **17. Porphyrin Ring System**
 
 **Core Structure - [[Tetrapyrrole\|Tetrapyrrole]] Ring:**
-- **==4 isoprene-derived== units form porphyrin ring**
+- **==4 isoprene-derived== (pyrrole rings) units form porphyrin ring**
 - Ring system composed of 4 pyrrole rings 
 	Pyrrole ring:
 	- 5 memebered aromatic ring 
@@ -421,7 +423,7 @@
 	- Has 4 heme groups
 Heme = Porphyrin ring + Fe²⁺ (iron) in the center
 	**Myoglobin:**
-	- Same structure as hemoglobin
+	- Similar structure to hemoglobin
 	- Single heme group instead of four 
 	- `$smiles=C=Cc1c(C)c2[n]3c1C=C1C(C)=C(CC)C4=[N+]1[Mg-2]31[n]3c(c(C)c5c3=C(C3=[N+]1C(=C2)[C@@H](C)[C@@H]3CCC(=O)OC/C=C(\C)CCC[C@H](C)CCC[C@H](C)CCCC(C)C)[C@@H](C(=O)OC)C5=O)=C4`
 	**Chlorophyll:**
@@ -431,7 +433,7 @@ Heme = Porphyrin ring + Fe²⁺ (iron) in the center
 	- Responsible for light absorption in photosynthesis
 	- `$smiles=C=Cc1c(C)c2[n]3c1C=C1C(C)=C(CC)C4=[N+]1[Mg-2]31[n]3c(c(C)c5c3=C(C3=[N+]1C(=C2)[C@@H](C)[C@@H]3CCC(=O)OC/C=C(\C)CCC[C@H](C)CCC[C@H](C)CCCC(C)C)[C@@H](C(=O)OC)C5=O)=C4`
 	**Vitamin B₁₂ (Cyanocobalamin):**
-	- Porphyrin ring with **cobalt (Co)** in center
+	- corrin ring with **cobalt (Co)** in center #problem-need-to-ask 
 	- Not iron, not magnesium
 	- *Different metal gives different properties*
 	- `$smiles=[H][C@]12[C@H](CC(N)=O)[C@@]3(C)CCC(=O)NC[C@@]([H])(C)OP(=O)([O-])O[C@H]4[C@@H](O)[C@H](O[C@@H]4CO)n4c[n+](c5cc(C)c(C)cc54)[Co-3]456([C]#N)[N]1C3=C(C)C1=[N+]4C(=CC3=[N+]5C(=C(C)C4=[N+]6[C@]2(C)[C@@](C)(CC(N)=O)[C@@H]4CCC(N)=O)[C@@](C)(CC(N)=O)[C@@H]3CCC(N)=O)C(C)(C)[C@@H]1CCC(N)=O`
@@ -445,7 +447,7 @@ Heme = Porphyrin ring + Fe²⁺ (iron) in the center
 `$smiles=C1CCC2C(C1)CCC3C2CCC4C3CCC4`
 **Definition:**
 - The ==basic 4-ring structure of ALL steroids
-- ****3 benzene rings** (cyclohexane-like) + **1 cyclopentane ring**
+- ****3 cyclohexane rings** + **1 cyclopentane ring**
 - Fully saturated (no aromatic character)
 - Abbreviated as: **[[Steroid nucleus\|Steroid nucleus]]** or **[[cyclopentanophenanthrene nucleus\|cyclopentanophenanthrene nucleus]]**
 
@@ -479,27 +481,29 @@ Heme = Porphyrin ring + Fe²⁺ (iron) in the center
 
 **Configuration at Ring Junctions:**
 
-**Between Rings C and D (position 5):**
+**Between Rings C and D (C13 and C14):**
 - Can be **α-configuration** (H pointing down)
 - Or **β-configuration** (H pointing up)
 - This is VARIABLE between different steroids
 
-**Between Rings B and C, C and D (positions 10, 14):**
+**Between Rings B and C (C8 and C9) , C and D:**
 - Typically **trans configuration** (geometric arrangement)
 - Maintains specific 3D shape
+
+**Between rings A and B**: C5 and C10
 
 **Other Positions:**
 - Positions with -OH groups can be **α or β** depending on stereochemistry
 - Drawn as: **solid line (wedge)** = pointing up (β)
 - Or: **dashed line (wedge)** = pointing down (α)
 	- [[beta orientation\|beta orientation]]: points up, toward the viewer (drawn as a solid wedge)
-	- [[alpha orientation\|alpha orientation]]: points up, toward the viewer (drawn as a solid wedge)
+	- [[alpha orientation\|alpha orientation]]: points down, apposite of the viewer (drawn as a dashed wedge)
 ---
 
 ### **20. [[Cholestane\|Cholestane]] vs [[Cholestene\|Cholestene]] vs [[Cholesterol\|Cholesterol]]**
 
 **Cholestane (C₂₇):**
-- **Base structure:** Perhydrophenanthrene nucleus (C₁₇) + side chain (C₈ = positions 20-27)
+- **Base structure:** Perhydrophenanthrene nucleus (C₁₇) + side chain (C₈ = positions 20-27) + C18 and C19 are the two angular methyl groups attached to the steroid nucleus
 - **All single bonds** in the ring system
 - **No hydroxyl groups**
 - Pure hydrocarbon structure
@@ -602,7 +606,7 @@ $^{\text{ **All variations refer to SAME molecule** - just different naming conv
 - **Co** = Vitamin B₁₂ (coenzyme function)
 
 ### **Steroids:**
-1. **Core nucleus** = perhydrophenanthrene (3 benzene-like + 1 cyclopentane ring)
+1. **Core nucleus** = cyclopentanoperhydrophenanthrene (3 saturated cyclohexane rings + 1 saturated cyclopentane ring)
 2. **Cholestane** = C₂₇ saturated steroid
 3. **Cholestene** = C₂₇ with one double bond (Δ5)
 4. **Cholesterol** = 5-cholestene-3β-ol (double bond + hydroxyl at C-3)

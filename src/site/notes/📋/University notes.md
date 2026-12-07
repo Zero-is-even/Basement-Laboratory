@@ -1,5 +1,5 @@
 ---
-{"tags":["categories"],"dg-publish":true,"permalink":"//university-notes/","dgPassFrontmatter":true,"created":"2026-08-03T19:43:47.000+03:30","ctime":"2026-08-03T19:43:47.000+03:30","mtime":"2026-11-27T19:24:19.000+03:30","dg-note-properties":{"tags":["categories"]}}
+{"tags":["categories"],"dg-publish":true,"permalink":"//university-notes/","dgPassFrontmatter":true,"created":"2026-08-03T19:43:47.561+03:30","ctime":"2026-08-03T19:43:47.561+03:30","mtime":"2026-11-27T19:24:19.512+03:30","dg-note-properties":{"tags":["categories"]}}
 ---
 
 

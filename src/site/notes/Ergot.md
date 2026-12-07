@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/ergot/","dgPassFrontmatter":true,"created":"2026-10-01T10:01:38.000+03:30","ctime":"2026-10-01T10:01:38.000+03:30","mtime":"2026-11-26T11:34:14.000+03:30","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/ergot/","dgPassFrontmatter":true,"created":"2026-10-01T10:01:38.036+03:30","ctime":"2026-10-01T10:01:38.036+03:30","mtime":"2026-11-26T11:34:14.555+03:30","dg-note-properties":{}}
 ---
 
 ## Ergot as a Medicine

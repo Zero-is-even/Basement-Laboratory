@@ -1,5 +1,5 @@
 ---
-{"tags":["AI"],"Course":"[[Microbiology course]]","Subject":["[[Microbiology]]"],"Professor":"[[Prof. Yavari]]","Session/s":null,"created":"2026-11-28T15:25:26.000+03:30","categories":["[[University notes]]"],"dg-publish":true,"permalink":"/04-nutrient-transport/","dgPassFrontmatter":true,"ctime":"2026-11-28T15:25:26.000+03:30","mtime":"2026-11-28T20:39:04.000+03:30","dg-note-properties":{"tags":["AI"],"Course":"[[Microbiology course]]","Subject":["[[Microbiology]]"],"Professor":"[[Prof. Yavari]]","Session/s":null,"created":"2026-11-28","categories":["[[📋/University notes]]"]}}
+{"tags":["AI"],"Course":"[[Microbiology course]]","Subject":["[[Microbiology]]"],"Professor":"[[Prof. Yavari]]","Session/s":null,"created":"2026-11-28T15:25:26.000+03:30","categories":["[[University notes]]"],"dg-publish":true,"permalink":"/04-nutrient-transport/","dgPassFrontmatter":true,"ctime":"2026-11-28T15:25:26.000+03:30","mtime":"2026-11-28T20:39:04.290+03:30","dg-note-properties":{"tags":["AI"],"Course":"[[Microbiology course]]","Subject":["[[Microbiology]]"],"Professor":"[[Prof. Yavari]]","Session/s":null,"created":"2026-11-28","categories":["[[📋/University notes]]"]}}
 ---
 
 # 04 Nutrient Transport

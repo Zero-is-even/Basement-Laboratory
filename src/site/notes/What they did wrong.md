@@ -1,5 +1,5 @@
 ---
-{"categories":["[[Research]]"],"field":["[[Religion]]"],"Subject":["[[Lot’s people and homosexuality]]"],"dg-publish":true,"permalink":"/what-they-did-wrong/","dgPassFrontmatter":true,"created":"2026-08-30T17:09:20.806+03:30","ctime":"2026-08-30T17:09:20.806+03:30","mtime":"2026-11-26T11:34:14.000+03:30","dg-note-properties":{"categories":["[[📋/Research]]"],"field":["[[Religion]]"],"Subject":["[[Lot’s people and homosexuality]]"]}}
+{"categories":["[[Research]]"],"field":["[[Religion]]"],"Subject":["[[Lot’s people and homosexuality]]"],"dg-publish":true,"permalink":"/what-they-did-wrong/","dgPassFrontmatter":true,"created":"2026-08-30T17:09:20.000+03:30","ctime":"2026-08-30T17:09:20.000+03:30","mtime":"2026-11-26T11:34:14.821+03:30","dg-note-properties":{"categories":["[[📋/Research]]"],"field":["[[Religion]]"],"Subject":["[[Lot’s people and homosexuality]]"]}}
 ---
 
 I feel like how people treat homosexuality is like this:

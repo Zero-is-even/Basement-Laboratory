@@ -1,5 +1,5 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":17,"created":"2026-11-24T16:12:21.947+03:30","categories":["[[University notes]]"],"Studying":2,"dg-publish":true,"tags":["AI"],"permalink":"/lipoprotein-transport-systems-and-eicosanoid-synthesis/","dgPassFrontmatter":true,"ctime":"2026-11-24T16:12:21.947+03:30","mtime":"2026-12-05T18:38:31.916+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":17,"created":"2026-11-24","categories":["[[📋/University notes]]"],"Studying":2,"tags":["AI"]}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":17,"created":"2026-11-24T16:12:21.000+03:30","categories":["[[University notes]]"],"Studying":2,"dg-publish":true,"tags":["AI"],"permalink":"/lipoprotein-transport-systems-and-eicosanoid-synthesis/","dgPassFrontmatter":true,"ctime":"2026-11-24T16:12:21.000+03:30","mtime":"2026-12-07T11:49:40.449+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":17,"created":"2026-11-24","categories":["[[📋/University notes]]"],"Studying":2,"tags":["AI"]}}
 ---
 
 ## Part 1: Lipoproteins — Structure, Density Classification, and Metabolic Pathways
@@ -249,6 +249,7 @@ Arachidonic acid can be metabolized by two different enzyme families, leading to
   - **PGD₂, PGE₂, PGF₂, PGI₂** — different prostaglandins with different targets
 - **Thromboxanes** — contain a 6-membered ring with oxygen in it
   - **TXA₂, TXB₂** — particularly important in blood platelets
+(PGG$_2$ is an intermediate afte arachdonic
 
 #### **Pathway 2: LOX (Lipoxygenase) Pathway → Leukotrienes & Lipoxins**
 
@@ -461,33 +462,91 @@ This shows how **amino acid metabolism** and **lipid metabolism** are intimately
 
 ### 17. Summary: The Two Pathways at a Glance
 
-```
-                    Arachidonic Acid (20-carbon, 4 double bonds)
-                            ↓
-                    ┌───────┴───────┐
-                    ↓               ↓
-              COX Pathway      LOX Pathway
-           (Cyclooxygenase)  (Lipoxygenase)
-                    ↓               ↓
-              Ring products   Linear products
-                    ↓               ↓
-           ┌────────┴────────┐    ↓
-           ↓                 ↓    5-HPETE
-       PGH₂ (branch pt.)     ↓
-           ↓            ┌────┴─────┐
-    ┌──────┼──────┐     ↓          ↓
-    ↓      ↓      ↓   LTB₄    cys-LTs
-  PGE₂  PGI₂   TXA₂     ↓     (C₄, D₄, E₄)
-    ↓      ↓      ↓     ↓         ↓
-  Inflam. Anti-  Pro-  Pro-     Inflam.
-  Pain    clot   clot  inflam.  Asthma
-                       ↓
-                    Lipoxins
-                       ↓
-                   Anti-inflam.
-                   Resolution
-```
+```mermaid
+flowchart TD
 
+    AA["Arachidonic Acid<br/>(20 carbons, 4 double bonds)"]
+
+  
+
+    AA --> COX["COX Pathway<br/>(Cyclooxygenase)"]
+
+    AA --> LOX["LOX Pathway<br/>(Lipoxygenase)"]
+
+  
+
+    subgraph COX_PRODUCTS["COX Pathway"]
+
+        direction TB
+
+        PGG2["PGG₂"] --> PGH2["PGH₂<br/>(Branch point)"]
+
+  
+
+        PGH2 --> PGD2["PGD₂"]
+
+        PGH2 --> PGE2["PGE₂"]
+
+        PGH2 --> PGF2["PGF₂"]
+
+        PGH2 --> PGI2["PGI₂"]
+
+        PGH2 --> TXA2["TXA₂"]
+
+    end
+
+  
+
+    subgraph LOX_PRODUCTS["LOX Pathway"]
+
+        direction TB
+
+        LTA4["LTA₄"]
+
+  
+
+        LTA4 --> LTB4["LTB₄"]
+
+        LTA4 --> LTC4["LTC₄"]
+
+        LTC4 --> LTD4["LTD₄"]
+
+        LTD4 --> LTE4["LTE₄"]
+
+  
+
+        LTA4 --> LIPOXINS["Lipoxins"]
+
+    end
+
+  
+
+    COX --> PGG2
+
+    LOX --> LTA4
+
+  
+
+    PGE2 --> PAIN["Inflammation and pain"]
+
+    PGI2 --> ANTICLOT["Anti-clotting"]
+
+    TXA2 --> PROCLOT["Pro-clotting"]
+
+  
+
+    LTB4 --> PROINFLAM["Pro-inflammatory effects"]
+
+    LTC4 --> ASTHMA["Cysteinyl leukotrienes<br/>(LTC₄, LTD₄, LTE₄)"]
+
+    LTD4 --> ASTHMA
+
+    LTE4 --> ASTHMA
+
+  
+
+    LIPOXINS --> RESOLUTION["Anti-inflammatory effects<br/>Inflammation resolution"]
+``` 
 ### 18. Biological Functions Summary
 
 #### **In Inflammation**

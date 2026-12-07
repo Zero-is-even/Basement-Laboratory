@@ -1,5 +1,5 @@
 ---
-{"categories":["[[University]]"],"created":"2026-08-03T15:10:33.000+03:30","start date":null,"end date":null,"source":"[[General Infromation, Curriculum & Course Syllabi, CMB, 1401.pdf]]","dg-publish":true,"permalink":"/6-semester-plan-final-fa/","dgPassFrontmatter":true,"ctime":"2026-08-03T15:10:33.000+03:30","mtime":"2026-11-26T11:34:14.000+03:30","dg-note-properties":{"categories":["[[📋/University]]"],"created":"2026-08-03","start date":null,"end date":null,"source":"[[General Infromation, Curriculum & Course Syllabi, CMB, 1401.pdf]]"}}
+{"categories":["[[University]]"],"created":"2026-08-03T15:10:33.118+03:30","start date":null,"end date":null,"source":"[[General Infromation, Curriculum & Course Syllabi, CMB, 1401.pdf]]","dg-publish":true,"permalink":"/6-semester-plan-final-fa/","dgPassFrontmatter":true,"ctime":"2026-08-03T15:10:33.118+03:30","mtime":"2026-11-26T11:34:14.768+03:30","dg-note-properties":{"categories":["[[📋/University]]"],"created":"2026-08-03","start date":null,"end date":null,"source":"[[General Infromation, Curriculum & Course Syllabi, CMB, 1401.pdf]]"}}
 ---
 
 ### *English version of this note: [[6-semester-plan-final-EN\|6-semester-plan-final-EN]] (English version is the one being updated)*

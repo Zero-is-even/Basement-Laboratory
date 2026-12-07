@@ -1,5 +1,5 @@
 ---
-{"tags":["categories"],"dg-publish":true,"permalink":"//projects/","dgPassFrontmatter":true,"created":"2026-01-09T03:31:50.000+03:30","ctime":"2026-01-09T03:31:50.000+03:30","mtime":"2026-11-27T19:29:00.000+03:30","dg-note-properties":{"tags":["categories"]}}
+{"tags":["categories"],"dg-publish":true,"permalink":"//projects/","dgPassFrontmatter":true,"created":"2026-01-09T03:31:50.000+03:30","ctime":"2026-01-09T03:31:50.000+03:30","mtime":"2026-11-27T19:29:00.926+03:30","dg-note-properties":{"tags":["categories"]}}
 ---
 
 

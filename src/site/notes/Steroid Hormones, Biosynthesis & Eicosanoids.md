@@ -1,5 +1,5 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":16,"created":"2026-11-23T11:39:24.000+03:30","categories":["[[University notes]]"],"tags":["AI"],"dg-publish":true,"permalink":"/steroid-hormones-biosynthesis-and-eicosanoids/","dgPassFrontmatter":true,"ctime":"2026-11-23T11:39:24.000+03:30","mtime":"2026-12-05T18:36:51.152+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":16,"created":"2026-11-23","categories":["[[📋/University notes]]"],"tags":["AI"]}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":16,"created":"2026-11-23T11:39:24.612+03:30","categories":["[[University notes]]"],"tags":["AI"],"dg-publish":true,"permalink":"/steroid-hormones-biosynthesis-and-eicosanoids/","dgPassFrontmatter":true,"ctime":"2026-11-23T11:39:24.612+03:30","mtime":"2026-12-07T11:33:35.980+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":16,"created":"2026-11-23","categories":["[[📋/University notes]]"],"tags":["AI"]}}
 ---
 
 ## **SECTION 1: STEROID NOMENCLATURE - CRITICAL RULES**
@@ -394,6 +394,26 @@ The order you write functional groups is determined by which functional group NA
    - Linear structure (no ring)
    - Derived from arachidonic acid
 
+Lipoxygenase Pathway
+- Arachidonic acid is converted through the Lipoxygenase pathway.
+- This pathway leads to the formation of Leukotrienes and Lipoxins.
+
+Leukotrienes
+- LTA₄ is an intermediate in the pathway.
+- LTA₄ can be converted into:  
+	- LTB₄
+	- LTC₄ → LTD₄ → LTE₄
+
+Conversion of LTC₄ to LTE₄
+- LTC₄ contains a peptide group composed of Glutamate (Glu), Cysteine (Cys), and Glycine (Gly).
+- Removal of Glutamate (Glu) converts LTC₄ into LTD₄.
+- Removal of Glycine (Gly) converts LTD₄ into LTE₄.
+
+Lipoxins
+- Lipoxins are also formed in the Lipoxygenase pathway.
+- In the pathway diagram, Lipoxins are shown as another product derived from LTA₄.
+- Lipoxins and Leukotrienes are both included in this pathway.
+
 ---
 
 ### **12. Prostaglandins - Detailed**
@@ -584,8 +604,6 @@ The order you write functional groups is determined by which functional group NA
    - 11,21-diol
 6. **Final:** 18-al-11,21-diol
 7. **Full name:** **18-aldehyde-11,21-dihydroxypregn-4-ene**
-
-**OR in slightly different format:** **Pregn-4-ene-11,21-diol-3,18-dione**
 
 **Common name:** **Aldosterone**
 

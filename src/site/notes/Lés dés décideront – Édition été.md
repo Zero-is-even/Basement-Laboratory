@@ -1,5 +1,5 @@
 ---
-{"categories":["[[IAmWhimsy⭐️]]","[[Lés dés décideront]]"],"created":"2026-08-08T09:10:07.000+03:30","start date":null,"dg-publish":true,"permalink":"/les-des-decideront-edition-ete/","dgPassFrontmatter":true,"ctime":"2026-08-08T09:10:07.000+03:30","mtime":"2026-11-26T11:34:15.000+03:30","dg-note-properties":{"categories":["[[IAmWhimsy⭐️]]","[[📋/Lés dés décideront]]"],"created":"2026-08-08","start date":null}}
+{"categories":["[[IAmWhimsy⭐️]]","[[Lés dés décideront]]"],"created":"2026-08-08T09:10:07.148+03:30","start date":null,"dg-publish":true,"permalink":"/les-des-decideront-edition-ete/","dgPassFrontmatter":true,"ctime":"2026-08-08T09:10:07.148+03:30","mtime":"2026-11-26T11:34:15.253+03:30","dg-note-properties":{"categories":["[[IAmWhimsy⭐️]]","[[📋/Lés dés décideront]]"],"created":"2026-08-08","start date":null}}
 ---
 
 Some notes from the future [[2026-10-13\|2026-10-13]]: I didn’t do anything (okay maybe one or two, but this was very useless)

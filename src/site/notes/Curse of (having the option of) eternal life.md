@@ -1,5 +1,5 @@
 ---
-{"created":"2026-03-07T20:58:48.000+03:30","tags":["0🌲"],"dg-publish":true,"permalink":"/curse-of-having-the-option-of-eternal-life/","dgPassFrontmatter":true,"ctime":"2026-03-07T20:58:48.000+03:30","mtime":"2026-11-21T14:25:00.000+03:30","dg-note-properties":{"created":null,"tags":["0🌲"]}}
+{"created":"2026-03-07T20:58:48.000+03:30","tags":["0🌲"],"dg-publish":true,"permalink":"/curse-of-having-the-option-of-eternal-life/","dgPassFrontmatter":true,"ctime":"2026-03-07T20:58:48.000+03:30","mtime":"2026-11-21T14:25:00.011+03:30","dg-note-properties":{"created":null,"tags":["0🌲"]}}
 ---
 
 There are two types of people when it comes to being able to leave eternity there are people who are scared of what after this life and whom they don’t want to see what comes next because they know they are gonna be punished so they choose to live longer, but they are always afraid of how they are gonna be punished at the end because when they are changing their bodies, they will catch a glimpse of what’s waiting for them
