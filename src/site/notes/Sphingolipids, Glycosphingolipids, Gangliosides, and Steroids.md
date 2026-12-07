@@ -1,5 +1,5 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":14,"created":"2026-11-22T19:25:50.436+03:30","categories":["[[University notes]]"],"tags":["AI"],"dg-publish":true,"permalink":"/sphingolipids-glycosphingolipids-gangliosides-and-steroids/","dgPassFrontmatter":true,"ctime":"2026-11-22T19:25:50.436+03:30","mtime":"2026-12-07T21:22:45.527+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":14,"created":"2026-11-22","categories":["[[📋/University notes]]"],"tags":["AI"]}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":14,"created":"2026-11-22T19:25:50.436+03:30","categories":["[[University notes]]"],"tags":["AI"],"dg-publish":true,"permalink":"/sphingolipids-glycosphingolipids-gangliosides-and-steroids/","dgPassFrontmatter":true,"ctime":"2026-11-22T19:25:50.436+03:30","mtime":"2026-12-07T22:04:50.293+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":14,"created":"2026-11-22","categories":["[[📋/University notes]]"],"tags":["AI"]}}
 ---
 
 
@@ -18,7 +18,7 @@
    - Contains: Long hydrocarbon chain with TWO alcoholic groups
 	   - One is a primary alcohol group at ==position 1 
 	   - A secondary alcohol group at ==position 3
-   - Contains secondary amino group at ==position 2 (-NH₂)
+   - Contains primary amino group at ==position 2 (-NH₂)
    - Forms backbone of ceramide
 
 1. **==Fatty Acid Chain**
@@ -70,9 +70,9 @@
 - β(1→1) linkage between galactose and sphingosine C-1
 - Found in nervous tissue
 
-**Oligoglycerides ([[Oligosides\|Oligosides]], [[Oligosaccharides\|Oligosaccharides]]):**
+**Oligoglycosides ([[Oligosides\|Oligosides]], [[Oligosaccharides\|Oligosaccharides]]):**
 - When multiple neutral sugars attach to ceramide
-- Two sugars = **Disaccharide cerebroside**
+- Two sugars = **Disaccharide cerebroside** #problem-need-to-ask 
 - Three sugars = **Trisaccharide cerebroside**
 - Four sugars = **Tetrasaccharide cerebroside**
 
@@ -207,7 +207,7 @@ GM₁ (Monosialic ganglioside type 1)**
 
 **Sialosyl (Sialyl) Attachment Pattern:**
  
-**β(2→3) Linkage:**
+**$\alpha$(2→3) Linkage:**
 - Sialic acid C-2 (anomeric carbon) linked to C-3 of another sugar
 - Most common pattern
 
@@ -530,7 +530,7 @@ Heme = Porphyrin ring + Fe²⁺ (iron) in the center
 - 27 carbons total
 - `$smiles=[H][C@@]12CC=C3C[C@@H](O)CC[C@]3(C)[C@@]1([H])CC[C@@]1(C)[C@@]2([H])CC[C@]1([H])[C@H](C)CCCC(C)C`
 - In cholesterol, C/D and C/B rings are fixed trans
-	But A and B rings can be trans or cis
+	But A and B rings can be trans or cis #problem-need-to-ask 
 
 **Alternative Names:**
 - 3β-hydroxy-5-cholestene

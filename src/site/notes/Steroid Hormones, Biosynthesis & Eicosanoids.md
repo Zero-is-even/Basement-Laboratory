@@ -1,5 +1,5 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":16,"created":"2026-11-23T11:39:24.612+03:30","categories":["[[University notes]]"],"tags":["AI"],"dg-publish":true,"permalink":"/steroid-hormones-biosynthesis-and-eicosanoids/","dgPassFrontmatter":true,"ctime":"2026-11-23T11:39:24.612+03:30","mtime":"2026-12-07T21:27:20.555+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":16,"created":"2026-11-23","categories":["[[📋/University notes]]"],"tags":["AI"]}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":16,"created":"2026-11-23T11:39:24.612+03:30","categories":["[[University notes]]"],"tags":["AI"],"dg-publish":true,"permalink":"/steroid-hormones-biosynthesis-and-eicosanoids/","dgPassFrontmatter":true,"ctime":"2026-11-23T11:39:24.612+03:30","mtime":"2026-12-07T21:58:01.368+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":16,"created":"2026-11-23","categories":["[[📋/University notes]]"],"tags":["AI"]}}
 ---
 
 ## **SECTION 1: STEROID NOMENCLATURE - CRITICAL RULES**
@@ -603,7 +603,7 @@ Lipoxins
    - **D comes next:** "di" prefix (two -OH groups)
    - 11,21-diol
 6. **Final:** 18-al-11,21-diol
-7. **Full name:** **18-aldehyde-11,21-dihydroxypregn-4-ene** or **11β,21-dihydroxy-3,20-diketo-4-pregnen-18-al**
+7. **Full name:** **11β,21-dihydroxy-3,20-diketo-4-pregnen-18-al**
 
 **Common name:** **Aldosterone**
 
