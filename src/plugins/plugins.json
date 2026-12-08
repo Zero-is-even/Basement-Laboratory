@@ -44,7 +44,7 @@
       "installedVersion": "1.0.0",
       "installedRef": "v1.0.0",
       "installedAt": "2026-12-05T15:30:12.203Z",
-      "enabled": true,
+      "enabled": false,
       "files": [
         "src/plugins/tag-nav/README.md",
         "src/plugins/tag-nav/garden-plugin.json",
@@ -192,6 +192,19 @@
         "timestampFormat": "MMM dd, yyyy h:mm a",
         "dateFormat": "MMM dd, yyyy"
       }
+    },
+    "moc-nav": {
+      "repo": "oleeskild/garden-plugin-moc-nav",
+      "installedVersion": "1.0.1",
+      "installedRef": "v1.0.1",
+      "installedAt": "2026-12-08T07:53:39.161Z",
+      "enabled": true,
+      "files": [
+        "src/plugins/moc-nav/README.md",
+        "src/plugins/moc-nav/garden-plugin.json",
+        "src/plugins/moc-nav/styles/moc-nav.scss",
+        "src/plugins/moc-nav/templates/moc-nav.njk"
+      ]
     }
   }
 }
