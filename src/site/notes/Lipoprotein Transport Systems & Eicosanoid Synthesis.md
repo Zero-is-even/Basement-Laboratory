@@ -1,5 +1,5 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":17,"created":"2026-11-24T16:12:21.000+03:30","categories":["[[University notes]]"],"Studying":2,"dg-publish":true,"tags":["AI"],"permalink":"/lipoprotein-transport-systems-and-eicosanoid-synthesis/","dgPassFrontmatter":true,"ctime":"2026-11-24T16:12:21.000+03:30","mtime":"2026-12-08T08:12:22.077+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":17,"created":"2026-11-24","categories":["[[📋/University notes]]"],"Studying":2,"tags":["AI"]}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":17,"created":"2026-11-24T16:12:21.000+03:30","categories":["[[University notes]]"],"Studying":2,"dg-publish":true,"tags":["AI"],"permalink":"/lipoprotein-transport-systems-and-eicosanoid-synthesis/","dgPassFrontmatter":true,"ctime":"2026-11-24T16:12:21.000+03:30","mtime":"2026-12-08T10:15:28.756+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":17,"created":"2026-11-24","categories":["[[📋/University notes]]"],"Studying":2,"tags":["AI"]}}
 ---
 
 ## Part 1: Lipoproteins — Structure, Density Classification, and Metabolic Pathways
@@ -396,13 +396,13 @@ This is an **elegant self-terminating system** built into the same pathway.
 
 #### **Structural Differences**
 
-| **Feature**                 | **COX Products (PGs, TXs)**                           | **LOX Products (LTs, Lipoxins)** |
-| --------------------------- | ----------------------------------------------------- | -------------------------------- |
-| **Ring structure**          | Yes (5 or 6-membered rings)                           | No (linear chains)               |
-| **Example ring**            | Prostaglandins have 5-membered ring (cyclopentane)    | —                                |
-| **Example ring**            | Thromboxanes have 6-membered ring (oxane) with oxygen | —                                |
-| **Conjugated double bonds** | Fewer; mostly in the side chains                      | More; 4 (in LTs, lipoxins)       |
-| **Oxygen in ring**          | PGs no; TXs yes                                       | —                                |
+| **Feature**        | **COX Products (PGs, TXs)**                           | **LOX Products (LTs, Lipoxins)** |
+| ------------------ | ----------------------------------------------------- | -------------------------------- |
+| **Ring structure** | Yes (5 or 6-membered rings)                           | No (linear chains)               |
+| **Example ring**   | Prostaglandins have 5-membered ring (cyclopentane)    | —                                |
+| **Example ring**   | Thromboxanes have 6-membered ring (oxane) with oxygen | —                                |
+| **Double bonds**   | Fewer; mostly in the side chains                      | More; 4 (in LTs, lipoxins)       |
+| **Oxygen in ring** | PGs no; TXs yes                                       | —                                |
 
 #### **Biosynthetic Differences**
 

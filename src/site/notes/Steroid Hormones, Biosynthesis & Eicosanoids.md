@@ -1,5 +1,5 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":16,"created":"2026-11-23T11:39:24.612+03:30","categories":["[[University notes]]"],"tags":["AI"],"dg-publish":true,"permalink":"/steroid-hormones-biosynthesis-and-eicosanoids/","dgPassFrontmatter":true,"ctime":"2026-11-23T11:39:24.612+03:30","mtime":"2026-12-08T07:56:28.663+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":16,"created":"2026-11-23","categories":["[[📋/University notes]]"],"tags":["AI"]}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":16,"created":"2026-11-23T11:39:24.612+03:30","categories":["[[University notes]]"],"tags":["AI"],"dg-publish":true,"permalink":"/steroid-hormones-biosynthesis-and-eicosanoids/","dgPassFrontmatter":true,"ctime":"2026-11-23T11:39:24.612+03:30","mtime":"2026-12-08T10:14:55.899+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":16,"created":"2026-11-23","categories":["[[📋/University notes]]"],"tags":["AI"]}}
 ---
 
 ## **SECTION 1: STEROID NOMENCLATURE - CRITICAL RULES**
@@ -215,7 +215,7 @@ The order you write functional groups is determined by which functional group NA
 > Testosterone
 
 **Androstenedione (C₁₉):**
-- **Source:** From progesterone by removing side chain (losing 2 carbons from C-20, C-21) and 7α-hydroxylation step
+- **Source:** From progesterone by removing side chain (losing 2 carbons from C-20, C-21) and 17α-hydroxylation step
 - **Structure:** 
   - Androstane nucleus (C₁₉)
   - Ketone at C-3
@@ -565,7 +565,8 @@ Lipoxins
 - Add OH at C-17 → **Cortisol**
 
 **Pathway C: Sex Hormones**
-- Progesterone → Remove C-20, C-21 side chain → **Androstenedione** (C₁₉)
+- Progesterone → Remove C-20, C-21 side chain (17α-Hydroxyprogesterone)→ **Androstenedione** (C₁₉)
+
 - Reduce C-17 ketone to hydroxyl → **Testosterone**
 - OR: Aromatize ring A + remove C-19 → **Estrane nucleus** (C₁₈) → **Estrogens**
 
@@ -633,7 +634,7 @@ Lipoxins
 4. ✓ **Estrogens** = Female sex hormones (made by aromatizing androgens)
 
 ### Eicosanoids:
-1. ✓ **Prostaglandins** = 5-membered ring, diverse functions (PGI₂ causes vasodilation, PGE₂ causes constriction)
+1. ✓ **Prostaglandins** = 5-membered ring, diverse functions (PGI₂ causes vasodilation, PGE₂ causes bronchodilation in the airways (relaxation via EP2/EP4 receptors), but still causes contraction in the uterus)
 2. ✓ **Thromboxanes** = 6-membered ring, pro-clotting (TXA₂)
 3. ✓ **PGI₂ vs TXA₂** = Opposing effects (vasodilation vs vasoconstriction, anti-clotting vs pro-clotting)
 

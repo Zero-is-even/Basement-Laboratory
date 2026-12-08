@@ -1,5 +1,5 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":12.13,"created":"2026-11-22T12:07:36.245+03:30","categories":["[[University notes]]"],"Studying":3.5,"dg-publish":true,"permalink":"/lipids/","dgPassFrontmatter":true,"ctime":"2026-11-22T12:07:36.245+03:30","mtime":"2026-12-07T12:34:27.362+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":12.13,"created":"2026-11-22","categories":["[[📋/University notes]]"],"Studying":3.5}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":12.13,"created":"2026-11-22T12:07:36.245+03:30","categories":["[[University notes]]"],"Studying":3.5,"dg-publish":true,"permalink":"/lipids/","dgPassFrontmatter":true,"ctime":"2026-11-22T12:07:36.245+03:30","mtime":"2026-12-08T09:21:44.000+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":12.13,"created":"2026-11-22","categories":["[[📋/University notes]]"],"Studying":3.5}}
 ---
 
 - Lipids:
@@ -49,7 +49,7 @@
 |         4         |    Succinic acid     |             Butandioic acid             |
 |         5         |    Glutaric acid     |            Pentanedioic acid            |
 |         5         |   Glutaconic acid    |    Cis-$\Delta^2$-pentenedioic acid     |
-|         6         |     Adipic acid      |             Hexandioic acid             |
+|         6         |     Adipic acid      |             Hexadioic acid              |
 |         6         |     Muconic acid     | Cis-$\Delta^{2,4}$-hexandienedioic acid |
 - CoASH + Glutaric acid = CoA-S-C(=O)-(CH$_2$)$_3$-COOH
 - Glyceride
@@ -68,7 +68,7 @@
 - Phosphoglycerides = Glycerophosphatids = phosphatidic acid + الکل فرعی
 - Phosphoglycerides:
 	- Phosphatidylcholins
-	- Phosphatidylathanolamines
+	- Phosphatidylethanolamines
 	- Phosphatidylserins
 	- Phosphatidylinositols
 	- Diphosphatidil glycerols
@@ -135,17 +135,13 @@
 - Cardiolipin = Diphosphotidylglycerol 
 	Also called "diphosphotidylglycerol" because it has two phosphate groups (found in inner mitochondrial membrane)
 - Plasmalogens 
-	- E.g. PAF #problem-need-to-ask 
+	- E.g. PAF (… um it doesn’t have the unsaturated bond needed… what should I do?) #problem-need-to-ask 
 	- Importance: selectins and cell adhesion molecules in extravasation (cells crossing vessel walls during immune response)
-- PAF = Platlet-Activating factor 
-- 1: Nutrophil passing -> 2: Nutrophils surface glycoprotein connects to E-selectin (E-selectin is on the vein’s wall) -> 3: Nutrophil slows down & stays close to endoterial cells -> 4: PAF connects to it’s receptor on neutrophil -> 5: changes happen on neutrophils membrane -> 6: neutrophil connects to ICAM-1 (on the vein’s wall)
-	- 1 and 3: Tethering 
-	- 3 and 4: Rolling
-	- 6: Firm adhesion 
+- PAF = Platelet-Activating factor  
 	1. Tethering — selectins (P-selectin from endothelial Weibel-Palade bodies) bind PSGL-1 on the leukocyte
 	2. Rolling — fast on/off selectin bonds; E-selectin promotes slow rolling
 	3. Activation — chemokines/PAF trigger "inside-out" integrin activation via GPCR signaling
 	4. Firm adhesion — activated integrins (LFA-1, Mac-1) bind ICAM-1/ICAM-2; VLA-4 binds VCAM-1
 	5. Locomotion/crawling
 	6. Diapedesis — PECAM-1, CD99, JAM-A/C mediate the actual transmigration
-- Diapedes $\subseteq$ Extravasation = Tethering + Rolling + Firm adhesion + Diapedes
+- Diapedes $\subseteq$ Extravasation = Tethering + Rolling + Activation + Firm adhesion + Locomotion + Diapedesis

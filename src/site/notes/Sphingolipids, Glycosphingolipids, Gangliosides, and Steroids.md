@@ -1,5 +1,5 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":14,"created":"2026-11-22T19:25:50.436+03:30","categories":["[[University notes]]"],"tags":["AI"],"dg-publish":true,"permalink":"/sphingolipids-glycosphingolipids-gangliosides-and-steroids/","dgPassFrontmatter":true,"ctime":"2026-11-22T19:25:50.436+03:30","mtime":"2026-12-07T22:04:50.293+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":14,"created":"2026-11-22","categories":["[[📋/University notes]]"],"tags":["AI"]}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":14,"created":"2026-11-22T19:25:50.436+03:30","categories":["[[University notes]]"],"tags":["AI"],"dg-publish":true,"permalink":"/sphingolipids-glycosphingolipids-gangliosides-and-steroids/","dgPassFrontmatter":true,"ctime":"2026-11-22T19:25:50.436+03:30","mtime":"2026-12-08T10:08:15.702+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":14,"created":"2026-11-22","categories":["[[📋/University notes]]"],"tags":["AI"]}}
 ---
 
 
@@ -158,10 +158,7 @@
 
 **Example: 
 GM₁ (Monosialic ganglioside type 1)**
-- **5 total sugar units** (standard for major gangliosides)
-- **Minus 1 sialic acid** = 4 neutral sugars
-- **Plus 1 sialic acid** = 5 total
-- **4 neutral sugars** (5 total minus 2)
+- **4 neutral sugars** 
 - **1 sialic acid**
 
 **GM₂ (Monosialic ganglioside type 2)**
@@ -207,11 +204,11 @@ GM₁ (Monosialic ganglioside type 1)**
 
 **Sialosyl (Sialyl) Attachment Pattern:**
  
-**$\alpha$(2→3) Linkage:**
+**$\alpha$(2→3) Linkage:** #problem-need-to-ask 
 - Sialic acid C-2 (anomeric carbon) linked to C-3 of another sugar
 - Most common pattern
 
-**β(2→8) Linkage:**
+**β(2→8) Linkage:** #problem-need-to-ask 
 - Sialic acid C-2 linked to C-8 of another sialic acid
 - Occurs when multiple sialic acids are present
 - Creates chain-like structure of sialic acids
@@ -297,7 +294,7 @@ GM₁ (Monosialic ganglioside type 1)**
 
 **Structure:**
 - **5-carbon backbone** (pentane chain)
-- Contains methylated substituents (dimethyl groups)
+- Contains methylated substituents (dimethyl groups or monomethyl groups, has two forms) #problem-need-to-ask 
 - Forms backbone of all [[isoprenoid\|isoprenoid]] molecules
 
 **Chemical Structure Pattern:**
@@ -317,7 +314,7 @@ GM₁ (Monosialic ganglioside type 1)**
 
 **Dimethylallyl Pyrophosphate ([[DMAPP\|DMAPP]]):**
 - One form of ==activated isoprene unit==
-- Contains **pyrophosphate (-OPO₃²⁻)** group
+- Contains **pyrophosphate** group
 - Ready for condensation reactions
 
 **Isopentenyl Pyrophosphate ([[IPP\|IPP]]):**
@@ -388,7 +385,6 @@ GM₁ (Monosialic ganglioside type 1)**
 ==**Biological Uses:**
 - Component of **chlorophyll** (phytyl ester linkage to chlorophyll)
 - Component of **Vitamin K** (phytyl side chain)
-- Component of **Vitamin A** (related isoprenoid tail)
 - **Essential for plant photosynthesis** (via chlorophyll)
 
 ==**Important Note on Nomenclature:**
