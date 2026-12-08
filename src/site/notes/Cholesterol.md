@@ -1,5 +1,5 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":15,"created":"2026-11-30T10:57:03.851+03:30","categories":["[[University notes]]"],"Studying":2,"dg-publish":true,"permalink":"/cholesterol/","dgPassFrontmatter":true,"ctime":"2026-11-30T10:57:03.851+03:30","mtime":"2026-12-07T22:21:34.050+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":15,"created":"2026-11-30","categories":["[[📋/University notes]]"],"Studying":2}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":15,"created":"2026-11-30T10:57:03.851+03:30","categories":["[[University notes]]"],"Studying":2,"dg-publish":true,"permalink":"/cholesterol/","dgPassFrontmatter":true,"ctime":"2026-11-30T10:57:03.851+03:30","mtime":"2026-12-08T07:50:35.874+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":15,"created":"2026-11-30","categories":["[[📋/University notes]]"],"Studying":2}}
 ---
 
 - 5$\alpha$-Cholest==a==nol derivatives
@@ -45,7 +45,7 @@
 - Cholan derivatives:
 	- Cholic acids
 		(3, 7, 12) $\alpha$-trihydroxy-5$\beta$-cholan-24-oic acid = 5$\beta$-cholan-24-oic acid (3, 7, 12)$\alpha$-triol = (3, 7, 12)$\alpha$-trihydroxy-5$\beta$-cholanoic acid
-- When writing the name based on alphabetic order: -ol comes before -oic
+- When writing the name based on alphabetic order: -oic comes before -ol
 - Bile acids: (4 major groups in total)
 	- Primary bile acids: [[Cholic acid\|Cholic acid]] & [[Chenodeoxycholic acid\|Chenodeoxycholic acid]]
 	- Secondary bile acids: [[Deoxycholic acid\|Deoxycholic acid]] & [[Lithocholic acid\|Lithocholic acid]]

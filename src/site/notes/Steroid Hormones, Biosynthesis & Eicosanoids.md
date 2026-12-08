@@ -1,5 +1,5 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":16,"created":"2026-11-23T11:39:24.612+03:30","categories":["[[University notes]]"],"tags":["AI"],"dg-publish":true,"permalink":"/steroid-hormones-biosynthesis-and-eicosanoids/","dgPassFrontmatter":true,"ctime":"2026-11-23T11:39:24.612+03:30","mtime":"2026-12-07T21:58:01.368+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":16,"created":"2026-11-23","categories":["[[📋/University notes]]"],"tags":["AI"]}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":16,"created":"2026-11-23T11:39:24.612+03:30","categories":["[[University notes]]"],"tags":["AI"],"dg-publish":true,"permalink":"/steroid-hormones-biosynthesis-and-eicosanoids/","dgPassFrontmatter":true,"ctime":"2026-11-23T11:39:24.612+03:30","mtime":"2026-12-08T07:56:28.663+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":16,"created":"2026-11-23","categories":["[[📋/University notes]]"],"tags":["AI"]}}
 ---
 
 ## **SECTION 1: STEROID NOMENCLATURE - CRITICAL RULES**
@@ -215,7 +215,7 @@ The order you write functional groups is determined by which functional group NA
 > Testosterone
 
 **Androstenedione (C₁₉):**
-- **Source:** From progesterone by removing side chain (losing 2 carbons from C-20, C-21)
+- **Source:** From progesterone by removing side chain (losing 2 carbons from C-20, C-21) and 7α-hydroxylation step
 - **Structure:** 
   - Androstane nucleus (C₁₉)
   - Ketone at C-3
@@ -430,20 +430,19 @@ Lipoxins
 - **Main effect:** Induces sleepiness/sedation
 - Unique among prostaglandins
 
-**[[PGE₂\|PGE₂]] (Prostaglandin E₂):**
-- Structure: 5-membered ring + 2 side chains
-- **Main effects:** 
-  - Causes constriction of smooth muscle
-  - Especially in airways (bronchi, bronchioles)
-  - Also affects uterine muscle
-  - Used medically to induce abortion (smooth muscle contraction in uterus)
-
 **[[PGF₂α\|PGF₂α]] (Prostaglandin F₂ alpha):**
 - Structure: 5-membered ring + 2 side chains
 - **Main effects:**
   - Causes constriction of smooth muscle
-  - In respiratory tract (similar to PGE₂)
-  - In blood vessels
+	  - In respiratory tract (similar to PGE₂)
+	  - In blood vessels
+
+**[[PGE₂\|PGE₂]] (Prostaglandin E₂):**
+- Structure: 5-membered ring + 2 side chains
+- **Main effects:** 
+	PGE₂'s effect is tissue-specific: 
+	- it causes bronchodilation in the airways (relaxation via EP2/EP4 receptors), 
+	- but still causes contraction in the uterus — which is why PGE₂ (not PGF₂α) is the one used clinically to induce labor/abortion."
 
 **[[PGI₂\|PGI₂]] (Prostacyclin):**
 - Structure: 5-membered ring + 2 side chains
