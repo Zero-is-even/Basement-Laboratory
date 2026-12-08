@@ -1,16 +1,18 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":12.13,"created":"2026-11-22T12:07:36.245+03:30","categories":["[[University notes]]"],"Studying":3.5,"dg-publish":true,"permalink":"/lipids/","dgPassFrontmatter":true,"ctime":"2026-11-22T12:07:36.245+03:30","mtime":"2026-12-08T09:21:44.000+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":12.13,"created":"2026-11-22","categories":["[[📋/University notes]]"],"Studying":3.5}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":12.13,"created":"2026-11-22T12:07:36.245+03:30","categories":["[[University notes]]"],"Studying":3.5,"dg-publish":true,"permalink":"/lipids/","dgPassFrontmatter":true,"ctime":"2026-11-22T12:07:36.245+03:30","mtime":"2026-12-08T12:42:45.521+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":12.13,"created":"2026-11-22","categories":["[[📋/University notes]]"],"Studying":3.5}}
 ---
 
 - Lipids:
-	- fatty acids: carboxylic acids with long carbon chains 
+	1. **fatty acids**: carboxylic acids with long carbon chains 
 		- Saturated fatty acids
 		- Non-saturated fatty acids
-	- Glycerolipids: glycerol backbone + fatty acids 
-	- Phospholipids: amphipatic lipids containing a phosphate group 
-	- Sphingolipids: built on sphingosine backbone
-	- Sterols: built on a four-ring steroid nucleus
-	- Waxes: esters of long-chain fatty acids with long-chain alcohols
+	- **Glycerolipids**: glycerol backbone + fatty acids 
+	- **Phospholipids**: amphipatic lipids containing a phosphate group 
+	- **Sphingolipids**: built on sphingosine backbone
+	- **Sterols**: built on a four-ring steroid nucleus
+	- **Waxes**: esters of long-chain fatty acids with long-chain alcohols
+
+## [[Fatty Acids\|Fatty Acids]]
 - well-known saturated fatty acids: 
 
 | number of carbons | name in biochemistry |     IUPAC name     |
@@ -40,7 +42,7 @@
 |        20         |          Arachidonic acid          |        Cis-$\Delta^{5,8,11,14}$-Eicosatetraenoic        |
 	$\Delta^2$ : $CH_3-CH=CH-…$ : Double bond between $C_2$ and $C_3$, counting **from the -COOH end**
 	$\Omega^2$ : $CH_3-CH=CH-…$ : Double bond between $C_2$ and $C_3$, counting **from the -CH$_3$ end**
-- well-known dicarboxylic acids:
+- well-known dicarboxylic acids (… more well know fatty acids):
 
 | Number of carbons | Name in biochemistry |               IUPAC name                |
 | :---------------: | :------------------: | :-------------------------------------: |
@@ -52,35 +54,37 @@
 |         6         |     Adipic acid      |             Hexadioic acid              |
 |         6         |     Muconic acid     | Cis-$\Delta^{2,4}$-hexandienedioic acid |
 - CoASH + Glutaric acid = CoA-S-C(=O)-(CH$_2$)$_3$-COOH
-- Glyceride
+
+## Glycerolipids
+- [[Glyceride\|Glyceride]] #problem-need-to-ask 
 	- Monoglyceride
 	- Diglyceride
 	- Triglyceride 
 - Energy per 1 gram: Lipid > Carbohydrate 
 	Energy per 1 gram: Lipid $\approx$ 2 x Carbohydrate
-- Lipid’s energy is mostly related to its fatty acids 
+- ==Lipid’s energy is mostly related to its fatty acids 
 - Phosphatidic acid = Glycerol + Two fatty acids + Phosphate 
-- Lipids
-	- {Main alcohol: GLYCEROL} -> Glycerolipids
+- Lipids based on their main alcohol:
+	- {Main alcohol: GLYCEROL} -> [[Glycerolipids\|Glycerolipids]]
 		- Triglycerides (three fatty acids connected to glycerol with ester bonds)
 		- Phosphoglycerides
-	- {Main alcohol: SPHINGOSINE}-> long-chain amino alcohol with a C18 backbone and a trans double bond at Δ4
+	- {Main alcohol: SPHINGOSINE}-> long-chain amino alcohol with a C18 backbone and a trans double bond at Δ4 #problem-need-to-ask 
 - Phosphoglycerides = Glycerophosphatids = phosphatidic acid + الکل فرعی
-- Phosphoglycerides:
+- [[Phosphoglycerides\|Phosphoglycerides]]:
 	- Phosphatidylcholins
 	- Phosphatidylethanolamines
 	- Phosphatidylserins
 	- Phosphatidylinositols
 	- Diphosphatidil glycerols
 	- Plasmalogenes -> Their main head group is usually choline + the defining feature is the vinyl-ether bond specifically at sn-1, not just any double bond in the chain
-- Choline: HO–CH₂–CH₂–N⁺(CH₃)₃
+- ==Choline: HO–CH₂–CH₂–N⁺(CH₃)₃
 - Ethanol amine: $HO-CH_2-CH_2-NH_2$
-- Serine: $HO-CH_2-CH(-NH_2)-COOH$
+- ==Serine: $HO-CH_2-CH(-NH_2)-COOH$
 - ![Phosphotidic acid.jpeg](/img/user/Phosphotidic%20acid.jpeg)
 - ![Diphosphitidil glycerol.jpeg](/img/user/Diphosphitidil%20glycerol.jpeg)
-- ![Plasmalogen backbone structure.jpeg](/img/user/Plasmalogen%20backbone%20structure.jpeg)
 - 1-Lysophosphotid acid, 2-Lysophosphotidil …., 1-Lyso…. -> “$x$-Lyso—” = fatty acid on C$_x$ has been removed
-- Number and diversity: Phospholipids > Phosphoglycerides 
+- ==Number and diversity: Phospholipids > Phosphoglycerides ==
+## [[Phospholipids\|Phospholipids]]
 - Lysophospholipase: 
 	- PLA1
 		- Hydrolyzes the ester bond at the sn-1 position of glycerol.
@@ -135,8 +139,9 @@
 - Cardiolipin = Diphosphotidylglycerol 
 	Also called "diphosphotidylglycerol" because it has two phosphate groups (found in inner mitochondrial membrane)
 - Plasmalogens 
-	- E.g. PAF (… um it doesn’t have the unsaturated bond needed… what should I do?) #problem-need-to-ask 
-	- Importance: selectins and cell adhesion molecules in extravasation (cells crossing vessel walls during immune response)
+	- ![Plasmalogen backbone structure.jpeg](/img/user/Plasmalogen%20backbone%20structure.jpeg)
+		- E.g. PAF (… um it doesn’t have the unsaturated bond needed… what should I do?) #problem-need-to-ask 
+		- Importance: selectins and cell adhesion molecules in extravasation (cells crossing vessel walls during immune response)
 - PAF = Platelet-Activating factor  
 	1. Tethering — selectins (P-selectin from endothelial Weibel-Palade bodies) bind PSGL-1 on the leukocyte
 	2. Rolling — fast on/off selectin bonds; E-selectin promotes slow rolling

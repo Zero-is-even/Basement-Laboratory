@@ -1,149 +1,118 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":14,"created":"2026-11-22T19:25:50.436+03:30","categories":["[[University notes]]"],"tags":["AI"],"dg-publish":true,"permalink":"/sphingolipids-glycosphingolipids-gangliosides-and-steroids/","dgPassFrontmatter":true,"ctime":"2026-11-22T19:25:50.436+03:30","mtime":"2026-12-08T10:08:15.702+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":14,"created":"2026-11-22","categories":["[[📋/University notes]]"],"tags":["AI"]}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":14,"created":"2026-11-22T19:25:50.436+03:30","categories":["[[University notes]]"],"tags":["AI"],"dg-publish":true,"permalink":"/sphingolipids-glycosphingolipids-gangliosides-and-steroids/","dgPassFrontmatter":true,"ctime":"2026-11-22T19:25:50.436+03:30","mtime":"2026-12-08T18:54:12.852+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":14,"created":"2026-11-22","categories":["[[📋/University notes]]"],"tags":["AI"]}}
 ---
 
 
-## **SECTION 1: SPHINGOLIPIDS - BASIC STRUCTURE**
+## [[Sphingolipids\|Sphingolipids]] - basic structure
 
 ### **1. [[Ceramide\|Ceramide]] - The Fundamental Building Block**
-
-**Definition:**
 - The basic structural unit of ALL sphingolipids
 - Consists of two main components: ==Sphingosine + Fatty Acid
-
-**Structure Components:**
-
-1. ==**[[Sphingosine\|Sphingosine]]** 
-   - Primary alcohol 
-   - Contains: Long hydrocarbon chain with TWO alcoholic groups
-	   - One is a primary alcohol group at ==position 1 
-	   - A secondary alcohol group at ==position 3
-   - Contains primary amino group at ==position 2 (-NH₂)
-   - Forms backbone of ceramide
-
-1. **==Fatty Acid Chain**
-   - Attached to Sphingosine at position 2
-   - Forms **AMIDE BOND** between carboxyl group (-COOH) and amino group (-NH₂)
-   - Creates the =="amide linkage"== (the amide linkage defines/characterizes ceramide in the naming system.)
-   - Provides ==one== of the two hydrophobic tails
-	Amide linkage: R–COOH + H₂N–R'  →  R–CO–NH–R' + H₂O
+	1. **[[Sphingosine\|Sphingosine]]** 
+		   - Primary alcohol 
+		   - Contains: Long hydrocarbon chain with TWO alcoholic groups
+			   - One is a *primary* alcohol group at position *1* 
+			   - A *secondary* alcohol group at position *3*
+			   - Contains *primary* amino group at position *2* (-NH₂)
+			   - Forms backbone of ceramide	
+	2. **Fatty Acid Chain**
+		   - Attached to Sphingosine at position *2*
+		   - Forms **AMIDE BOND** between carboxyl group (-COOH) and amino group (-NH₂)
+		   - Creates the =="[[amide linkage\|amide linkage]]"== (the amide linkage defines/characterizes ceramide in the naming system.)
+		   - *Provides one of the two hydrophobic tails
+			Amide linkage: R–COOH + H₂N–R'  →  R–CO–NH–R' + H₂O
 
 **Result Structure:**
 - **One polar head region:** Contains the hydroxyl groups and sphingoid base
 - **Two hydrophobic tails:** 
-  - Fatty acid chain (from amide linkage)
-  - Hydrocarbon chain of sphingosine itself
+	- Fatty acid chain (from amide linkage)
+	- Hydrocarbon chain of sphingosine itself
 
 **Critical Point:**  to the hydrophobic properties of the membrane. - they provide the hydrophobic nature needed to integrate into cell membranes (both plant and animal cells)
 
----
+### [[Glycosphingolipids\|Glycosphingolipids]] 
 
-## **SECTION 2: GLYCOSPHINGOLIPIDS - NEUTRAL TYPE**
-
-### **2. [[Cerebroside\|Cerebroside]] Structure**
-
-**Definition:**
-- Ceramide + ==ONE sugar unit attached
-- Sugar is attached to carbon 1 of sphingosine via glycosidic bond
-- ==**β(1→1) linkage** (between anomeric carbon of sugar and C-1 of sphingosine)
-
-**Classification:** NEUTRAL glycosphingolipid (*no electrical charge on the sugar*)
-
-**Characteristics:**
-- Polar head with single sugar unit
-- Two non-polar hydrophobic tails
-- Classic phospholipid-like appearance (sphere with two tails)
-
----
-
-### **3. [[Glycosphingolipids\|Glycosphingolipids]] - General Structure**
-
-**Nomenclature Rules:**
+- ### **General Structure**
+- **Nomenclature Rules:**
 - If you attach a **sugar with no charge** to ceramide → **Neutral Glycosphingolipid**
 - Sugar molecule has NO electrical charge
 - Multiple sugars CAN be attached (1, 2, 3, or 4 sugars possible)
 
-**Common Neutral Glycosphingolipids:**
+- ### [[Cerebroside\|Cerebroside]] - neutral glycosphingolipids 
+	- Ceramide + ONE sugar unit attached
+	- Sugar is attached to carbon 1 of sphingosine via glycosidic bond
+	- **β(1→1) linkage** (between anomeric carbon of sugar and C-1 of sphingosine)
+- Are NEUTRAL glycosphingolipid (*no electrical charge on the sugar*)
+- **Characteristics:**
+	- Polar head with single sugar unit
+	- Two non-polar hydrophobic tails
+	- Classic phospholipid-like appearance (sphere with two tails)
+- E.g. **Galactocerebroside:**
+	- Ceramide + Galactose
+	- β(1→1) linkage between galactose and sphingosine C-1
+	- Found in nervous tissue
 
-**Galactocerebroside:**
-- Ceramide + Galactose
-- β(1→1) linkage between galactose and sphingosine C-1
-- Found in nervous tissue
+- ### **Oligoglycosides ([[Oligosides\|Oligosides]], [[Oligosaccharides\|Oligosaccharides]])** - neutral glycosphingolipids 
+	- When multiple neutral sugars attach to ceramide
+	- Two sugars = **Disaccharide cerebroside** #problem-need-to-ask 
+	- Three sugars = **Trisaccharide cerebroside**
+	- Four sugars = **Tetrasaccharide cerebroside**
 
-**Oligoglycosides ([[Oligosides\|Oligosides]], [[Oligosaccharides\|Oligosaccharides]]):**
-- When multiple neutral sugars attach to ceramide
-- Two sugars = **Disaccharide cerebroside** #problem-need-to-ask 
-- Three sugars = **Trisaccharide cerebroside**
-- Four sugars = **Tetrasaccharide cerebroside**
+	- ### **ABO BLOOD GROUP ANTIGENS**
+	**General Principle:**
+	- All ABO antigens can be based on glycosphingolipids
+	- Structure = Ceramide + Multiple sugar units
+	- **The FINAL sugar in the chain determines the blood type**
 
----
+	**Common Sugar Units Used:**
+	- Glucose
+	- Galactose
+	- **N-acetylglucosamine** (GlcNAc)
+	- **N-acetylgalactosamine** (GalNAc)
+	- Galactose + **Fucose** (6-deoxy-L-galactose)
 
-## **SECTION 3: ABO BLOOD GROUP ANTIGENS**
+	**H Antigen (O Type):**
+	- Ceramide + Saccharide chain without additional differentiating sugar
+	- Base structure for all ABO antigens
+	- Multiple sugars linked together
+	- Ends with galactose and fucose
 
-### **4. Blood Group Determinant Structures**
+	**A Antigen:**
+	- Ceramide + Multiple sugar chain
+	- **Key difference:** Contains ==N-acetylgalactosamine (GalNAc)
+	- This is the differentiating sugar for A type
+	- Same base as H antigen, but with GalNAc attached
 
-**General Principle:**
-- All ABO antigens can be based on glycosphingolipids
-- Structure = Ceramide + Multiple sugar units
-- **The FINAL sugar in the chain determines the blood type**
+	**B Antigen:**
+	- Ceramide + Multiple sugar chain
+	- **Key difference:** Contains regular ==galactose== (NOT acetylated)
+	- This plain galactose distinguishes B from A
+	- Same base as H antigen, but with galactose attached
 
-**Common Sugar Units Used:**
-- Glucose
-- Galactose
-- **N-acetylglucosamine** (GlcNAc)
-- **N-acetylgalactosamine** (GalNAc)
-- Galactose + **Fucose** (6-deoxy-L-galactose)
+	**AB Antigen:**
+	- Individuals with blood group AB express both A and B carbohydrate determinants on their red blood cell surfaces. These determinants can occur on different glycoprotein and glycolipid molecules. (you kinda can say it contains BOTH A and B structures on same molecule
+	- Has ==both N-acetylgalactosamine AND plain galactose
 
-**H Antigen (O Type):**
-- Ceramide + Saccharide chain without additional differentiating sugar
-- Base structure for all ABO antigens
-- Multiple sugars linked together
-- Ends with galactose and fucose
+	==**Critical Linkages:**
+	- ==$\alpha$(1→2) linkage (common in ABO structures)
+	- ==$\alpha$(1→3) linkage (variable depending on sugar)
 
-**A Antigen:**
-- Ceramide + Multiple sugar chain
-- **Key difference:** Contains ==N-acetylgalactosamine (GalNAc)
-- This is the differentiating sugar for A type
-- Same base as H antigen, but with GalNAc attached
-
-**B Antigen:**
-- Ceramide + Multiple sugar chain
-- **Key difference:** Contains regular ==galactose== (NOT acetylated)
-- This plain galactose distinguishes B from A
-- Same base as H antigen, but with galactose attached
-
-**AB Antigen:**
-- Individuals with blood group AB express both A and B carbohydrate determinants on their red blood cell surfaces. These determinants can occur on different glycoprotein and glycolipid molecules. (you kinda can say it contains BOTH A and B structures on same molecule
-- Has ==both N-acetylgalactosamine AND plain galactose
-
-==**Critical Linkages:**
-- ==$\alpha$(1→2) linkage (common in ABO structures)
-- ==$\alpha$(1→3) linkage (variable depending on sugar)
-
----
-
-## **SECTION 4: GANGLIOSIDES - ACIDIC GLYCOSPHINGOLIPIDS**
-
-### **5. [[Ganglioside\|Ganglioside]] Definition and Structure**
-
-**Definition:**
-- ==Glycosphingolipids that contain **SIALIC ACID** (Neu5Ac, N-acetylneuraminic acid)
-- [[Sialic acid\|Sialic acid]] provides ==NEGATIVE CHARGE at **physiological pH
-- Classified as **==ACIDIC== glycosphingolipids** (unlike neutral ones)
+- ### **[[Ganglioside\|Ganglioside]] - acidic glycosphingolipids**
+	- ==Glycosphingolipids that contain **SIALIC ACID** (Neu5Ac, N-acetylneuraminic acid)
+	- [[Sialic acid\|Sialic acid]] provides ==NEGATIVE CHARGE at **physiological pH
+	- Classified as **==ACIDIC== glycosphingolipids** (unlike neutral ones)
 
 **Key Feature:**
-- Sialic acid contains **CARBOXYL GROUP** ==(-COOH → -COO⁻ at physiological pH)
-- This carboxyl group makes it acidic
-- Provides negative electrical charge to the molecule
+	- Sialic acid contains **CARBOXYL GROUP** ==(-COOH → -COO⁻ at physiological pH)
+	- This carboxyl group makes it acidic
+	- Provides negative electrical charge to the molecule
 
 **Structure Pattern:**
-- Ceramide + Multiple sugar units + Sialic acid
-- ==Sialic acid typically at terminal position
-- ==Usually $\alpha$(2→3) or $\alpha$(2→8) linkage for sialic acid
+	- Ceramide + Multiple sugar units + Sialic acid
+	- ==Sialic acid typically at terminal position
+	- ==Usually $\alpha$(2→3) or $\alpha$(2→8) linkage for sialic acid
 
----
-
-### **6. Major Ganglioside Types - Nomenclature System**
+### Major Ganglioside Types - Nomenclature Syste
 
 **Nomenclature Format:** GM₁, GM₂, GM₃, GD₁, GD₂, GD₃, etc.
 
@@ -179,9 +148,7 @@ GM₁ (Monosialic ganglioside type 1)**
 - **3 neutral sugars** (5 total minus 3... actually varies by specific structure)
 - **2 sialic acids** 
 
----
-
-### **7. Ganglioside Sugar Composition**
+### Ganglioside Sugar Composition
 
 **Typical Sugars in Gangliosides:**
 - Glucose
@@ -198,83 +165,66 @@ GM₁ (Monosialic ganglioside type 1)**
 - **Fifth sugar:** Additional modifications
 - **Sialic acid:** Attached via $\alpha$(2→3) or $\alpha$(2→8) to various positions
 
----
+### Special Ganglioside - Sialosyl Linkages
 
-### **8. Special Ganglioside - Sialosyl Linkages**
+**Sialosyl (Sialyl) Attachment Pattern:
 
-**Sialosyl (Sialyl) Attachment Pattern:**
- 
 **$\alpha$(2→3) Linkage:** #problem-need-to-ask 
-- Sialic acid C-2 (anomeric carbon) linked to C-3 of another sugar
-- Most common pattern
+	- Sialic acid C-2 (anomeric carbon) linked to C-3 of another sugar
+	- Most common pattern
 
 **β(2→8) Linkage:** #problem-need-to-ask 
-- Sialic acid C-2 linked to C-8 of another sialic acid
-- Occurs when multiple sialic acids are present
-- Creates chain-like structure of sialic acids
+	- Sialic acid C-2 linked to C-8 of another sialic acid
+	- Occurs when multiple sialic acids are present
+	- Creates chain-like structure of sialic acids
 
 **Key Point:** Sialic acid has 9 carbons (unusual for a 6-carbon sugar backbone because it's mannose + pyruvate), so C-8 position exists and can form linkages
 
----
+### Gangliosides in diseases 
+### **1. Tay-Sachs Disease (تاي ساکس)**
 
-## **SECTION 5: GANGLIOSIDES IN DISEASE - TAY-SACHS**
-
-### **9. Tay-Sachs Disease (تاي ساکس)**
-
-**Classification:** ==Lysosomal storage disease (بیماری ذخیره لیزوزومی) 
-
-**Mechanism:**
-- Lysosomal enzyme (β-hexosaminidase A, encoded by the HEXA gene) deficiency → Cannot break down ==GM₂ ganglioside
-- [[GM₂\|GM₂]] [[ganglioside\|ganglioside]] accumulates in lysosomes
-- Cannot be properly metabolized → Builds up in cells
-
-**Most Sensitive Cells:** Brain cells (neurons are most affected)
-
+- It’s a lysosomal storage disease (بیماری ذخیره لیزوزومی) 
+	**Mechanism:**
+	- Lysosomal enzyme (β-hexosaminidase A, encoded by the HEXA gene) deficiency → Cannot break down ==GM₂ ganglioside
+	- [[GM₂\|GM₂]] [[ganglioside\|ganglioside]] accumulates in lysosomes
+	- Cannot be properly metabolized → Builds up in cells
 ==**Consequences:**
 - Mental retardation (عقب افتادگی ذهنی)
 - Neurological deterioration
 - Cellular dysfunction increases as GM₂ accumulates
 - Must NOT accumulate beyond threshold or cell death occurs
 
+**Most Sensitive Cells:** Brain cells (neurons are most affected)
+
 **Key Teaching Point:** These diseases demonstrate why understanding ganglioside structures matters - the specific structure determines which enzyme is deficient and therefore which substrate accumulates
 
----
+### **2. GM₁ Ganglioside - Cholera Toxin Receptor**
 
-### **10. GM₁ Ganglioside - Cholera Toxin Receptor**
-
-**Function:** ==[[GM₁\|GM₁]] serves as the receptor for cholera toxin
+**Function:** [[GM₁\|GM₁]] serves as the receptor for cholera toxin
 
 **Cholera Mechanism:**
-
-**Step 1 - Toxin Binding:**
-- ==Cholera bacterium (Vibrio cholerae) produces cholera toxin
-- ==Toxin has polar head with carbohydrate-binding domain
-- Binds to **GM₁ ganglioside** on ==intestinal epithelial cell surface
-
-**Step 2 - Cell Entry:**
-- Receptor-mediated endocytosis brings toxin ==+ GM₁== into cell
-- Toxin enters via ==pinocytosis
-
-**Step 3 - Lysosomal Processing:**
-- Lysosome attempts to degrade toxin
-- ==Toxin partially degrades but some fragments escape
-- ==One fragment remains and attaches to cell membrane
-
-**Step 4 - Mechanism of Diarrhea:**
-- Toxin fragment ==affects epithelial cell function
-- Causes activation of ion channels
-- ==**Chloride ions (Cl⁻) are *pumped OUT*** of cell into intestinal lumen
-- ==**Sodium ions (Na⁺) follow chloride** *passively*
-- **Water follows osmotically** (following osmotic pressure gradient)
-- ==Results in massive water loss = **severe diarrhea**
+	**Step 1 - Toxin Binding:**
+	- Cholera bacterium (Vibrio cholerae) produces cholera toxin
+	- Toxin has polar head with carbohydrate-binding domain
+	- Binds to **GM₁ ganglioside** on ==intestinal epithelial cell surface
+	**Step 2 - Cell Entry:**
+	- Receptor-mediated endocytosis brings toxin ==+ GM₁== into cell
+	- Toxin enters via ==pinocytosis==
+	**Step 3 - Lysosomal Processing:**
+	- Lysosome attempts to degrade toxin
+	- Toxin partially degrades but some fragments escape
+	- One fragment remains and attaches to cell membrane
+	**Step 4 - Mechanism of Diarrhea:**
+	- Toxin fragment ==affects epithelial cell function==
+	- Causes activation of ion channels
+	- **Chloride ions (Cl⁻) are *pumped OUT*** of cell into intestinal lumen 
+	- **Sodium ions (Na⁺) follow chloride** *passively*
+	- **Water follows osmotically** (following osmotic pressure gradient)
+	- Results in massive water loss = **severe diarrhea**
 
 **Toxin Name:** **[[Choleratoxin\|Choleratoxin]]** or **[[Cholera enterotoxin\|Cholera enterotoxin]]**
 
----
-
-## **SECTION 6: PLASMALOGENIC LIPIDS**
-
-### **11. [[Plasmalogens\|Plasmalogens]] - Structure Overview**
+### Plasmalogenic Lipids Structure Overview
 
 **Definition:**
 - Ether glycerophospholipids
@@ -286,11 +236,9 @@ GM₁ (Monosialic ganglioside type 1)**
 - Results in different chemical properties
 - ==More resistant to certain types of degradation
 
----
+## ISOPRENOIDS (TERPENES) AND STEROIDS
 
-## **SECTION 7: ISOPRENOIDS (TERPENES) AND STEROIDS**
-
-### **12. Basic Unit - [[Isoprene\|Isoprene]] (ایزوپرین)**
+### 1. Basic Unit - [[Isoprene\|Isoprene]] (ایزوپرین)**
 
 **Structure:**
 - **5-carbon backbone** (pentane chain)
@@ -308,9 +256,7 @@ GM₁ (Monosialic ganglioside type 1)**
 - ==May not be EXACTLY isoprene structure but similar
 - Compounds derived from or related to isoprene structure
 
----
-
-### **13. Activated Forms - Precursors to Terpene Synthesis**
+### 2. Activated Forms - Precursors to Terpene Synthesis
 
 **Dimethylallyl Pyrophosphate ([[DMAPP\|DMAPP]]):**
 - One form of ==activated isoprene unit==
@@ -325,9 +271,7 @@ GM₁ (Monosialic ganglioside type 1)**
 
 **Function:** These serve as ==building blocks for cholesterol synthesis and other terpene biosynthesis pathways==
 
----
-
-### **14. Terpene Classification by Size**
+### 3. Terpene Classification by Size
 
 **Nomenclature System:**
 
@@ -347,9 +291,7 @@ GM₁ (Monosialic ganglioside type 1)**
 - Example: **[[Farnesol\|Farnesol]]**
 - **[[Farnesyl Pyrophosphate\|Farnesyl Pyrophosphate]]** (activated form)
 
----
-
-### **15. Farnesol and Farnesyl Pyrophosphate**
+### 4. Farnesol and Farnesyl Pyrophosphate
 
 **Farnesol (C₁₅):**
 - Sesquiterpene: 3 isoprene units linked together
@@ -362,9 +304,7 @@ GM₁ (Monosialic ganglioside type 1)**
 - **KEY MOLECULE:** Used as **substrate for cholesterol biosynthesis**
 - ==Two FPP== molecules combine to form ==[[squalene\|squalene]] (C₃₀)
 
----
-
-### **16. Phytol - Diterpene Derivative**
+### 5. Phytol - Diterpene Derivative
 
 **Diterpene (C₂₀):**
 - **==4 isoprene== units** = 4 × 5 carbons = 20 carbons
@@ -395,9 +335,7 @@ GM₁ (Monosialic ganglioside type 1)**
 - Need to rotate/reorient structure to match biochemical reality
 - Use -OH (hydroxyl) orientation to determine correct bonding positions
 
----
-
-### **17. Porphyrin Ring System**
+### 6. Porphyrin Ring System
 
 **Core Structure - [[Tetrapyrrole\|Tetrapyrrole]] Ring:**
 - **==4 isoprene-derived== (pyrrole rings) units form porphyrin ring**
@@ -437,9 +375,9 @@ Heme = Porphyrin ring + Fe²⁺ (iron) in the center
 
 ---
 
-## **SECTION 8: STEROIDS - BASIC STRUCTURE**
+## STEROIDS - BASIC STRUCTURE
 
-### **18. [[Gonane\|Gonane]]**
+### **1. [[Gonane\|Gonane]]**
 `$smiles=C1CCC2C(C1)CCC3C2CCC4C3CCC4`
 **Definition:**
 - The ==basic 4-ring structure of ALL steroids
@@ -471,9 +409,8 @@ Heme = Porphyrin ring + Fe²⁺ (iron) in the center
 >Gonane / Cyclopentanoperhydrophenanthrene (4 rings total)
 >         ↓ (+ methyls, side chain, functional groups)
 > Steroid (any specific molecule: cholesterol, testosterone, etc.)
----
 
-### **19. [[Steroid\|Steroid]] Structure Stereochemistry**
+### **2. [[Steroid\|Steroid]] Structure Stereochemistry**
 
 **Configuration at Ring Junctions:**
 
@@ -494,9 +431,8 @@ Heme = Porphyrin ring + Fe²⁺ (iron) in the center
 - Or: **dashed line (wedge)** = pointing down (α)
 	- [[beta orientation\|beta orientation]]: points up, toward the viewer (drawn as a solid wedge)
 	- [[alpha orientation\|alpha orientation]]: points down, apposite of the viewer (drawn as a dashed wedge)
----
 
-### **20. [[Cholestane\|Cholestane]] vs [[Cholestene\|Cholestene]] vs [[Cholesterol\|Cholesterol]]**
+### **3. [[Cholestane\|Cholestane]] vs [[Cholestene\|Cholestene]] vs [[Cholesterol\|Cholesterol]]**
 
 **Cholestane (C₂₇):**
 - **Base structure:** Perhydrophenanthrene nucleus (C₁₇) + side chain (C₈ = positions 20-27) + C18 and C19 are the two angular methyl groups attached to the steroid nucleus
@@ -534,9 +470,7 @@ Heme = Porphyrin ring + Fe²⁺ (iron) in the center
 - 3β-hydroxycholest-5-ene
 $^{\text{ **All variations refer to SAME molecule** - just different naming conventions}}$ 
 
----
-
-### **21. [[Cholesterol\|Cholesterol]] - Complete Structure**
+### **4. [[Cholesterol\|Cholesterol]] - Complete Structure**
 
 ==**Molecular Formula:** C₂₇H₄₆O
 
