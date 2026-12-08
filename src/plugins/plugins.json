@@ -177,7 +177,11 @@
         "src/plugins/tag-placement/screenshot.png",
         "src/plugins/tag-placement/templates/bottom-tags.njk",
         "src/plugins/tag-placement/templates/style.njk"
-      ]
+      ],
+      "settings": {
+        "position": "top",
+        "applyToHome": true
+      }
     }
   }
 }
