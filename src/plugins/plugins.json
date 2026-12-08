@@ -164,6 +164,20 @@
         "src/plugins/heading-folding/styles/heading-folding.css",
         "src/plugins/heading-folding/tests/browser.test.cjs"
       ]
+    },
+    "tag-placement": {
+      "repo": "oleeskild/garden-plugin-tag-placement",
+      "installedVersion": "1.2.0",
+      "installedRef": "v1.2.0",
+      "installedAt": "2026-12-08T07:38:48.097Z",
+      "enabled": true,
+      "files": [
+        "src/plugins/tag-placement/README.md",
+        "src/plugins/tag-placement/garden-plugin.json",
+        "src/plugins/tag-placement/screenshot.png",
+        "src/plugins/tag-placement/templates/bottom-tags.njk",
+        "src/plugins/tag-placement/templates/style.njk"
+      ]
     }
   }
 }
