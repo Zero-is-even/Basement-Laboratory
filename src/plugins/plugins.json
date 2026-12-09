@@ -228,7 +228,7 @@
         "toggleFileTree": true,
         "toggleSidebar": true,
         "buttonPosition": "floating",
-        "sidebarPosition": "content",
+        "sidebarPosition": "edge",
         "remember": true
       }
     }
