@@ -1,5 +1,5 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":16,"created":"2026-11-23T11:39:24.612+03:30","categories":["[[University notes]]"],"tags":["AI"],"dg-publish":true,"permalink":"/steroid-hormones-biosynthesis-and-eicosanoids/","dgPassFrontmatter":true,"ctime":"2026-11-23T11:39:24.612+03:30","mtime":"2026-12-08T10:14:55.899+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":16,"created":"2026-11-23","categories":["[[📋/University notes]]"],"tags":["AI"]}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":16,"created":"2026-11-23T11:39:24.612+03:30","categories":["[[University notes]]"],"tags":["AI"],"dg-publish":true,"permalink":"/steroid-hormones-biosynthesis-and-eicosanoids/","dgPassFrontmatter":true,"ctime":"2026-11-23T11:39:24.612+03:30","mtime":"2026-12-09T12:07:54.067+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":16,"created":"2026-11-23","categories":["[[📋/University notes]]"],"tags":["AI"]}}
 ---
 
 ## **SECTION 1: STEROID NOMENCLATURE - CRITICAL RULES**
@@ -42,7 +42,7 @@ The order you write functional groups is determined by which functional group NA
 - 2-carbon side chain attached (C20 and C21)
 - **Hormones derived:**
   - Progesterone (sex hormone)
-	`$smiles=CC(=O)[C@]1(CC[C@@H]2[C@@H]3CC[C@H]4C[C@@H](O)CC[C@]4(C)[C@H]3CC[C@]21C)C`
+	`$smiles=CC(=O)[C@H]1CC[C@@H]2[C@@]1(CC[C@H]3[C@H]2CCC4=CC(=O)CC[C@]34C)C`
   - Mineralocorticoids: Aldosterone, Corticosterone
   - Glucocorticoids: Cortisol, Corticosterone
   - Other hormones: Deoxycorticosterone

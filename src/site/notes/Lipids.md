@@ -1,5 +1,5 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":12.13,"created":"2026-11-22T12:07:36.245+03:30","categories":["[[University notes]]"],"Studying":3.5,"dg-publish":true,"permalink":"/lipids/","dgPassFrontmatter":true,"ctime":"2026-11-22T12:07:36.245+03:30","mtime":"2026-12-08T12:42:45.521+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":12.13,"created":"2026-11-22","categories":["[[📋/University notes]]"],"Studying":3.5}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":12.13,"created":"2026-11-22T12:07:36.245+03:30","categories":["[[University notes]]"],"Studying":3.5,"dg-publish":true,"permalink":"/lipids/","dgPassFrontmatter":true,"ctime":"2026-11-22T12:07:36.245+03:30","mtime":"2026-12-09T12:29:22.017+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":12.13,"created":"2026-11-22","categories":["[[📋/University notes]]"],"Studying":3.5}}
 ---
 
 - Lipids:
@@ -11,6 +11,8 @@
 	- **Sphingolipids**: built on sphingosine backbone
 	- **Sterols**: built on a four-ring steroid nucleus
 	- **Waxes**: esters of long-chain fatty acids with long-chain alcohols
+	- **Eicosanoids**
+	- **Isoprenoids/Terpnes**
 
 ## [[Fatty Acids\|Fatty Acids]]
 - well-known saturated fatty acids: 
@@ -78,6 +80,7 @@
 	- Diphosphatidil glycerols
 	- Plasmalogenes -> Their main head group is usually choline + the defining feature is the vinyl-ether bond specifically at sn-1, not just any double bond in the chain
 - ==Choline: HO–CH₂–CH₂–N⁺(CH₃)₃
+- **Sphingomyelin**: ceramide + phosphate + choline.
 - Ethanol amine: $HO-CH_2-CH_2-NH_2$
 - ==Serine: $HO-CH_2-CH(-NH_2)-COOH$
 - ![Phosphotidic acid.jpeg](/img/user/Phosphotidic%20acid.jpeg)

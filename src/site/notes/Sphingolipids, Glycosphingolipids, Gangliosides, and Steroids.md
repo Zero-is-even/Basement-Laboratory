@@ -1,5 +1,5 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":14,"created":"2026-11-22T19:25:50.436+03:30","categories":["[[University notes]]"],"tags":["AI"],"dg-publish":true,"permalink":"/sphingolipids-glycosphingolipids-gangliosides-and-steroids/","dgPassFrontmatter":true,"ctime":"2026-11-22T19:25:50.436+03:30","mtime":"2026-12-08T18:54:12.852+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":14,"created":"2026-11-22","categories":["[[📋/University notes]]"],"tags":["AI"]}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":14,"created":"2026-11-22T19:25:50.436+03:30","categories":["[[University notes]]"],"tags":["AI"],"dg-publish":true,"permalink":"/sphingolipids-glycosphingolipids-gangliosides-and-steroids/","dgPassFrontmatter":true,"ctime":"2026-11-22T19:25:50.436+03:30","mtime":"2026-12-09T12:21:18.794+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":14,"created":"2026-11-22","categories":["[[📋/University notes]]"],"tags":["AI"]}}
 ---
 
 
@@ -173,7 +173,7 @@ GM₁ (Monosialic ganglioside type 1)**
 	- Sialic acid C-2 (anomeric carbon) linked to C-3 of another sugar
 	- Most common pattern
 
-**β(2→8) Linkage:** #problem-need-to-ask 
+**$\alpha$(2→8) Linkage:** #problem-need-to-ask 
 	- Sialic acid C-2 linked to C-8 of another sialic acid
 	- Occurs when multiple sialic acids are present
 	- Creates chain-like structure of sialic acids
@@ -359,7 +359,6 @@ Heme = Porphyrin ring + Fe²⁺ (iron) in the center
 	**Myoglobin:**
 	- Similar structure to hemoglobin
 	- Single heme group instead of four 
-	- `$smiles=C=Cc1c(C)c2[n]3c1C=C1C(C)=C(CC)C4=[N+]1[Mg-2]31[n]3c(c(C)c5c3=C(C3=[N+]1C(=C2)[C@@H](C)[C@@H]3CCC(=O)OC/C=C(\C)CCC[C@H](C)CCC[C@H](C)CCCC(C)C)[C@@H](C(=O)OC)C5=O)=C4`
 	**Chlorophyll:**
 	- Porphyrin ring with **magnesium (Mg²⁺)** in center
 	- **NOT iron** - this is key difference from hemoglobin
@@ -509,7 +508,7 @@ $^{\text{ **All variations refer to SAME molecule** - just different naming conv
 - **GM₁, GM₂, GM₃** = monosialic gangliosides
 - **GD₁, GD₂** = disialic gangliosides
 - Subscript number = type classification
-- Nomenclature tells you: total sugars (minus sialic acids) + number of sialic acids
+- Nomenclature tells you: total sugars (minus sialic acids) + number of sialic acids #problem-need-to-ask 
 
 ### **Disease Relevance:**
 - **Tay-Sachs** = GM₂ accumulation from enzyme deficiency
@@ -526,7 +525,7 @@ $^{\text{ **All variations refer to SAME molecule** - just different naming conv
 ### **Phytol:**
 - Diterpene (C₂₀) with 3 reduced double bonds
 - Hexahydrogeranylgeraniol = fully saturated except one double bond
-- Found in chlorophyll, Vitamin K, Vitamin A
+- Found in chlorophyll, Vitamin K
 - Actual biological phytol may differ slightly from theoretical structure
 
 ### **Porphyrins:**

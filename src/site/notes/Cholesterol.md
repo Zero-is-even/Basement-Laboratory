@@ -1,5 +1,5 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":15,"created":"2026-11-30T10:57:03.851+03:30","categories":["[[University notes]]"],"Studying":2,"dg-publish":true,"permalink":"/cholesterol/","dgPassFrontmatter":true,"ctime":"2026-11-30T10:57:03.851+03:30","mtime":"2026-12-08T07:50:35.874+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":15,"created":"2026-11-30","categories":["[[📋/University notes]]"],"Studying":2}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":15,"created":"2026-11-30T10:57:03.851+03:30","categories":["[[University notes]]"],"Studying":2,"dg-publish":true,"permalink":"/cholesterol/","dgPassFrontmatter":true,"ctime":"2026-11-30T10:57:03.851+03:30","mtime":"2026-12-09T12:05:58.868+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":15,"created":"2026-11-30","categories":["[[📋/University notes]]"],"Studying":2}}
 ---
 
 - 5$\alpha$-Cholest==a==nol derivatives
@@ -23,9 +23,9 @@
 - Hopanoid: a class of lipids found primarily in bacterial cell membranes — essentially the bacterial "equivalent" of cholesterol in your membranes!
 - DMAPP + IPP -> GPP (a monoterpene) -> FPP (farnesyl pyrophosphate) -> Squalene -> Lanosterol 
 	- Squalene: a 30-carbon (C₃₀H₅₀) linear hydrocarbon that acts as an intermediate in cholesterol biosynthesis.
-		`$smiles=CC(=CCCC(=CCCC(=CCCC(=CCCC(=CCCC(=C)C)C)C)C)C)C`
+		`$smiles=CC(=CCC/C(=C/CC/C(=C/CC/C=C(\C)/CC/C=C(\C)/CCC=C(C)C)/C)/C)C`
 	- Lanosterol: a 30-carbon (C₃₀H₅₀O) sterol that is formed from 2,3-oxidosqualene and serves as an important intermediate in cholesterol biosynthesis
-		`$smiles=CC1(C)CCC2(C(C1)CCC3(C2CCC4(C3(CCC5C4(CCC(C5(C)C)O)C)C)C)C)C`
+		`$smiles=C[C@H](CCC=C(C)C)[C@H]1CC[C@@]2([C@@]1(CCC3=C2CC[C@@H]4[C@@]3(CC[C@@H](C4(C)C)O)C)C)C`
 > [!star] Cholesterol Synthesis:
 > Acetyl-CoA
 >     ↓

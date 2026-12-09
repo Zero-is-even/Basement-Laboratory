@@ -1,5 +1,5 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":17,"created":"2026-11-24T16:12:21.000+03:30","categories":["[[University notes]]"],"Studying":2,"dg-publish":true,"tags":["AI"],"permalink":"/lipoprotein-transport-systems-and-eicosanoid-synthesis/","dgPassFrontmatter":true,"ctime":"2026-11-24T16:12:21.000+03:30","mtime":"2026-12-08T10:16:03.620+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":17,"created":"2026-11-24","categories":["[[📋/University notes]]"],"Studying":2,"tags":["AI"]}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":17,"created":"2026-11-24T16:12:21.000+03:30","categories":["[[University notes]]"],"Studying":2,"dg-publish":true,"tags":["AI"],"permalink":"/lipoprotein-transport-systems-and-eicosanoid-synthesis/","dgPassFrontmatter":true,"ctime":"2026-11-24T16:12:21.000+03:30","mtime":"2026-12-09T12:17:35.472+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":17,"created":"2026-11-24","categories":["[[📋/University notes]]"],"Studying":2,"tags":["AI"]}}
 ---
 
 ## Part 1: Lipoproteins — Structure, Density Classification, and Metabolic Pathways
@@ -202,18 +202,18 @@ Post-menopausal women (around age 50):
 
 ### 8. Summary Table: Lipoprotein Metabolism at a Glance
 
-| **Process** | **Location** | **Enzyme** | **Input** | **Output** | **Purpose** |
-|---|---|---|---|---|---|
-| **Dietary lipid digestion** | Small intestine | Pancreatic lipase | Dietary triglycerides | Fatty acids + glycerol | Break down food fats |
-| **Chylomicron formation** | Intestinal epithelial cells | — | Fatty acids + ApoB48 | Chylomicrons | Package dietary lipids |
-| **Lymphatic transport** | Lymph system → thoracic duct | — | Chylomicrons | Chylomicrons in blood | Deliver dietary fat without overloading blood immediately |
-| **Lipolysis** | Blood capillaries | Lipoprotein lipase | Chylomicrons/VLDL | Chylomicron remnants/IDL | Extract triglycerides for tissue use |
-| **VLDL formation** | Liver | — | Liver-made triglycerides + ApoB100 | VLDL | Distribute liver-made fat (from carbs, alcohol, excess calories) |
-| **Progressive remodeling** | Blood | Lipoprotein lipase + LCAT | VLDL → IDL → LDL | LDL particles | Convert triglyceride-rich to cholesterol-rich |
-| **HDL formation** | Liver, intestines | — | ApoA-I + phospholipids | nascent HDL | Start cholesterol scavenging |
-| **Cholesterol esterification** | HDL particles in blood | LCAT | Cholesterol on HDL surface | Cholesterol esters in HDL core | Make cholesterol fit inside HDL; allow particle to grow |
-| **Reverse cholesterol transport** | Tissue → blood → liver | — | HDL carrying cholesterol | Cholesterol delivered to liver | Remove excess cholesterol from circulation |
-| **Final disposal** | Liver | — | Cholesterol from HDL | Bile → intestines → feces | Excrete cholesterol |
+| **Process**                       | **Location**                 | **Enzyme**                | **Input**                          | **Output**                                  | **Purpose**                                                      |
+| --------------------------------- | ---------------------------- | ------------------------- | ---------------------------------- | ------------------------------------------- | ---------------------------------------------------------------- |
+| **Dietary lipid digestion**       | Small intestine              | Pancreatic lipase         | Dietary triglycerides              | Fatty acids + glycerol (2-monoacylglycerol) | Break down food fats                                             |
+| **Chylomicron formation**         | Intestinal epithelial cells  | —                         | Fatty acids + ApoB48               | Chylomicrons                                | Package dietary lipids                                           |
+| **Lymphatic transport**           | Lymph system → thoracic duct | —                         | Chylomicrons                       | Chylomicrons in blood                       | Deliver dietary fat without overloading blood immediately        |
+| **Lipolysis**                     | Blood capillaries            | Lipoprotein lipase        | Chylomicrons/VLDL                  | Chylomicron remnants/IDL                    | Extract triglycerides for tissue use                             |
+| **VLDL formation**                | Liver                        | —                         | Liver-made triglycerides + ApoB100 | VLDL                                        | Distribute liver-made fat (from carbs, alcohol, excess calories) |
+| **Progressive remodeling**        | Blood                        | Lipoprotein lipase + LCAT | VLDL → IDL → LDL                   | LDL particles                               | Convert triglyceride-rich to cholesterol-rich                    |
+| **HDL formation**                 | Liver, intestines            | —                         | ApoA-I + phospholipids             | nascent HDL                                 | Start cholesterol scavenging                                     |
+| **Cholesterol esterification**    | HDL particles in blood       | LCAT                      | Cholesterol on HDL surface         | Cholesterol esters in HDL core              | Make cholesterol fit inside HDL; allow particle to grow          |
+| **Reverse cholesterol transport** | Tissue → blood → liver       | —                         | HDL carrying cholesterol           | Cholesterol delivered to liver              | Remove excess cholesterol from circulation                       |
+| **Final disposal**                | Liver                        | —                         | Cholesterol from HDL               | Bile → intestines → feces                   | Excrete cholesterol                                              |
 
 ---
 
@@ -280,7 +280,7 @@ From PGH₂, different enzymes create:
    - **Inflammation** (but also resolution of inflammation)
 
 2. **PGE₂** — the most abundant; promotes:
-   - **Smooth muscle contraction** (in bronchi/lung airways, in uterus)
+   - **Smooth muscle relaxation** (in bronchi/lung airways, in uterus)
    - **Inflammation** and pain
    - **Vasodilation** (blood vessel widening) → blood pressure drop
 
