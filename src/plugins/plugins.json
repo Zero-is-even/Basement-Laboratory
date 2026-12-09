@@ -137,7 +137,7 @@
       "installedVersion": "1.0.0",
       "installedRef": "v1.0.0",
       "installedAt": "2026-12-08T07:37:05.624Z",
-      "enabled": true,
+      "enabled": false,
       "files": [
         "src/plugins/growth-stages/README.md",
         "src/plugins/growth-stages/garden-plugin.json",
