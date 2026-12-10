@@ -1,5 +1,5 @@
 ---
-{"dg-home":true,"dg-publish":true,"permalink":"/i-have-no-idea-what-i-m-doing/","tags":["gardenEntry"],"dgPassFrontmatter":true,"created":"2026-11-21T14:20:45.559+03:30","ctime":"2026-11-21T14:20:45.559+03:30","mtime":"2026-11-30T11:34:27.858+03:30","dg-note-properties":{}}
+{"dg-home":true,"dg-publish":true,"permalink":"/i-have-no-idea-what-i-m-doing/","tags":["gardenEntry"],"dgPassFrontmatter":true,"created":"2026-11-21T14:20:45.559+03:30","ctime":"2026-11-21T14:20:45.559+03:30","mtime":"2026-12-10T10:10:36.611+03:30","dg-note-properties":{}}
 ---
 
 
@@ -166,3 +166,22 @@ views:
 
 
 </div></div>
+
+
+```base
+views:
+  - type: table
+    name: View
+    filters:
+      and:
+        - file.tags.contains("1🔁")
+    order:
+      - file.name
+      - file.ctime
+      - source
+      - tags
+      - file.links
+    cardSize: 350
+    rowHeight: medium
+
+```
