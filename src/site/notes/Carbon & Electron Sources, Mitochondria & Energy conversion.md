@@ -1,5 +1,5 @@
 ---
-{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":7.8,"created":"2026-11-09T10:37:06.543+03:30","categories":["[[University notes]]"],"dg-publish":true,"permalink":"/carbon-and-electron-sources-mitochondria-and-energy-conversion/","dgPassFrontmatter":true,"ctime":"2026-11-09T10:37:06.543+03:30","mtime":"2026-11-26T11:34:14.659+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":7.8,"created":"2026-11-09","categories":["[[📋/University notes]]"]}}
+{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":7.8,"created":"2026-11-09T10:37:06.543+03:30","categories":["[[University notes]]"],"dg-publish":true,"permalink":"/carbon-and-electron-sources-mitochondria-and-energy-conversion/","dgPassFrontmatter":true,"ctime":"2026-11-09T10:37:06.543+03:30","mtime":"2026-12-10T09:07:28.232+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":7.8,"created":"2026-11-09","categories":["[[📋/University notes]]"]}}
 ---
 
 - Cells based off carbon and electron sources
@@ -45,7 +45,7 @@
 		- Later $P680^+$ get electron form $H_2O$ 
 		- The “$\rightleftharpoons$ “ won’t happen without light in chloroplast 
 - Electron made is PSII goes to cyt bf #problem-need-to-ask complex => it uses the energy from electrons for pumping $H^+$ 
-- #ceck the pictures form p. 41 #problem-need-to-ask 
+- #check the pictures from p. 41 #problem-need-to-ask 
 - electron in:
 	- Chloroplast: electron comes from water & goes to NADPH/H$^+$ at the end of the electron transfer chain 
 	- Mitochondrion: in mitochondrion the opposite of this happens #problem-need-to-ask 
@@ -54,7 +54,7 @@
 | ----------------------- | ------------ | -------------- |
 | TRANSPORTATION OF $H^+$ | less         | more           |
 | ATP Syn                 | less         | more           |
-#problem-need-to-ask check table plugins
+
 - Methangen = Methanofire #problem-need-to-ask 
 - Hydrogenthrop #problem-need-to-ask 
 - Desulfurcan: #problem-need-to-ask 
@@ -62,7 +62,7 @@
 - Dechloromonase/dechlorosoma #problem-need-to-ask 
 - Nitrificant = nitrifier = aerobic amonotroph = #problem-need-to-ask 
 - الکترون گیرنده های خیلی خوب: $O_2$/$NO_3^-$/$ClO^{4-}$ 
-- Organisms grouping based on their usages of oxygen #problem-need-to-ask 
+- Organisms grouping based on their usages of oxygen
 
 |                       | SOD | Catalase |
 | --------------------- | --- | -------- |
@@ -74,6 +74,6 @@
 - Microaerophiles are weak in making catalase, they make a small amount of catalase 
 - SOD = #problem-need-to-ask 
 - Catalase = #problem-need-to-ask 
-	- Abligate aerobe have these too but anaaerpbes dont #problem-need-to-ask 
+	- Abligate aerobe have these too but anaerobes dont
 - داشتن چرخهٔ کربس دلیل بر هوایی بودن نیست -> اگر پذیرندهء نهایی الکترون اکسیژن باشد هوازی است
 - #problem-need-to-ask page 45

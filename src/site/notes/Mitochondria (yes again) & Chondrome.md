@@ -1,5 +1,5 @@
 ---
-{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":9,"created":"2026-10-30T10:37:51.396+03:30","categories":["[[University notes]]"],"Studying":2.5,"dg-publish":true,"permalink":"/mitochondria-yes-again-and-chondrome/","dgPassFrontmatter":true,"ctime":"2026-10-30T10:37:51.396+03:30","mtime":"2026-11-26T11:34:15.189+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":9,"created":"2026-10-30","categories":["[[📋/University notes]]"],"Studying":2.5}}
+{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":9,"created":"2026-10-30T10:37:51.396+03:30","categories":["[[University notes]]"],"Studying":2.5,"dg-publish":true,"permalink":"/mitochondria-yes-again-and-chondrome/","dgPassFrontmatter":true,"ctime":"2026-10-30T10:37:51.396+03:30","mtime":"2026-12-10T09:05:43.247+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":9,"created":"2026-10-30","categories":["[[📋/University notes]]"],"Studying":2.5}}
 ---
 
 - Polyphyletic: A group of organisms that did NOT evolve from a common ancestor, but instead came from different evolutionary lineages.
@@ -38,7 +38,7 @@
 - فعالیت سلول $\alpha$ تعداد میتوکندری
 - no. Types of tRNAs: mitochondrion **(20)** < eubacteria **(24)** < eukaryote **(30 or more)**
 - Codon degeneracy:
-	#problem-need-to-ask to ask for definition
+	#problem-need-to-ask ask for definition
 	- Gly:
 		GGG
 		GGC
@@ -63,8 +63,8 @@
 		- U —> A,G
 		- #problem-need-to-ask are G and U wobble bases?!
 - Weird features of human mitochondria: 
-	- Dense gene packing #problem-need-to-ask 
-	- Relaxed codon usage #problem-need-to-ask 
+	- Dense gene packing #problem-need-to-ask definition?
+	- Relaxed codon usage #problem-need-to-ask definition?
 	- Variant genetic code
 		- ![Differencees between universal codes and mitochondria genetic codes.jpeg](/img/user/Differencees%20between%20universal%20codes%20and%20mitochondria%20genetic%20codes.jpeg)
 		- Varian genetic codes are possible in mitochondria because of:
