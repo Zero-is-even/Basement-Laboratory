@@ -8,7 +8,8 @@ filters:
   and:
     - categories.contains(link("Research"))
 views:
-  - type: table
+  - type: cards
     name: Table
+    cardSize: 210
 
 ```
