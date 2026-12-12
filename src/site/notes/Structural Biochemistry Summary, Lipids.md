@@ -1,5 +1,5 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":null,"created":"2026-12-10T08:54:30.724+03:30","categories":["[[University notes]]"],"dg-publish":true,"tags":["AI","Summary"],"permalink":"/structural-biochemistry-summary-lipids/","dgPassFrontmatter":true,"ctime":"2026-12-10T08:54:30.724+03:30","mtime":"2026-12-10T10:03:56.769+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":null,"created":"2026-12-10","categories":["[[📋/University notes]]"],"tags":["AI","Summary"]}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":null,"created":"2026-12-10T08:54:30.724+03:30","categories":["[[University notes]]"],"dg-publish":true,"tags":["AI","Summary"],"permalink":"/structural-biochemistry-summary-lipids/","dgPassFrontmatter":true,"ctime":"2026-12-10T08:54:30.724+03:30","mtime":"2026-12-10T17:10:51.644+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":null,"created":"2026-12-10","categories":["[[📋/University notes]]"],"tags":["AI","Summary"]}}
 ---
 
 
@@ -9,11 +9,11 @@
 
 ---
 
-## 1. Lipids
+# 1. Lipids
 
 ### Lipid classes
 
-- **Fatty acids**: carboxylic acids with long carbon chains (saturated / unsaturated)
+- **Fatty acids**: carboxylic acids with long carbon chains (saturated / unsaturated) 
 - **Glycerolipids**: glycerol backbone + fatty acids
 - **Phospholipids**: amphipathic, contain a phosphate group
 - **Sphingolipids**: built on a sphingosine backbone
@@ -22,6 +22,7 @@
 - **Eicosanoids**
 - **Isoprenoids/Terpenes**
 
+## Fatty Acids
 ### Saturated fatty acids
 
 | Carbons | Biochemistry name | IUPAC name |
@@ -78,39 +79,39 @@
 
 ### Glycerides & energy
 
-- **Glyceride** ⚠️: Monoglyceride, Diglyceride, Triglyceride
+- **Glyceride** ⚠️: Monoglyceride, Diglyceride, [[Triglyceride\|Triglyceride]]
 - Energy per 1 gram: Lipid > Carbohydrate; Lipid ≈ 2 × Carbohydrate
 - Lipid's energy is mostly related to its fatty acids
-- **Phosphatidic acid** = Glycerol + Two fatty acids + Phosphate
+- ==**Phosphatidic acid** = Glycerol + Two fatty acids + Phosphate
 
 **Lipids based on their main alcohol:**
 
 - {Main alcohol: GLYCEROL} → Glycerolipids
-  - Triglycerides (three fatty acids connected to glycerol with ester bonds)
-  - Phosphoglycerides
-- {Main alcohol: SPHINGOSINE} ⚠️ → long-chain amino alcohol with a C18 backbone and a trans double bond at Δ4
+	  - ==[[Triglyceride\|Triglyceride]] (three fatty acids connected to glycerol with ester bonds)==
+	  - Phosphoglycerides (phosphatidic acid + head-group alcohol) #problem-need-to-ask 
+- {Main alcohol: SPHINGOSINE} ⚠️ → long-chain amino alcohol with a C18 backbone and a trans double bond at Δ4 #problem-need-to-ask 
 
-### Phosphoglycerides (= Glycerophosphatids = phosphatidic acid + head-group alcohol)
+### Phosphoglycerides (= Glycerophosphatids = phosphatidic acid + head-group alcohol) #problem-need-to-ask 
 
 - Phosphatidylcholins
 - Phosphatidylethanolamines
 - Phosphatidylserins
 - Phosphatidylinositols
 - Diphosphatidil glycerols
-- **Plasmalogens** → Their main head group is usually choline + the defining feature is the vinyl-ether bond specifically at sn-1, not just any double bond in the chain
+- **Plasmalogens** → Their main head group is usually choline + the defining feature is the vinyl-ether bond specifically at sn-1, ==not just any double bond in the chain
 
 **Head groups:**
 
 - Choline: HO–CH₂–CH₂–N⁺(CH₃)₃
-- Sphingomyelin: ceramide + phosphate + choline
+- Sphingomyelin: ceramide + phosphate + choline #problem-need-to-ask 
 - Ethanolamine: HO–CH₂–CH₂–NH₂
 - Serine: HO–CH₂–CH(–NH₂)–COOH
 
 **Lysophospholipids:** "x-Lyso—" = fatty acid on Cₓ has been removed (e.g., 1-Lysophosphotid acid, 2-Lysophosphotidil…)
 
-- Number and diversity: **Phospholipids > Phosphoglycerides**
+- ==Number and diversity: **Phospholipids > Phosphoglycerides**
 
-### Phospholipases
+### Phospholipases #problem-need-to-ask 
 
 | Enzyme | Cleaves | Produces |
 | --- | --- | --- |
@@ -154,8 +155,9 @@ PAF = Platelet-Activating factor
 
 ---
 
-## 2. Cholesterol
+# 2. Cholesterol
 
+## Sterols
 ### 5α-Cholestanol derivatives
 
 1. 5-cholestene-3β-ol = Cholest-5-ene-3β-ol
@@ -229,8 +231,9 @@ Bile acid + Taurine or Glycine = bile salt
 
 ---
 
-## 3. Sphingolipids, Glycosphingolipids, Gangliosides & Steroids
+# 3. Sphingolipids, Glycosphingolipids, Gangliosides & Steroids
 
+## Sphingolipids
 ### Ceramide — the fundamental building block
 
 - The basic structural unit of ALL sphingolipids
@@ -452,7 +455,7 @@ Bile acid + Taurine or Glycine = bile salt
 
 ---
 
-## 4. Steroid Hormones, Biosynthesis & Eicosanoids
+# 4. Steroid Hormones, Biosynthesis & Eicosanoids
 
 ### Steroid nomenclature — critical rules
 
@@ -664,7 +667,7 @@ Starting material: Cholesterol (C₂₇), side chain 8 carbons (positions 20-27)
 
 ---
 
-## 5. Lipoprotein Transport Systems & Eicosanoid Synthesis
+# 5. Lipoprotein Transport Systems & Eicosanoid Synthesis
 
 ### Why lipoproteins exist
 
@@ -734,7 +737,7 @@ Lipoproteins are classified by density — density increases as lipid content de
 
 ---
 
-## Eicosanoid Synthesis — detailed (Part 2)
+# Eicosanoid Synthesis — detailed (Part 2)
 
 ### Arachidonic acid release — the trigger
 
