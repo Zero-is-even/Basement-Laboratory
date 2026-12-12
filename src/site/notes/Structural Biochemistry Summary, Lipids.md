@@ -1,5 +1,5 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":null,"created":"2026-12-10T08:54:30.724+03:30","categories":["[[University notes]]"],"dg-publish":true,"tags":["AI","Summary"],"permalink":"/structural-biochemistry-summary-lipids/","dgPassFrontmatter":true,"ctime":"2026-12-10T08:54:30.724+03:30","mtime":"2026-12-10T17:10:51.644+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":null,"created":"2026-12-10","categories":["[[📋/University notes]]"],"tags":["AI","Summary"]}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":null,"created":"2026-12-10T08:54:30.724+03:30","categories":["[[University notes]]"],"dg-publish":true,"tags":["AI","Summary"],"permalink":"/structural-biochemistry-summary-lipids/","dgPassFrontmatter":true,"ctime":"2026-12-10T08:54:30.724+03:30","mtime":"2026-12-12T14:58:17.285+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":null,"created":"2026-12-10","categories":["[[📋/University notes]]"],"tags":["AI","Summary"]}}
 ---
 
 
@@ -96,7 +96,7 @@
 - Phosphatidylcholins
 - Phosphatidylethanolamines
 - Phosphatidylserins
-- Phosphatidylinositols
+- [[Phosphatidylinositols\|Phosphatidylinositols]]
 - Diphosphatidil glycerols
 - **Plasmalogens** → Their main head group is usually choline + the defining feature is the vinyl-ether bond specifically at sn-1, ==not just any double bond in the chain
 
