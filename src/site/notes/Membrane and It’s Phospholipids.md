@@ -1,5 +1,5 @@
 ---
-{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":11.12,"created":"2026-11-24T20:05:56.156+03:30","categories":["[[University notes]]"],"dg-publish":true,"Studying":3,"permalink":"/membrane-and-it-s-phospholipids/","dgPassFrontmatter":true,"ctime":"2026-11-24T20:05:56.156+03:30","mtime":"2026-12-13T17:28:54.450+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":11.12,"created":"2026-12-12","categories":["[[📋/University notes]]"],"Studying":3}}
+{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":11.12,"created":"2026-11-24T20:05:56.156+03:30","categories":["[[University notes]]"],"dg-publish":true,"Studying":3,"permalink":"/membrane-and-it-s-phospholipids/","dgPassFrontmatter":true,"ctime":"2026-11-24T20:05:56.156+03:30","mtime":"2026-12-13T17:41:46.567+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":11.12,"created":"2026-12-12","categories":["[[📋/University notes]]"],"Studying":3}}
 ---
 
 - scientists originally thought the membrane had 3 layers based on electron microscope pictures 
@@ -87,10 +87,10 @@ Structure:
 - In vitro — in a test tube / outside a living organism (lab glassware)
 - In silico — via computer modeling/simulation (the term plays on "silico" referencing silicon chips)
 - Phospholipids movements:
-	- Flextion
-	- Rotation
-	- Lateral diffusion
-	- Flip-flop (movement in 3rd dimension, occurs very rarely)
+	- Flextion![Phospholipid flexion.jpeg](/img/user/Phospholipid%20flexion.jpeg)
+	- Rotation![Phospholipid rotation.jpeg](/img/user/Phospholipid%20rotation.jpeg)
+	- Lateral diffusion![Phospholipid lateral diffusion.jpeg](/img/user/Phospholipid%20lateral%20diffusion.jpeg)
+	- Flip-flop (the only movement in 3rd dimension, occurs very rarely)
 		Fl==*i*==p: exoplasmic half to cytoplasmic half (outside to ==*i*==nside)
 		Fl==*o*==p: cytoplasmic half to exoplasmic half (inside to ==*o*==tside)
 - Membrane is a two dimensional fluid
