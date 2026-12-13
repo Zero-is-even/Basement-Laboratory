@@ -29,7 +29,7 @@ views:
       - file.tags
       - dg-publish
     sort:
-      - property: file.ctime
+      - property: Session/s
         direction: DESC
     rowHeight: medium
     indentProperties: false
@@ -56,6 +56,9 @@ views:
       - Course
       - Session/s
       - file.tags
+    sort:
+      - property: Session/s
+        direction: DESC
     cardSize: 360
     imageAspectRatio: 0.85
   - type: cards
