@@ -1,12 +1,25 @@
 ---
-{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":23,"created":"2026-12-13T21:09:15.257+03:30","categories":["[[University notes]]"],"tags":["AI"],"dg-publish":true,"permalink":"/nuclear-rna-export-and-processing/","dgPassFrontmatter":true,"ctime":"2026-12-13T21:09:15.257+03:30","mtime":"2026-12-13T21:10:19.722+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":23,"created":"2026-12-13","categories":["[[📋/University notes]]"],"tags":["AI"]}}
+{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":23,"created":"2026-12-14T13:30:11.878+03:30","categories":["[[University notes]]"],"dg-publish":true,"permalink":"/nuclear-rna-export-and-processing/","dgPassFrontmatter":true,"ctime":"2026-12-14T13:30:11.878+03:30","mtime":"2026-12-14T13:31:31.630+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":23,"created":"2026-12-14","categories":["[[📋/University notes]]"]}}
 ---
 
 Dec 13, 2026 · @Zero · Lecture notes built from class audio transcription (Azar 22) + slide images, cross-checked for accuracy
 
 ## 1. Export of Ribosomal Subunits (40S & 60S)
 
-&#91;embedded content: ribosomal subunit export · CRM1/Ran main route + TAP/p15 accessory route for 60S\]
+```mermaid
+flowchart LR
+    subgraph Nucleus
+        pre40[pre-40S]
+        pre60[pre-60S]
+    end
+    subgraph Cytoplasm
+        s40[40S]
+        s60[60S]
+    end
+    pre40 -->|CRM1/Exportin1 + RanGTP| s40
+    pre60 -->|CRM1/Exportin1 + RanGTP| s60
+    pre60 -.->|+ TAP/p15 NXF1/NXT1, 60S only| s60
+```
 
 Both the 40S (small) and 60S (large) ribosomal subunits are assembled in the nucleus (nucleolus) but must exit to the cytoplasm. The main export route for both is the **same Ran-dependent pathway already covered for mRNA**: **CRM1 (= Exportin1)** working together with **RanGTP**.
 
@@ -61,7 +74,12 @@ After reaching the cytoplasm, the aminoacyl-tRNA synthetase separates from the t
 
 ## 3. snRNA Processing, Export & Reimport Cycle
 
-&#91;embedded content: snRNA cycle · export, cytoplasmic maturation, reimport via the Cajal body\]
+```mermaid
+flowchart LR
+    A["Pre-U1 snRNA (Pol II, nucleus)"] -->|"Export: PHAX/CBC/XPO1/RanGTP"| B["Cytoplasm maturation: Sm ring + SMN complex, cap to TMG, 3' trim"]
+    B -->|"Reimport: Snurportin + Importin-b"| C["Cajal body (final maturation)"]
+    C --> D["Nucleoplasm (spliceosome use)"]
+```
 
 snRNAs (small nuclear RNAs), together with bound proteins, form **snRNPs** (small nuclear ribonucleoproteins) — components used to build the spliceosome.
 
@@ -105,7 +123,15 @@ The nucleus contains organelles, but **none of them have a membrane** (unlike cy
 
 ## 5. snoRNA Processing & Ribosome Biogenesis
 
-&#91;embedded content: snoRNA classes · H/ACA (direct) vs. C/D (via Cajal body) routes to the nucleolus\]
+```mermaid
+flowchart LR
+    subgraph HACA["H/ACA box pathway"]
+        H1["Cytoplasm: Dyskerin, Gar1p, Nop10p, Nhp2p"] --> H2[Nucleolus]
+    end
+    subgraph CD["C/D box pathway"]
+        C1["Cytoplasm: Fibrillarin, Nop56p, Nop58p"] --> C2["Cajal body"] --> C3[Nucleolus]
+    end
+```
 
 snoRNAs (small nucleolar RNAs) are used in building ribosomal components inside the nucleolus. The RNA + its bound proteins together form **snoRNPs** (small nucleolar ribonucleoproteins, sometimes read aloud as "snorps"), used for ribosome synthesis.
 
@@ -121,7 +147,12 @@ snoRNAs (small nucleolar RNAs) are used in building ribosomal components inside 
 
 ## 6. miRNA Biogenesis & Gene Expression Control
 
-&#91;embedded content: miRNA biogenesis · pri-miRNA to mature miRNA, nucleus to cytoplasm\]
+```mermaid
+flowchart LR
+    A["Pri-miRNA (Pol II transcript)"] --> B["Pre-miRNA (Pasha processing)"]
+    B -->|"Exportin-5 + RanGTP"| C["miRNA duplex (Dicer cleavage, cytoplasm)"]
+    C --> D[Mature miRNA] --> E["Silences target mRNA (blocks translation or triggers degradation)"]
+```
 
 miRNAs (microRNAs) are a separate class of small RNAs from everything above — their job is **controlling gene expression**, not building ribosomes or splicing.
 
