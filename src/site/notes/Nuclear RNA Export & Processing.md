@@ -1,5 +1,5 @@
 ---
-{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":23,"created":"2026-12-14T13:30:11.878+03:30","categories":["[[University notes]]"],"dg-publish":true,"permalink":"/nuclear-rna-export-and-processing/","dgPassFrontmatter":true,"ctime":"2026-12-14T13:30:11.878+03:30","mtime":"2026-12-14T13:31:31.630+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":23,"created":"2026-12-14","categories":["[[📋/University notes]]"]}}
+{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":23,"created":"2026-12-13T21:09:15.000+03:30","categories":["[[University notes]]"],"dg-publish":true,"Studying":2,"permalink":"/nuclear-rna-export-and-processing/","dgPassFrontmatter":true,"ctime":"2026-12-13T21:09:15.000+03:30","mtime":"2026-12-15T16:25:59.763+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":23,"created":"2026-12-14","categories":["[[📋/University notes]]"],"Studying":2}}
 ---
 
 Dec 13, 2026 · @Zero · Lecture notes built from class audio transcription (Azar 22) + slide images, cross-checked for accuracy

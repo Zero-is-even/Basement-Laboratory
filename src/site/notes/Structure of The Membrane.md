@@ -1,5 +1,5 @@
 ---
-{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":13.14,"created":"2026-12-13T17:31:06.902+03:30","categories":["[[University notes]]"],"dg-publish":true,"Studying":4,"permalink":"/structure-of-the-membrane/","dgPassFrontmatter":true,"ctime":"2026-12-13T17:31:06.902+03:30","mtime":"2026-12-13T18:26:57.048+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":13.14,"created":"2026-12-13","categories":["[[📋/University notes]]"],"Studying":4}}
+{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":13.14,"created":"2026-12-13T17:31:06.902+03:30","categories":["[[University notes]]"],"dg-publish":true,"Studying":4,"permalink":"/structure-of-the-membrane/","dgPassFrontmatter":true,"ctime":"2026-12-13T17:31:06.902+03:30","mtime":"2026-12-16T13:41:48.627+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":13.14,"created":"2026-12-13","categories":["[[📋/University notes]]"],"Studying":4}}
 ---
 
 - ![Approximate lipid compositions of different cell membranes.png](/img/user/Approximate%20lipid%20compositions%20of%20different%20cell%20membranes.png)
@@ -35,4 +35,8 @@
 	    K --> L["Associate with integral membrane proteins"]
 	    K --> M["Interact with polar membrane surfaces"]
 	```
-#until start of p.84
+	- its easier to detach peripheral proteins from the membrane (…duh)
+- it is hard to study on integral membrane proteins since they change shape when they are taken out of the membrane ![Integral proteins outside the membrane.jpeg](/img/user/Integral%20proteins%20outside%20the%20membrane.jpeg)
+	- One of the ways to extract and study integral proteins: using detergents 
+		e.g., Sodium dodecyl sulfate (SDS), Triton X-100, $\beta$-octylglucoside (the last two are not charged) 
+			SDS is charged, and thus can damage the proteins 
