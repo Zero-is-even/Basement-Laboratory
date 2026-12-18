@@ -35,7 +35,7 @@ views:
     indentProperties: false
     cardSize: 320
     imageAspectRatio: 0.8
-  - type: table
+  - type: cards
     name: All
     order:
       - file.name
