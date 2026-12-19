@@ -1,5 +1,5 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":18,"created":"2026-12-19T00:47:09.999+03:30","categories":["[[University notes]]"],"Studying":1.75,"dg-publish":true,"permalink":"/proteins-and-buffers/","dgPassFrontmatter":true,"ctime":"2026-12-19T00:47:09.999+03:30","mtime":"2026-12-19T11:18:27.937+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":18,"created":"2026-12-19","categories":["[[📋/University notes]]"],"Studying":1.75}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":18,"created":"2026-12-19T00:47:09.999+03:30","categories":["[[University notes]]"],"Studying":2.75,"dg-publish":true,"permalink":"/proteins-and-buffers/","dgPassFrontmatter":true,"ctime":"2026-12-19T00:47:09.999+03:30","mtime":"2026-12-19T16:26:39.042+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":18,"created":"2026-12-19","categories":["[[📋/University notes]]"],"Studying":2.75}}
 ---
 
 - Proteins = amino acid’s polymers = amino acids units connected using peptide bonds
