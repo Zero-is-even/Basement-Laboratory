@@ -1,5 +1,5 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":20.19,"created":"2026-12-19T11:26:03.793+03:30","categories":["[[University notes]]"],"dg-publish":true,"permalink":"/idk-something-about-proteins/","dgPassFrontmatter":true,"ctime":"2026-12-19T11:26:03.793+03:30","mtime":"2026-12-19T16:26:05.893+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":20.19,"created":"2026-12-19","categories":["[[📋/University notes]]"]}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":20.19,"created":"2026-12-19T11:26:03.793+03:30","categories":["[[University notes]]"],"dg-publish":true,"permalink":"/idk-something-about-proteins/","dgPassFrontmatter":true,"ctime":"2026-12-19T11:26:03.793+03:30","mtime":"2026-12-20T17:43:37.046+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":20.19,"created":"2026-12-19","categories":["[[📋/University notes]]"]}}
 ---
 
 - 20 amino acids are used to make proteins
@@ -76,9 +76,12 @@ Two notes on what I changed beyond just restoring the missing piece:
 - Peptide bond can the same characteristics as double bond
 - Amide plane can rotate but parts inside the plane can’t
 - Proteins Structures:
-	1. Primary Structures: amino acids sequence/order
-	2. #problem-need-to-ask 
---- 
+	1. [[Idk, something about proteins#Primary Structures: amino acids sequence/order\|#Primary Structures: amino acids sequence/order]]
+	2. [[Idk, something about proteins#Secondary Structures Dihedral angles\|#Secondary Structures Dihedral angles]]
+	3. 
+
+## Primary Structures: amino acids sequence/order
+
 ### Paper Chromatography
 1. You’ll hold the wattman paper on top of the jar with liquid containing amino acids, in a way that the tip of the paper touches the liquid
 2. You’ll see the liquid go up the paper
@@ -107,13 +110,7 @@ $^{ 1 \star = R1 , 2 \star = R2 , \star =…}$
 `$smiles=O=[N+]([O-])c1cc([N+](=O)[O-])ccc1NC([1*])C(=O)O` + `$smiles=NC([2*])C(=O)O`
 This is colored and can be recognized using chromatography and Rf table:
 	`$smiles=O=[N+]([O-])c1cc([N+](=O)[O-])ccc1NC([*])C(=O)O`
-```smiles
-Fc1ccc([N+](=O)[O-])cc1[N+](=O)[O-].NC([1*])C(=O)NC([2*])C(=O)[*]>>O=[N+]([O-])c1cc([N+](=O)[O-])ccc1NC([1*])C(=O)NC([2*])C(=O)[*].F
 
-```
-```smiles
-O=[N+]([O-])c1cc([N+](=O)[O-])ccc1NC([1*])C(=O)NC([2*])C(=O)[*]>[OH3+]>O=[N+]([O-])c1cc([N+](=O)[O-])ccc1NC([1*])C(=O)O.NC([2*])C(=O)O
-```
 #### Rest of The Chain
 1. Made polypeptides into dipeptides 
 2. Did the same thing for each dipeptide
@@ -140,6 +137,66 @@ Order:
 3rd: Val
 4th: Ser
 
-#until start of session 20
+---
+### The Other Way For Protein Sequence Recognition
+Uses NaBH$_4$
+And recognizes the  C terminal amino acid
+#problem-need-to-ask not complete
 
-`$smiles=Fc1ccc([N+](=O)[O-])cc1[N+](=O)[O-].NC([*])C(=O)O>>O=[N+]([O-])c1cc([N+](=O)[O-])ccc1NC([*])C(=O)O`
+---
+### Edman Method
+Uses: PITC
+	Makes a derivative : PTC
+		Forms a ring : PTH
+
+- PITC = Phenylisothiocyanate 
+- PTC = Phenylthiocarbamine 
+- PTH = Phenylthiohydantoein 
+
+PTH amino acid can be extracted. For extracting this, use trifloutoacetic acid
+	Unlike Sanger’s method, acid used here isn’t a super strong acid, because of this, only the first bond breaks instead of all of them… 
+	SO:
+	**Congrajulations!** you wont need to do the diamino acid with this method anymore, since you won’t fuck up the order :)
+
+---
+- Cyanate:
+- Thiocyanate:
+- Isothiocyanate:
+
+## Secondary Structures: Dihedral angles
+
+- 4 atoms, 3 bonds => Dihedral angle 
+	![Dihedral Angle.png](/img/user/Dihedral%20Angle.png)
+- Forms of dihedral angles:
+	- Staggered
+		This is more stable 
+		Yet in this form, not all 100% percent of the molecules are staggered
+		![Staggered form of dihedral angle.png](/img/user/Staggered%20form%20of%20dihedral%20angle.png)
+	- Eclipse
+- ![Phi and Psi angles.png](/img/user/Phi%20and%20Psi%20angles.png)
+	- $\Phi$ angle: the angle between C$_{\alpha}$-C & C-N, from two different amid planes
+	- $\Psi$ angle: the angle between C$_{\alpha}$-N & N-C, from two different amid planes
+	Clockwise rotation = Clockwise when you are looking from the angle that makes C$_{\alpha}$ closest to you
+	![Psi and Phi angles in amid planes.png](/img/user/Psi%20and%20Phi%20angles%20in%20amid%20planes.png)
+- ![The Ramachandran table.jpeg](/img/user/The%20Ramachandran%20table.jpeg)
+	- $\updownarrow$  and $\uparrow$$\uparrow$ => $\beta$-plitted sheets
+	- $\mathrm{II}$ => Poly-L-(proline/glycine) $\mathrm{II}$
+	- C => Collagen helix
+	- 2 => $2.2_7$ ribbon
+	- $\alpha_L$ => Left handed $\alpha$ helix
+	- 3$_{10}$ =>Right-handed $3_{10}$ helix 
+	- $\alpha$ => $\alpha$ helix 
+	- $\Pi$ => Right-handed $\Pi$ helix 
+	 This diagram was drawn for tripeptides
+	WHITE = not possible
+	GREEN = almost allowed
+	BLUE = allowed
+	*In real and normal proteins, you can see angles that are not possible based on the Ramachandran’s chart. And also you don’t ever see some angle angles, that are technically possible based on the Ramachandran’s diagram*
+- IF $\Psi$ AND $\Phi$ ANGLES ARE BOTH:
+	positive though the molecule => helix چپ گرد
+	negative through the molecule => helix راست گرد 
+- ![Pasted image 20261220174140.png](/img/user/Pasted%20image%2020261220174140.png)
+	if p = 0: we wouldn’t have a helix anymore, it would all be one ring 
+- n: تعداد اسید آمینه در هر دور
+- p = pitch: ارتفاع هر دور
+- d: فاصلهء هر اسید آمینه از اسید آمینهء بعدی

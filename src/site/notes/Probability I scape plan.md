@@ -1,5 +1,5 @@
 ---
-{"created":"2026-12-19T08:59:23.371+03:30","categories":["[[University]]"],"Course":"[[Probability I]]","Subject":["[[Probability]]"],"Professor":"[[Prof. Shojaie]]","dg-publish":true,"permalink":"/probability-i-scape-plan/","dgPassFrontmatter":true,"ctime":"2026-12-19T08:59:23.371+03:30","mtime":"2026-12-19T16:33:10.715+03:30","dg-note-properties":{"created":"2026-12-19","categories":["[[📋/University]]"],"Course":"[[Probability I]]","Subject":["[[Probability]]"],"Professor":"[[Prof. Shojaie]]"}}
+{"created":"2026-12-19T08:59:23.371+03:30","categories":["[[University]]"],"Course":"[[Probability I]]","Subject":["[[Probability]]"],"Professor":"[[Prof. Shojaie]]","dg-publish":true,"permalink":"/probability-i-scape-plan/","dgPassFrontmatter":true,"ctime":"2026-12-19T08:59:23.371+03:30","mtime":"2026-12-19T21:19:43.795+03:30","dg-note-properties":{"created":"2026-12-19","categories":["[[📋/University]]"],"Course":"[[Probability I]]","Subject":["[[Probability]]"],"Professor":"[[Prof. Shojaie]]"}}
 ---
 
 
@@ -15,7 +15,7 @@
 | 7   | Mixed timed practice across 3, 4 and 5                                               |                                                                                                |                                                                                                 |
 This is the study plan that Claude wrote me, lets see if I can do it:
 
-Sat, Day 1 [[2026-12-19\|2026-12-19]]:
+Sat, Day 1 [[2026-12-19\|2026-12-19]]: SUCESS ! Yay!!
 Sun, Day 2 [[2026-12-20\|2026-12-20]]:
 Mon, Day 3:
 Tue, Day 4:
