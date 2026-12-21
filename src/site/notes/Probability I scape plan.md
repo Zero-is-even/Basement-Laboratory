@@ -1,5 +1,5 @@
 ---
-{"created":"2026-12-19T08:59:23.371+03:30","categories":["[[University]]"],"Course":"[[Probability I]]","Subject":["[[Probability]]"],"Professor":"[[Prof. Shojaie]]","dg-publish":true,"permalink":"/probability-i-scape-plan/","dgPassFrontmatter":true,"ctime":"2026-12-19T08:59:23.371+03:30","mtime":"2026-12-19T21:19:43.795+03:30","dg-note-properties":{"created":"2026-12-19","categories":["[[📋/University]]"],"Course":"[[Probability I]]","Subject":["[[Probability]]"],"Professor":"[[Prof. Shojaie]]"}}
+{"created":"2026-12-19T08:59:23.371+03:30","categories":["[[University]]"],"Course":"[[Probability I]]","Subject":["[[Probability]]"],"Professor":"[[Prof. Shojaie]]","dg-publish":true,"Review Status":false,"permalink":"/probability-i-scape-plan/","dgPassFrontmatter":true,"ctime":"2026-12-19T08:59:23.371+03:30","mtime":"2026-12-21T14:26:27.189+03:30","dg-note-properties":{"created":"2026-12-19","categories":["[[📋/University]]"],"Course":"[[Probability I]]","Subject":["[[Probability]]"],"Professor":"[[Prof. Shojaie]]","Review Status":false}}
 ---
 
 

@@ -1,5 +1,5 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":12.13,"created":"2026-11-22T12:07:36.245+03:30","categories":["[[University notes]]"],"Studying":3.5,"dg-publish":true,"permalink":"/lipids/","dgPassFrontmatter":true,"ctime":"2026-11-22T12:07:36.245+03:30","mtime":"2026-12-09T12:29:22.017+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":12.13,"created":"2026-11-22","categories":["[[📋/University notes]]"],"Studying":3.5}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":12.13,"created":"2026-11-22T12:07:36.245+03:30","categories":["[[University notes]]"],"Studying":3.5,"dg-publish":true,"Review Status":false,"permalink":"/lipids/","dgPassFrontmatter":true,"ctime":"2026-11-22T12:07:36.245+03:30","mtime":"2026-12-21T14:26:27.631+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":12.13,"created":"2026-11-22","categories":["[[📋/University notes]]"],"Studying":3.5,"Review Status":false}}
 ---
 
 - Lipids:

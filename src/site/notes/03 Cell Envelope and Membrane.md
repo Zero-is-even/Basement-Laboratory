@@ -1,5 +1,5 @@
 ---
-{"tags":["AI"],"Course":"[[Microbiology course]]","Subject":["[[Microbiology]]"],"Professor":"[[Prof. Yavari]]","Session/s":null,"created":"2026-11-28T15:25:26.000+03:30","categories":["[[University notes]]"],"dg-publish":true,"permalink":"/03-cell-envelope-and-membrane/","dgPassFrontmatter":true,"ctime":"2026-11-28T15:25:26.000+03:30","mtime":"2026-11-28T20:39:04.294+03:30","dg-note-properties":{"tags":["AI"],"Course":"[[Microbiology course]]","Subject":["[[Microbiology]]"],"Professor":"[[Prof. Yavari]]","Session/s":null,"created":"2026-11-28","categories":["[[📋/University notes]]"]}}
+{"tags":["AI"],"Course":"[[Microbiology course]]","Subject":["[[Microbiology]]"],"Professor":"[[Prof. Yavari]]","Session/s":null,"created":"2026-11-28T15:25:26.000+03:30","categories":["[[University notes]]"],"dg-publish":true,"Review Status":false,"permalink":"/03-cell-envelope-and-membrane/","dgPassFrontmatter":true,"ctime":"2026-11-28T15:25:26.000+03:30","mtime":"2026-12-21T14:26:27.606+03:30","dg-note-properties":{"tags":["AI"],"Course":"[[Microbiology course]]","Subject":["[[Microbiology]]"],"Professor":"[[Prof. Yavari]]","Session/s":null,"created":"2026-11-28","categories":["[[📋/University notes]]"],"Review Status":false}}
 ---
 
 # 03 Cell Envelope and Membrane

@@ -1,5 +1,5 @@
 ---
-{"tags":["AI"],"Course":"[[Microbiology course]]","Subject":["[[Microbiology]]"],"Professor":"[[Prof. Yavari]]","Session/s":null,"created":"2026-11-28T15:26:00.000+03:30","categories":["[[University notes]]"],"dg-publish":true,"permalink":"/05-cell-wall-gram-stain-lps-and-mycobacteria/","dgPassFrontmatter":true,"ctime":"2026-11-28T15:26:00.000+03:30","mtime":"2026-11-28T20:39:04.282+03:30","dg-note-properties":{"tags":["AI"],"Course":"[[Microbiology course]]","Subject":["[[Microbiology]]"],"Professor":"[[Prof. Yavari]]","Session/s":null,"created":"2026-11-28","categories":["[[📋/University notes]]"]}}
+{"tags":["AI"],"Course":"[[Microbiology course]]","Subject":["[[Microbiology]]"],"Professor":"[[Prof. Yavari]]","Session/s":null,"created":"2026-11-28T15:26:00.000+03:30","categories":["[[University notes]]"],"dg-publish":true,"Review Status":false,"permalink":"/05-cell-wall-gram-stain-lps-and-mycobacteria/","dgPassFrontmatter":true,"ctime":"2026-11-28T15:26:00.000+03:30","mtime":"2026-12-21T14:26:27.587+03:30","dg-note-properties":{"tags":["AI"],"Course":"[[Microbiology course]]","Subject":["[[Microbiology]]"],"Professor":"[[Prof. Yavari]]","Session/s":null,"created":"2026-11-28","categories":["[[📋/University notes]]"],"Review Status":false}}
 ---
 
 # 05 Cell Wall, Gram Stain, LPS and Mycobacteria

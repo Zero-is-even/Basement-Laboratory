@@ -1,5 +1,5 @@
 ---
-{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":9,"created":"2026-10-30T10:37:51.396+03:30","categories":["[[University notes]]"],"Studying":2.5,"dg-publish":true,"permalink":"/mitochondria-yes-again-and-chondrome/","dgPassFrontmatter":true,"ctime":"2026-10-30T10:37:51.396+03:30","mtime":"2026-12-10T09:05:43.247+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":9,"created":"2026-10-30","categories":["[[📋/University notes]]"],"Studying":2.5}}
+{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":9,"created":"2026-10-30T10:37:51.396+03:30","categories":["[[University notes]]"],"Studying":2.5,"dg-publish":true,"Review Status":false,"permalink":"/mitochondria-yes-again-and-chondrome/","dgPassFrontmatter":true,"ctime":"2026-10-30T10:37:51.396+03:30","mtime":"2026-12-21T14:26:27.874+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":9,"created":"2026-10-30","categories":["[[📋/University notes]]"],"Studying":2.5,"Review Status":false}}
 ---
 
 - Polyphyletic: A group of organisms that did NOT evolve from a common ancestor, but instead came from different evolutionary lineages.

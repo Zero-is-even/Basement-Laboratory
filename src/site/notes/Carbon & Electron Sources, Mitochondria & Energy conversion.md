@@ -1,5 +1,5 @@
 ---
-{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":7.8,"created":"2026-11-09T10:37:06.543+03:30","categories":["[[University notes]]"],"dg-publish":true,"permalink":"/carbon-and-electron-sources-mitochondria-and-energy-conversion/","dgPassFrontmatter":true,"ctime":"2026-11-09T10:37:06.543+03:30","mtime":"2026-12-10T09:07:28.232+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":7.8,"created":"2026-11-09","categories":["[[📋/University notes]]"]}}
+{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":7.8,"created":"2026-11-09T10:37:06.543+03:30","categories":["[[University notes]]"],"dg-publish":true,"Review Status":false,"permalink":"/carbon-and-electron-sources-mitochondria-and-energy-conversion/","dgPassFrontmatter":true,"ctime":"2026-11-09T10:37:06.543+03:30","mtime":"2026-12-21T14:26:27.811+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":7.8,"created":"2026-11-09","categories":["[[📋/University notes]]"],"Review Status":false}}
 ---
 
 - Cells based off carbon and electron sources

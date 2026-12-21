@@ -1,5 +1,5 @@
 ---
-{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":15,"created":"2026-12-16T15:01:27.965+03:30","categories":["[[University notes]]"],"dg-publish":true,"Studying":4.5,"permalink":"/cell-cortex-transportaions-and-etc/","dgPassFrontmatter":true,"ctime":"2026-12-16T15:01:27.965+03:30","mtime":"2026-12-18T22:38:23.000+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":15,"created":"2026-12-16","categories":["[[📋/University notes]]"],"Studying":4.5}}
+{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":15,"created":"2026-12-16T15:01:27.965+03:30","categories":["[[University notes]]"],"dg-publish":true,"Studying":4.5,"Review Status":false,"permalink":"/cell-cortex-transportaions-and-etc/","dgPassFrontmatter":true,"ctime":"2026-12-16T15:01:27.965+03:30","mtime":"2026-12-21T14:26:27.226+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":15,"created":"2026-12-16","categories":["[[📋/University notes]]"],"Studying":4.5,"Review Status":false}}
 ---
 
 - Unlike prokaryotes, eukaryotes need [[cell cortext\|cell cortext]], which helps their durability 

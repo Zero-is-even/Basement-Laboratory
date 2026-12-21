@@ -1,5 +1,5 @@
 ---
-{"categories":["[[University]]"],"tags":["Summary","AI"],"Course":"[[Organic Chemistry II]]","dg-publish":true,"date":"2026-11-27","Studying":2.5,"permalink":"/orgo-ii-midterm/","dgPassFrontmatter":true,"created":"2026-11-22T16:01:44.911+03:30","ctime":"2026-11-22T16:01:44.911+03:30","mtime":"2026-11-28T12:43:14.770+03:30","dg-note-properties":{"categories":["[[📋/University]]"],"tags":["Summary","AI"],"Course":"[[Organic Chemistry II]]","date":"2026-11-27","Studying":2.5}}
+{"categories":["[[University]]"],"tags":["Summary","AI"],"Course":"[[Organic Chemistry II]]","dg-publish":true,"date":"2026-11-27","Studying":2.5,"Review Status":false,"permalink":"/orgo-ii-midterm/","dgPassFrontmatter":true,"created":"2026-11-22T16:01:44.911+03:30","ctime":"2026-11-22T16:01:44.911+03:30","mtime":"2026-12-21T14:26:27.627+03:30","dg-note-properties":{"categories":["[[📋/University]]"],"tags":["Summary","AI"],"Course":"[[Organic Chemistry II]]","date":"2026-11-27","Studying":2.5,"Review Status":false}}
 ---
 
 

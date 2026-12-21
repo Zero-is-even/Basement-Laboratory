@@ -1,5 +1,5 @@
 ---
-{"tags":["AI","Summary"],"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Andalib]]","created":"2026-12-17T18:37:46.000+03:30","categories":["[[University notes]]"],"dg-publish":true,"permalink":"/structural-biochemistry-lab-exam-summary/","dgPassFrontmatter":true,"ctime":"2026-12-17T18:37:46.000+03:30","mtime":"2026-12-19T02:11:08.434+03:30","dg-note-properties":{"tags":["AI","Summary"],"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Andalib]]","created":"2026-12-17","categories":["[[📋/University notes]]"]}}
+{"tags":["AI","Summary"],"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Andalib]]","created":"2026-12-17T18:37:46.000+03:30","categories":["[[University notes]]"],"dg-publish":true,"Review Status":false,"permalink":"/structural-biochemistry-lab-exam-summary/","dgPassFrontmatter":true,"ctime":"2026-12-17T18:37:46.000+03:30","mtime":"2026-12-21T14:26:27.221+03:30","dg-note-properties":{"tags":["AI","Summary"],"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Andalib]]","created":"2026-12-17","categories":["[[📋/University notes]]"],"Review Status":false}}
 ---
 
 

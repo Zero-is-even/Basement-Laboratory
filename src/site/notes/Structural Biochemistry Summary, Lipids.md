@@ -1,5 +1,5 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":null,"created":"2026-12-10T08:54:30.724+03:30","categories":["[[University notes]]"],"dg-publish":true,"tags":["AI","Summary"],"permalink":"/structural-biochemistry-summary-lipids/","dgPassFrontmatter":true,"ctime":"2026-12-10T08:54:30.724+03:30","mtime":"2026-12-12T14:58:17.285+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":null,"created":"2026-12-10","categories":["[[📋/University notes]]"],"tags":["AI","Summary"]}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":null,"created":"2026-12-10T08:54:30.724+03:30","categories":["[[University notes]]"],"dg-publish":true,"tags":["AI","Summary"],"Review Status":false,"permalink":"/structural-biochemistry-summary-lipids/","dgPassFrontmatter":true,"ctime":"2026-12-10T08:54:30.724+03:30","mtime":"2026-12-21T14:26:27.382+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":null,"created":"2026-12-10","categories":["[[📋/University notes]]"],"tags":["AI","Summary"],"Review Status":false}}
 ---
 
 

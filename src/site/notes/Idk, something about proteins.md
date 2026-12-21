@@ -1,5 +1,5 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":20.19,"created":"2026-12-19T11:26:03.793+03:30","categories":["[[University notes]]"],"dg-publish":true,"permalink":"/idk-something-about-proteins/","dgPassFrontmatter":true,"ctime":"2026-12-19T11:26:03.793+03:30","mtime":"2026-12-20T17:43:37.046+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":20.19,"created":"2026-12-19","categories":["[[📋/University notes]]"]}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":20.19,"created":"2026-12-19T11:26:03.793+03:30","categories":["[[University notes]]"],"dg-publish":true,"Review Status":false,"permalink":"/idk-something-about-proteins/","dgPassFrontmatter":true,"ctime":"2026-12-19T11:26:03.793+03:30","mtime":"2026-12-21T14:26:27.186+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":20.19,"created":"2026-12-19","categories":["[[📋/University notes]]"],"Review Status":false}}
 ---
 
 - 20 amino acids are used to make proteins
@@ -78,6 +78,8 @@ Two notes on what I changed beyond just restoring the missing piece:
 - Proteins Structures:
 	1. [[Idk, something about proteins#Primary Structures: amino acids sequence/order\|#Primary Structures: amino acids sequence/order]]
 	2. [[Idk, something about proteins#Secondary Structures Dihedral angles\|#Secondary Structures Dihedral angles]]
+		1. [[Idk, something about proteins#Regular Repeating Structures $ alpha$ helices & $ beta$ pleated sheets\|#Regular Repeating Structures $ alpha$ helices & $ beta$ pleated sheets]]
+		2. [[Alpha Helices and Beta Pleated Strands#Regular Non-repeating Structures\|Alpha Helices and Beta Pleated Strands#Regular Non-repeating Structures]]
 	3. 
 
 ## Primary Structures: amino acids sequence/order
@@ -164,6 +166,7 @@ PTH amino acid can be extracted. For extracting this, use trifloutoacetic acid
 - Isothiocyanate:
 
 ## Secondary Structures: Dihedral angles
+### Regular Repeating Structures: *$\alpha$ helices & $\beta$ pleated sheets*
 
 - 4 atoms, 3 bonds => Dihedral angle 
 	![Dihedral Angle.png](/img/user/Dihedral%20Angle.png)

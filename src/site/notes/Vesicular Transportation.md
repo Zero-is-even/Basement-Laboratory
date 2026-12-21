@@ -1,5 +1,5 @@
 ---
-{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":24,"created":"2026-12-15T16:22:52.737+03:30","categories":["[[University notes]]"],"Studying":2,"dg-publish":true,"permalink":"/vesicular-transportation/","dgPassFrontmatter":true,"ctime":"2026-12-15T16:22:52.737+03:30","mtime":"2026-12-16T17:16:08.747+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":24,"created":"2026-12-15","categories":["[[📋/University notes]]"],"Studying":2}}
+{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":24,"created":"2026-12-15T16:22:52.737+03:30","categories":["[[University notes]]"],"Studying":2,"dg-publish":true,"Review Status":false,"permalink":"/vesicular-transportation/","dgPassFrontmatter":true,"ctime":"2026-12-15T16:22:52.737+03:30","mtime":"2026-12-21T14:26:27.233+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":24,"created":"2026-12-15","categories":["[[📋/University notes]]"],"Studying":2,"Review Status":false}}
 ---
 
 - Main place for lipid production = Smooth ER = نقطهٔ جوشش غشایی

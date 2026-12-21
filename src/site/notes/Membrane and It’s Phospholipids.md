@@ -1,5 +1,5 @@
 ---
-{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":11.12,"created":"2026-11-24T20:05:56.156+03:30","categories":["[[University notes]]"],"dg-publish":true,"Studying":3,"permalink":"/membrane-and-it-s-phospholipids/","dgPassFrontmatter":true,"ctime":"2026-11-24T20:05:56.156+03:30","mtime":"2026-12-13T17:41:46.567+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":11.12,"created":"2026-12-12","categories":["[[📋/University notes]]"],"Studying":3}}
+{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":11.12,"created":"2026-11-24T20:05:56.156+03:30","categories":["[[University notes]]"],"dg-publish":true,"Studying":3,"Review Status":false,"permalink":"/membrane-and-it-s-phospholipids/","dgPassFrontmatter":true,"ctime":"2026-11-24T20:05:56.156+03:30","mtime":"2026-12-21T14:26:27.611+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":11.12,"created":"2026-12-12","categories":["[[📋/University notes]]"],"Studying":3,"Review Status":false}}
 ---
 
 - scientists originally thought the membrane had 3 layers based on electron microscope pictures 

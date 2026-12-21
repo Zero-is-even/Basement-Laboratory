@@ -1,5 +1,5 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":10.9,"created":"2026-11-03T11:57:44.437+03:30","categories":["[[University notes]]"],"Studying":2,"dg-publish":true,"permalink":"/trisaccharids-to-glycans/","dgPassFrontmatter":true,"ctime":"2026-11-03T11:57:44.437+03:30","mtime":"2026-11-30T11:48:48.859+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":10.9,"created":"2026-11-03","categories":["[[📋/University notes]]"],"Studying":2}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":10.9,"created":"2026-11-03T11:57:44.437+03:30","categories":["[[University notes]]"],"Studying":2,"dg-publish":true,"Review Status":false,"permalink":"/trisaccharids-to-glycans/","dgPassFrontmatter":true,"ctime":"2026-11-03T11:57:44.437+03:30","mtime":"2026-12-21T14:26:27.862+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":10.9,"created":"2026-11-03","categories":["[[📋/University notes]]"],"Studying":2,"Review Status":false}}
 ---
 
 II. Non-reducing trisaccharides 
