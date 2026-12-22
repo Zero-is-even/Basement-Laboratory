@@ -1,5 +1,5 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":7,"created":"2026-10-24T11:30:58.676+03:30","categories":["[[University notes]]"],"dg-publish":true,"Review Status":false,"permalink":"/carbohydrates-reactions-with-acids/","dgPassFrontmatter":true,"ctime":"2026-10-24T11:30:58.676+03:30","mtime":"2026-12-21T14:26:27.906+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":7,"created":"2026-10-24","categories":["[[📋/University notes]]"],"Review Status":false}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":7,"created":"2026-10-24T11:30:58.676+03:30","categories":["[[University notes]]"],"dg-publish":true,"Review Status":false,"Times read":"iii","permalink":"/carbohydrates-reactions-with-acids/","dgPassFrontmatter":true,"ctime":"2026-10-24T11:30:58.676+03:30","mtime":"2026-12-21T23:43:07.383+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":7,"created":"2026-10-24","categories":["[[📋/University notes]]"],"Review Status":false,"Times read":"iii"}}
 ---
 
 - ==[[Furfural\|Furfural]] = ![Furfural.jpeg](/img/user/Furfural.jpeg)

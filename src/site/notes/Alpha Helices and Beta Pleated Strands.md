@@ -1,5 +1,5 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":21.22,"created":"2026-12-20T18:04:44.326+03:30","categories":["[[University notes]]"],"Studying":2,"dg-publish":true,"Review Status":false,"permalink":"/alpha-helices-and-beta-pleated-strands/","dgPassFrontmatter":true,"ctime":"2026-12-20T18:04:44.326+03:30","mtime":"2026-12-21T14:30:40.178+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":21.22,"created":"2026-12-20","categories":["[[📋/University notes]]"],"Studying":2,"Review Status":false}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":21.22,"created":"2026-12-20T18:04:44.326+03:30","categories":["[[University notes]]"],"Studying":2,"dg-publish":true,"Review Status":false,"permalink":"/alpha-helices-and-beta-pleated-strands/","dgPassFrontmatter":true,"ctime":"2026-12-20T18:04:44.326+03:30","mtime":"2026-12-22T00:18:08.645+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":21.22,"created":"2026-12-20","categories":["[[📋/University notes]]"],"Studying":2,"Review Status":false}}
 ---
 
 # Helices
@@ -17,14 +17,14 @@
 | Left-handed α helix (αL)                                   |      57 |      47 |
 - Yes in *collagen*, *Polyproline $\mathrm{II}$* and *Polyglycine $\mathrm{II}$*  $\Psi$ and $\Phi$ angles are negative and positive, but since the **$\Psi$ is positive enough to over power the negative $\Phi$**, they are levorotatory 
 	- yet when + and - are too close, it can’t really be a helix 
-	if **negative $\Phi$ over powers the $\Psi$** => we will have a $\beta$ twist
+	if **negative $\Phi$ over powers the $\Psi$** => we will have a **$\beta$ twist**
 - $\beta$ twist -> yes there is a twist, but it’s not enough for it to be a helix 
 - For an $\alpha$ helix:
 	$p \approx 3.6 \text{ amino acids}$
 	$d \approx 1.2 \AA$
 	$n \approx 3$
 - $d=\frac{p}{n}$
-- Biologic membrane’s width $\approx 50\AA = 5nm$ => $50 \AA \div 5.4 \AA = 10 \text{ amino acid residues}$ 
+- Biologic membrane’s width $\approx 50\AA = 5nm$ => $50 \AA \div 5.4 \AA = 10 \text{ amino acid residues}$ #problem-need-to-ask 
 - In an $\alpha$ helix, -NH of the amino acid residue$_n$ can form a hydrogen bond with C=O of amino acid residue$_{n-4}$ 
 	Or C=O of n with N-H of **n+4**
 	![hydrogen bonds in helixes.webp](/img/user/hydrogen%20bonds%20in%20helixes.webp)
@@ -39,7 +39,7 @@
 	$13 \rightarrow$ 13 atoms are between N-H and C=O
 		![alpha helix.png](/img/user/alpha%20helix.png)
 - In $\Pi$ helix ($4.4_{16}$) $\rightarrow 5.4 \AA \div 4.4 \text{ amino acid residues} \approx 1.1\AA = d$
-	also 4.4 would be approximately 5. You can’t use the same rules for rounding these numbers as you use in mathematics
+	==also 4.4 would be approximately 5. You can’t use the same rules for rounding these numbers as you use in mathematics==
 ## Unusual Helix Types: 3₁₀, π, 2.2₇, and Polyproline/Polyglycine
 
 *Built directly from this lecture’s slides (images only, no audio this time) — every number below is checked against standard structural-biochemistry reference values, and anywhere the professor’s own phrasing was ambiguous or a sentence ran across two slide photos, that’s flagged rather than smoothed over.*
@@ -47,7 +47,7 @@
 
 This sets up everything else in these slides, so it’s worth having clear first.
 
-Every residue’s backbone conformation is described by two dihedral angles, φ (phi) and ψ (psi). A **Ramachandran plot** maps out which (φ, ψ) combinations are physically allowed (no steric clashes) versus forbidden, for a given residue.
+Every residue’s backbone conformation is described by two dihedral angles, φ (phi) and ψ (psi) #problem-need-to-ask . A **Ramachandran plot** maps out which (φ, ψ) combinations are physically allowed (no steric clashes) versus forbidden, for a given residue.
 
 - **Glycine has by far the *most* conformational freedom** of any residue. Its side chain is just a single hydrogen atom, so there’s almost nothing to clash with its neighbors — angle combinations that are flatly forbidden for every other (bulkier) amino acid become perfectly accessible for glycine. Your professor’s slide shows this directly: the Ramachandran diagram for Gly residues has a much larger “normally allowed” (blue) and “outer limit” (green) region than the equivalent plot for a typical residue.
 - **Proline sits at the opposite extreme — it has the *most* restricted dihedral angles of any residue.** Its side chain isn’t a free-swinging group at all: it loops back and bonds to its own backbone nitrogen, forming a rigid five-membered ring (the **pyrrolidine ring**, also called the tetrahydropyrrole ring). Because that ring fixes the geometry around the backbone nitrogen, proline’s φ angle is locked into a narrow range — it simply can’t rotate the way other residues can.
@@ -55,6 +55,7 @@ Every residue’s backbone conformation is described by two dihedral angles, φ 
 ![More About Proteins.jpg](/img/user/More%20About%20Proteins.jpg)
 
 Keep these two facts in mind going forward: several of the unusual helices below exist (or fail to exist) specifically *because* of one of these two residues.
+#here
 
 ## The 3₁₀ helix
 

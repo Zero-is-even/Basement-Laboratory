@@ -1,18 +1,17 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":20.19,"created":"2026-12-19T11:26:03.793+03:30","categories":["[[University notes]]"],"dg-publish":true,"Review Status":false,"permalink":"/idk-something-about-proteins/","dgPassFrontmatter":true,"ctime":"2026-12-19T11:26:03.793+03:30","mtime":"2026-12-21T14:26:27.186+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":20.19,"created":"2026-12-19","categories":["[[📋/University notes]]"],"Review Status":false}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":20.19,"created":"2026-12-19T11:26:03.793+03:30","categories":["[[University notes]]"],"dg-publish":true,"Review Status":false,"Times read":"i","permalink":"/idk-something-about-proteins/","dgPassFrontmatter":true,"ctime":"2026-12-19T11:26:03.793+03:30","mtime":"2026-12-22T00:05:30.005+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":20.19,"created":"2026-12-19","categories":["[[📋/University notes]]"],"Review Status":false,"Times read":"i"}}
 ---
 
 - 20 amino acids are used to make proteins
 	which can be hydrophile or hydrophobe 
-- Amino acids grouped based in their hydropathy
+
 ---
-All fixed, verified valid and stereochemically correct via a parser check (RDKit) — same charged (zwitterion) style you had, just with the dropped branch restored and the stray unbracketed @/@@ put back inside brackets where SMILES syntax requires it:
+### Amino acids grouped based on their hydropathy
 
 1. Hydrophobic
 
-|               |                                                    |
-| ------------- | -------------------------------------------------- |
 | Amino acid    | SMILES                                             |
+| ------------- | -------------------------------------------------- |
 | Glycine       | `$smiles=[NH3+]CC(=O)[O-]`                         |
 | Alanine       | `$smiles=C[C@H]([NH3+])C(=O)[O-]`                  |
 | Valine        | `$smiles=CC(C)[C@H]([NH3+])C(=O)[O-]`              |
@@ -40,7 +39,7 @@ All fixed, verified valid and stereochemically correct via a parser check (RDKit
 | Arginine   | `$smiles=NC(=[NH2+])NCCC[C@H]([NH3+])C(=O)[O-]` |
 | Lysine     | `$smiles=[NH3+]CCCC[C@H]([NH3+])C(=O)[O-]`      |
 
-Two notes on what I changed beyond just restoring the missing piece:
+#problem-need-to-ask Two notes on what I changed beyond just restoring the missing piece:
 
 - Arginine's guanidinium: your version (NC(N)=[NH2+]...) put the chain on the double-bonded nitrogen, which gives that nitrogen one bond too many (invalid valence — it'd fail to parse, which is likely part of what dropped). I moved the chain to the neutral N and the +/double bond to the terminal =[NH2+], which is the standard way to draw protonated guanidinium.
 - Left the side-chain carboxyls of Aspartate/Glutamate as neutral -COOH, not -COO⁻, since your table only ever charges the backbone amino/carboxyl group — matching your existing convention rather than adding ionization you didn't ask for. Say the word if you'd rather those be charged too (more accurate to physiological pH, since Asp/Glu side chains are normally deprotonated in the cell).
@@ -48,7 +47,7 @@ Two notes on what I changed beyond just restoring the missing piece:
 - آمینو اسید های شاخه دار = Valine, Isoleneucin and Leucine 
 	- هر سه ضروری غذایی هستند ($\neq$ ضروری)
 	- الگوی کلی مربوط به سوختن آنها یکسان است و در متابولیسم آنها را یادمیگیریم 
-- When writing amino acids in the context of biology and inside the body, you need write it as it’s ion 
+- When writing amino acids in the context of biology and inside the body, you need write them as their ion 
 	i.e. $-NH_2 \rightarrow—NH_3^+$ 
 	i.e. $HO- \rightarrow ^-O-$
 	This is because of the pH inside the body 
@@ -73,8 +72,8 @@ Two notes on what I changed beyond just restoring the missing piece:
 	- #problem-need-to-ask 
 	- #problem-need-to-ask 
 	- #problem-need-to-ask 
-- Peptide bond can the same characteristics as double bond
-- Amide plane can rotate but parts inside the plane can’t
+- Peptide bond had the same characteristics as double bond
+- Amide plane can rotate but the parts inside it can’t
 - Proteins Structures:
 	1. [[Idk, something about proteins#Primary Structures: amino acids sequence/order\|#Primary Structures: amino acids sequence/order]]
 	2. [[Idk, something about proteins#Secondary Structures Dihedral angles\|#Secondary Structures Dihedral angles]]
@@ -95,12 +94,14 @@ You’ll get specific $Rfs$ based on the solvent and other conditions
 
 $Rf_C$ = $x$ -> using an $Rf$ table you'll be able to recognize C amino acid
 
-Ninhydrin = the substance sprayed after the paper is dried, it makes the parts that have amino acids be recognizable
+[[Rf\|Rf]] = #problem-need-to-ask 
+
+[[Ninhydrin\|Ninhydrin]] = the substance sprayed after the paper is dried, it makes the parts that have amino acids be recognizable
 	You’ll also heat up the part alongside spraying ninhydrin
 
 ---
 ### Sangers Way of Recognizing Polypeptide’s Sequence
-DNFB = FDNB -> used by Sanger for recognizing polypeptide sequence
+[[DNFB = FDNB\|DNFB = FDNB]] -> used by Sanger for recognizing polypeptide’s sequence
 
 #### The First Amino Acid
 $^{ 1 \star = R1 , 2 \star = R2 , \star =…}$
@@ -146,24 +147,24 @@ And recognizes the  C terminal amino acid
 #problem-need-to-ask not complete
 
 ---
-### Edman Method
+### Edman’s Method
 Uses: PITC
 	Makes a derivative : PTC
 		Forms a ring : PTH
 
-- PITC = Phenylisothiocyanate 
-- PTC = Phenylthiocarbamine 
-- PTH = Phenylthiohydantoein 
+- [[PITC\|PITC]] = Phenylisothiocyanate 
+- [[PTC\|PTC]] = Phenylthiocarbamine 
+- [[PTH\|PTH]] = Phenylthiohydantoein 
 
-PTH amino acid can be extracted. For extracting this, use trifloutoacetic acid
-	Unlike Sanger’s method, acid used here isn’t a super strong acid, because of this, only the first bond breaks instead of all of them… 
+==PTH amino acid can be extracted.== For extracting this, use trifloutoacetic acid
+	Unlike Sanger’s method, the acid used here isn’t a super strong acid, because of this, only the first bond breaks instead of all of them… 
 	SO:
 	**Congrajulations!** you wont need to do the diamino acid with this method anymore, since you won’t fuck up the order :)
 
 ---
-- Cyanate:
-- Thiocyanate:
-- Isothiocyanate:
+- Cyanate: #problem-need-to-ask 
+- Thiocyanate: #problem-need-to-ask 
+- Isothiocyanate: #problem-need-to-ask 
 
 ## Secondary Structures: Dihedral angles
 ### Regular Repeating Structures: *$\alpha$ helices & $\beta$ pleated sheets*
@@ -171,11 +172,11 @@ PTH amino acid can be extracted. For extracting this, use trifloutoacetic acid
 - 4 atoms, 3 bonds => Dihedral angle 
 	![Dihedral Angle.png](/img/user/Dihedral%20Angle.png)
 - Forms of dihedral angles:
-	- Staggered
+	1. Staggered
 		This is more stable 
 		Yet in this form, not all 100% percent of the molecules are staggered
 		![Staggered form of dihedral angle.png](/img/user/Staggered%20form%20of%20dihedral%20angle.png)
-	- Eclipse
+	2. Eclipse
 - ![Phi and Psi angles.png](/img/user/Phi%20and%20Psi%20angles.png)
 	- $\Phi$ angle: the angle between C$_{\alpha}$-C & C-N, from two different amid planes
 	- $\Psi$ angle: the angle between C$_{\alpha}$-N & N-C, from two different amid planes

@@ -1,5 +1,5 @@
 ---
-{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":25.26,"created":"2026-12-21T17:04:49.200+03:30","categories":["[[University notes]]"],"Review Status":false,"dg-publish":true,"tags":["AI"],"permalink":"/cellular-vesicular-transport-mechanisms/","dgPassFrontmatter":true,"ctime":"2026-12-21T17:04:49.200+03:30","mtime":"2026-12-21T17:07:03.248+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":25.26,"created":"2026-12-21","categories":["[[📋/University notes]]"],"Review Status":false,"tags":["AI"]}}
+{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":25.26,"created":"2026-12-21T17:04:49.200+03:30","categories":["[[University notes]]"],"Review Status":false,"dg-publish":true,"tags":["AI"],"Studying":2.5,"permalink":"/cellular-vesicular-transport-mechanisms/","dgPassFrontmatter":true,"ctime":"2026-12-21T17:04:49.200+03:30","mtime":"2026-12-22T00:18:38.651+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":25.26,"created":"2026-12-21","categories":["[[📋/University notes]]"],"Review Status":false,"tags":["AI"],"Studying":2.5}}
 ---
 
 > [!SUMMARY] **Lecture Overview**

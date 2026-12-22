@@ -1,5 +1,5 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":8,"created":"2026-11-13T14:45:12.868+03:30","categories":["[[University]]"],"tags":["AI","Summary"],"dg-publish":true,"Review Status":false,"permalink":"/biochem-session-8-corrected-notes/","dgPassFrontmatter":true,"ctime":"2026-11-13T14:45:12.868+03:30","mtime":"2026-12-21T14:26:27.648+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":8,"created":null,"categories":["[[📋/University]]"],"tags":["AI","Summary"],"Review Status":false}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":8,"created":"2026-11-13T14:45:12.868+03:30","categories":["[[University]]"],"tags":["AI","Summary"],"dg-publish":true,"Review Status":false,"Times read":"iii","permalink":"/biochem-session-8-corrected-notes/","dgPassFrontmatter":true,"ctime":"2026-11-13T14:45:12.868+03:30","mtime":"2026-12-21T23:43:43.205+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":8,"created":null,"categories":["[[📋/University]]"],"tags":["AI","Summary"],"Review Status":false,"Times read":"iii"}}
 ---
 
 # Biochemistry Session 8 - Corrected Notes

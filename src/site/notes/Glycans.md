@@ -1,5 +1,5 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":11,"created":"2026-11-04T12:38:12.208+03:30","categories":["[[University notes]]"],"Studying":1.5,"dg-publish":true,"Review Status":false,"permalink":"/glycans/","dgPassFrontmatter":true,"ctime":"2026-11-04T12:38:12.208+03:30","mtime":"2026-12-21T14:26:27.849+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":11,"created":"2026-11-04","categories":["[[📋/University notes]]"],"Studying":1.5,"Review Status":false}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":11,"created":"2026-11-04T12:38:12.208+03:30","categories":["[[University notes]]"],"Studying":1.5,"dg-publish":true,"Review Status":false,"Times read":"iii","permalink":"/glycans/","dgPassFrontmatter":true,"ctime":"2026-11-04T12:38:12.208+03:30","mtime":"2026-12-21T23:44:08.205+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":11,"created":"2026-11-04","categories":["[[📋/University notes]]"],"Studying":1.5,"Review Status":false,"Times read":"iii"}}
 ---
 
 ==[[GAGs\|GAGs]]== = Glycosaminoglycans (a form [[heteroglycan\|heteroglycan]]) 

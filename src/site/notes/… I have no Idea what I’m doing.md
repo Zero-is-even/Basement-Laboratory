@@ -28,6 +28,8 @@ views:
       - Session/s
       - file.tags
       - dg-publish
+      - Review Status
+      - Times read
     sort:
       - property: Session/s
         direction: DESC

@@ -1,45 +1,46 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":18,"created":"2026-12-19T00:47:09.999+03:30","categories":["[[University notes]]"],"Studying":4.5,"dg-publish":true,"Review Status":false,"permalink":"/proteins-and-buffers/","dgPassFrontmatter":true,"ctime":"2026-12-19T00:47:09.999+03:30","mtime":"2026-12-21T14:26:27.193+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":18,"created":"2026-12-19","categories":["[[📋/University notes]]"],"Studying":4.5,"Review Status":false}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":18,"created":"2026-12-19T00:47:09.999+03:30","categories":["[[University notes]]"],"Studying":4.5,"dg-publish":true,"Review Status":false,"Times read":"i","permalink":"/proteins-and-buffers/","dgPassFrontmatter":true,"ctime":"2026-12-19T00:47:09.999+03:30","mtime":"2026-12-21T23:41:07.450+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":18,"created":"2026-12-19","categories":["[[📋/University notes]]"],"Studying":4.5,"Review Status":false,"Times read":"i"}}
 ---
 
 - Proteins = amino acid’s polymers = amino acids units connected using peptide bonds
 - Proteins:
-	- Single subunit
-	- Multisubunit 
+	1. Single subunit
+	2. Multisubunit 
 - Amino acid residue: $^-$OOC-CH(NH$_3^+$)-*R*
 	`$smiles=[*]C(C(=O)[O-])[NH3+]` $\star$ = R
 - ![Peptide bond.png](/img/user/Peptide%20bond.png)
 - Peptide bond goes through resonance: `$smiles=[*]C(=O)N[*]` and `$smiles=[*]C([O-])=[NH+][*]`
-	But it’s note a true double bond. The energy is something between a double bond’s and a single bond’s 
-	Yet because of this “double” bond, the structure can rotate on that axle. But! The peptide plates can rotate.
+	But it’s not a true double bond. The energy is something between a double bond’s and a single bond’s 
+	Yet because of this “double” bond, the structure can’t rotate on that axel. But! The [[peptide planes\|peptide planes]] still can rotate.
 		each peptide plane has a double bond 
-- each amino acid sequence alone is dipolar:
+- ==each amino acid sequence alone is dipolar:==
 	Carboxylic acid end: negative 
 	Amine end: positive
-- Polarity is measured using $\mu$. And the unit is D
+- Polarity is measured using $\mu$; And the unit is D
 	$\mu$ $\alpha$ polarity
 - an amino acid chain’s polarity when taking R into notice:
 	1. Total charge $=$ 0
 		e.g. ![example of a neutral peptide chain.jpeg](/img/user/example%20of%20a%20neutral%20peptide%20chain.jpeg)
-		When the total charge is zero the peptide sequence will precipitate
+		==When the total charge is zero the peptide sequence will precipitate==
 	2. Total charge $\neq$ 0
-- PI = Point of Isolation = the exact PH that the protein precipitates 
+- PI = [[Point of Isolation\|Point of Isolation]] = the exact PH that the protein precipitates 
+- PI =3.142 #problem-need-to-ask (formula)
 - When the proteins precipitates, they won’t be functional anymore so PI for the proteins in the body is set in a way that they wouldn’t precipitate 
 - Albumin = Polyvalent anion #problem-need-to-ask 
-	Helps transport other molecules in the blood, both polar and non-polar 
+	Helps transport other molecules in the blood, both polar and non-polar.
 	For non-polar molecules, albumin uses it’s hydrophobic pockets 
-- The proteins charge when:
+- ==The proteins charge when:
 	PH $>$ PI => negative 
-	PH $<$ PI => positive 
-- Henderson-Hasselbalkh equation… thought process (?): 
+	PH $<$ PI => positive ==
+- Henderson-Hasselbalkh equation… thought process (?): #problem-need-to-ask 
 	$HA \leftrightarrow H^+ + A^-$ 
-		”$\leftrightarrow$” shows that it’s for weak acids 
+		*”$\leftrightarrow$” shows that it’s for weak acids*
 	$K_d = K_{acid} = \frac{[H^+][A^-]}{[HA]}$ 
 		$K_d$ -> Dissosiaction constant
 		$[HA]$ -> after equilibrium 
 	$LogK_{acid} = log[H^+] + log\frac{A^-}{HA}$ 
 	$-log[H^+] = PH = -log(K_a) + log\frac{A^-]}{[HA]}$ 
-	$PH = pK_a + log\frac{[A^-]}{[HA]}$ = **Henderson-Hasselkalkh euqation**
+	$PH = pK_a + log\frac{[A^-]}{[HA]}$ = **[[Henderson-Hasselkalkh euqation\|Henderson-Hasselkalkh euqation]]**
 - log1 = 0 
 - Phosphate acid’s $K_{a1}$, $K_{a2}$ and $K_{a3}$:![Phosphate acid’s $K_{a1}$, $K_{a2}$ and $K_{a3}$.jpeg](/img/user/Phosphate%20acid%E2%80%99s%20$K_%7Ba1%7D$,%20$K_%7Ba2%7D$%20and%20$K_%7Ba3%7D$.jpeg)
 - Phosphate acid’s titration curve: ![phosphoric acid's titration curve.jpeg](/img/user/phosphoric%20acid's%20titration%20curve.jpeg)
@@ -66,6 +67,7 @@ For a 50 mm buffer:
 	$[NaH_2PO_4] = 0.62 \times 50mM \approx 31 mM$ 
 ---
 ### How to Calculate PI $^{\text{(for Glutamic acid for example)}}$
+#problem-need-to-ask 
 $pK_R = 4.25$
 $pK_{COOH} = 2.19$
 $pH_{NH_2} = 9.67$
