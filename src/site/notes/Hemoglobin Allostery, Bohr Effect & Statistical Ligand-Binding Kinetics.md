@@ -1,5 +1,5 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":25,"created":"2026-12-22T10:23:02.078+03:30","categories":["[[University notes]]"],"Review Status":false,"tags":["AI"],"dg-publish":true,"permalink":"/hemoglobin-allostery-bohr-effect-and-statistical-ligand-binding-kinetics/","dgPassFrontmatter":true,"ctime":"2026-12-22T10:23:02.078+03:30","mtime":"2026-12-22T10:32:52.591+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":25,"created":"2026-12-22","categories":["[[📋/University notes]]"],"Review Status":false,"tags":["AI"]}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":25.26,"created":"2026-12-22T10:23:02.078+03:30","categories":["[[University notes]]"],"Review Status":false,"tags":["AI"],"dg-publish":true,"permalink":"/hemoglobin-allostery-bohr-effect-and-statistical-ligand-binding-kinetics/","dgPassFrontmatter":true,"ctime":"2026-12-22T10:23:02.078+03:30","mtime":"2026-12-23T12:55:30.738+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":25.26,"created":"2026-12-22","categories":["[[📋/University notes]]"],"Review Status":false,"tags":["AI"]}}
 ---
 
 ## The O2 Saturation Curve: Hemoglobin’s “Switch-On/Switch-Off” Behavior
@@ -224,3 +224,28 @@ flowchart LR
     ES2 -->|"K3 = 3K0/2"| ES3["ES3\n3 bound — 4 ways"]
     ES3 -->|"K4 = 4K0"| ES4["ES4\n4 bound — 1 way"]
 ```
+### Follow-up Session: Why the System Favors the More-Probable Macrostate, and the Pascal’s-Triangle Connection
+
+This picks up exactly where the statistical-factor derivation above left off, with the professor re-deriving and then generalizing the same K1–K4 relationships.
+
+**Re-confirmed values (consistent with above, no changes):**
+
+```latex
+K_1 = \frac{1}{4}K_0 \qquad K_2 = \frac{2}{3}K_0 \qquad K_3 = \frac{3}{2}K_0 \qquad K_4 = 4K_0
+```
+
+**The statistical-mechanics rationale for why the system “prefers” to move toward states with more microstates:** the professor draws an explicit analogy to statistical thermodynamics — a system (whether a binding equilibrium or a thermodynamic system generally) tends to move toward whichever macrostate corresponds to the _largest number of equivalent microstates_ (the most ways to arrange things that look the same at the macroscopic level), simply because that macrostate is the statistically most probable one. In thermodynamics this is the same logic behind the tendency toward disorder/maximum entropy: the most disordered macrostate is favored because it has the most microstates, not because “disorder” itself is a driving force. Applied here: going from E+S (1 microstate: all 4 sites empty) to ES (4 microstates: any one of the 4 sites filled) is statistically favorable — more ways to realize that macrostate — which is exactly why K1 comes out smaller than the intrinsic K0 (apparently tighter binding). Conversely, going from ES₃ (4 microstates) to ES₄ (only 1 microstate: all 4 sites filled) is statistically unfavorable, which is why K4 comes out larger than K0 (apparently weaker binding). This is a statistical/entropic effect only — the chemistry of each individual site never changes.
+
+**Where the statistical factors (1, 4, 6, 4, 1) come from — Pascal’s triangle:** the professor shows this explicitly by building up the binomial expansion row by row. The coefficients of (a+b)ⁿ for increasing n are:
+
+|   |   |   |
+|---|---|---|
+|n|Expansion|Coefficients|
+|1|a + b|1, 1|
+|2|a² + 2ab + b²|1, 2, 1|
+|3|a³ + 3a²b + 3ab² + b³|1, 3, 3, 1|
+|4|a⁴ + 4a³b + 6a²b² + 4ab³ + b⁴|**1, 4, 6, 4, 1**|
+
+The row for n = 4 gives exactly the statistical factors (number of microstates) for a 4-site protein with 0, 1, 2, 3, or 4 ligands bound — confirming that the binding polynomial used to derive ν̄ is literally the binomial expansion of (1 + S/K0)⁴, with the statistical factors being nothing more than the corresponding binomial coefficients. This is the same (1+x)⁴ expansion used earlier to simplify ν̄ to the final hyperbolic equation — the professor is here showing explicitly where those coefficients come from, rather than treating them as a given.
+
+_(A short connectivity issue interrupted the recording partway through this session — the professor paused and reconnected; no content appears to have been lost, as the re-derivation resumes consistently afterward.)_

@@ -1,5 +1,5 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":21.22,"created":"2026-12-20T18:04:44.326+03:30","categories":["[[University notes]]"],"Studying":2,"dg-publish":true,"Review Status":false,"permalink":"/alpha-helices-and-beta-pleated-strands/","dgPassFrontmatter":true,"ctime":"2026-12-20T18:04:44.326+03:30","mtime":"2026-12-22T00:18:08.645+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":21.22,"created":"2026-12-20","categories":["[[📋/University notes]]"],"Studying":2,"Review Status":false}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":21.22,"created":"2026-12-20T18:04:44.326+03:30","categories":["[[University notes]]"],"Studying":2,"dg-publish":true,"Review Status":false,"permalink":"/alpha-helices-and-beta-pleated-strands/","dgPassFrontmatter":true,"ctime":"2026-12-20T18:04:44.326+03:30","mtime":"2026-12-23T00:29:37.938+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":21.22,"created":"2026-12-20","categories":["[[📋/University notes]]"],"Studying":2,"Review Status":false}}
 ---
 
 # Helices
@@ -55,7 +55,6 @@ Every residue’s backbone conformation is described by two dihedral angles, φ 
 ![More About Proteins.jpg](/img/user/More%20About%20Proteins.jpg)
 
 Keep these two facts in mind going forward: several of the unusual helices below exist (or fail to exist) specifically *because* of one of these two residues.
-#here
 
 ## The 3₁₀ helix
 
@@ -120,7 +119,7 @@ Taken together with the 3₁₀ and π helices above, that gives you a genuinely
 	$^{\text{left: antiparallel / right: parallel}}$
 	1. Parallel
 		- Are usually non-polar
-		- On $\beta$-carbon they have side chains کربنی and عاملی
+		- On $\beta$-carbon they have side chains کربنی and عاملی #problem-need-to-ask 
 			Parallel $\beta$-pleated strands can have isoleucine, but can’t have leucine.
 			Isoleucine: `$smiles=CC[C@H](C)[C@H]([NH3+])C(=O)[O-]`
 			Leucine: `$smiles=CC(C)C[C@H]([NH3+])C(=O)[O-]`
@@ -134,19 +133,19 @@ Taken together with the 3₁₀ and π helices above, that gives you a genuinely
 	Because $\beta$-pleated sheets don’t have intermolecular hydrogen bonds, you cant see singular $\beta$-pleated sheets
 		Number of sheets together based on:
 			Parallel > 5
-			Antiparallel > 2
+			Antiparallel > 2 #problem-need-to-ask didn’t we say that antiparallel sheets are less stable?
 - ![Conformational Prefrences of the Amino Acids.png](/img/user/Conformational%20Prefrences%20of%20the%20Amino%20Acids.png)
 	Prefrences:
 		- x = 1 : تصادفی
 		- x < 1 : نامتمایل/کم تمایل
 		- x > 1 : دارای تمایل
-- When poly-L-glycine/proline is between two other helices, they result in a “dent” => Kink
+- When poly-L-glycine/proline is between two other helices, they result in a “dent” => Kink #problem-need-to-ask 
 
 # Regular Non-repeating Structures
 
 ### Turns 
 - They are basically like U turns 
-- Their angle can be anything more or equal to 180
+- Their angle can be anything more or equal to 180 #problem-need-to-ask 180 or more?!
 	![Pasted image 20261221141404.png](/img/user/Pasted%20image%2020261221141404.png)
 ## Reverse Turns: α/β/γ/δ/π-Turns and Proline Turns
 
@@ -154,7 +153,7 @@ Taken together with the 3₁₀ and π helices above, that gives you a genuinely
 
 ### The turn family: named by how many residues they span
 
-All of these are **reverse turns** — short stretches where the chain reverses direction, each defined by a single backbone hydrogen bond between one residue’s C=O and a later residue’s N-H. What separates them is simply *how far down the chain* that H-bond reaches:
+All of these are **reverse turns** — short stretches where the chain reverses direction, each defined by a single backbone hydrogen bond between one residue’s C=O and a later residue’s N-H #problem-need-to-ask . What separates them is simply *how far down the chain* that H-bond reaches:
 
 | Turn | Residues used | H-bond |
 | --- | --- | --- |
@@ -167,10 +166,10 @@ All of these are **reverse turns** — short stretches where the chain reverses 
 A couple of things worth noticing in this table:
 
 - The **β-turn** (4 residues, i to i+3) is by far the most common of these in real proteins — it’s the “standard” turn most textbooks lead with.
-- The **α-turn** (i to i+4) and **π-turn** (i to i+5) are named by analogy to the alpha helix and π helix, since they share the same H-bond spacing as one step of those helices — they’re essentially a single isolated turn of that helical hydrogen-bonding pattern, rather than a repeating helix.
-- The **γ-turn** (i to i+2) is the same tight, 3-residue turn as the **2.2₇ helix / inverse γ-turn** from the earlier helix note — same hydrogen-bond spacing, same idea, just named from the “turns” side of the classification instead of the “helices” side.
+- The **α-turn** (i to i+4) and **π-turn** (i to i+5) are named by analogy to the alpha helix and π helix, since they share the same H-bond spacing as one step of those helices — they’re essentially ==a single isolated turn of that helical hydrogen-bonding pattern, rather than a repeating helix.==
+- The **γ-turn** (i to i+2) is the same tight, 3-residue turn as the **2.2₇ helix / inverse γ-turn** from the earlier helix note — same hydrogen-bond spacing, same idea, just named from the “turns” side of the classification instead of the “helices” side. #problem-need-to-ask 
 
-Separately from this size-based family, your professor’s slides also describe **cis/trans proline turns** as their own category: a 4-residue turn (same length as a standard β-turn) built specifically around a proline at position i+1, where the hydrogen-bonding pattern differs depending on whether the peptide bond right before that proline is in the *cis* or *trans* configuration — covered in its own section below.
+Separately from this size-based family, your professor’s slides also describe **cis/trans proline turns** as their own category: a 4-residue turn (same length as a standard β-turn) built specifically around a proline at position i+1, where the hydrogen-bonding pattern differs depending on whether the peptide bond right before that proline is in the *cis* or *trans* configuration — covered in its own section below. #problem-need-to-ask 
 
 ### Type III β-turns: geometry, and why it’s often folded into Type I
 
@@ -179,14 +178,14 @@ Separately from this size-based family, your professor’s slides also describe 
 - **Geometry**: both middle residues have nearly identical backbone angles, φ ≈ −60° and ψ ≈ −30°.
 - **This is exactly one turn of a right-handed 3₁₀ helix.** The dihedral angles are identical to the 3₁₀ helix’s own repeating (φ, ψ) — a Type III turn is, geometrically, a single 3₁₀-helical step rather than a distinct shape of its own.
 - **Because of that overlap**, and because Type III’s angles overlap heavily with Type I’s angles too, more recent classification schemes (Hutchinson & Thornton, 1994) usually **fold Type III into Type I** rather than keeping it as a separate category — so don’t be surprised if a modern reference treats “Type III” as effectively a subset of “Type I.”
-
+#here
 **Where Proline and Glycine prefer to sit within this turn:**
 
-- **Proline at position 2 (i+1)**: strongly preferred here. Proline’s rigid pyrrolidine ring fixes its own φ angle at almost exactly −60° — a perfect match for this position’s required φ₂. And since position 2’s amide N-H isn’t the one involved in the turn’s defining hydrogen bond (that bond runs from residue 1’s C=O to residue 4’s N-H), proline’s missing backbone N-H (prolines have no amide hydrogen) causes no problem here.
+- **Proline at position 2 (i+1)**: strongly preferred here. ==Proline’s rigid pyrrolidine ring fixes its own φ angle at almost exactly −60° — a perfect match for this position’s required φ₂.== And since position 2’s amide N-H isn’t the one involved in the turn’s defining hydrogen bond (that bond runs from residue 1’s C=O to residue 4’s N-H), proline’s missing backbone N-H (prolines have no amide hydrogen) #problem-need-to-ask causes no problem here.
 - **Proline at position 3 (i+2)**: strongly disfavored and rare, even though φ₃ ≈ −60° alone would also suit proline’s ring. The reason is the **“pre-proline effect”**: a proline ring sitting at position 3 sterically clashes with the atoms of the preceding residue (position 2), which prevents position 2 from holding on to its required ψ₂ ≈ −30°.
 - **Glycine at positions 2 and 3**: not structurally required here (unlike Type II turns, where glycine is essentially mandatory at position 3) — because in Type III, both φ₂ and φ₃ are negative, which is comfortably within the allowed Ramachandran region for *any* L-amino acid, not just glycine. So glycine’s frequency at these two spots is only moderate-to-low.
 - **Glycine at position 4 (i+3)**: strongly preferred. The fourth residue has to pivot the chain out of the turn’s tight bend and into whatever secondary structure comes next, which often requires either a lot of backbone flexibility or a *positive* φ angle — something glycine tolerates far more easily than other residues.
-
+ #problem-need-to-ask 
 ### The mirror-image Type III’ turn: everything flips
 
 Type III’ is the mirror image of Type III — same idea, opposite-signed angles:
