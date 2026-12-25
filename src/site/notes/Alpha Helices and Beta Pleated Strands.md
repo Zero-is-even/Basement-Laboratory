@@ -1,5 +1,5 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":21.22,"created":"2026-12-20T18:04:44.326+03:30","categories":["[[University notes]]"],"Studying":2,"dg-publish":true,"Review Status":false,"permalink":"/alpha-helices-and-beta-pleated-strands/","dgPassFrontmatter":true,"ctime":"2026-12-20T18:04:44.326+03:30","mtime":"2026-12-23T00:29:37.938+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":21.22,"created":"2026-12-20","categories":["[[📋/University notes]]"],"Studying":2,"Review Status":false}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":21.22,"created":"2026-12-20T18:04:44.326+03:30","categories":["[[University notes]]"],"Studying":2,"dg-publish":true,"Review Status":false,"Times read":"i","permalink":"/alpha-helices-and-beta-pleated-strands/","dgPassFrontmatter":true,"ctime":"2026-12-20T18:04:44.326+03:30","mtime":"2026-12-23T13:01:43.229+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":"[[Dr. Safarian]]","Session/s":21.22,"created":"2026-12-20","categories":["[[📋/University notes]]"],"Studying":2,"Review Status":false,"Times read":"i"}}
 ---
 
 # Helices
@@ -178,7 +178,7 @@ Separately from this size-based family, your professor’s slides also describe 
 - **Geometry**: both middle residues have nearly identical backbone angles, φ ≈ −60° and ψ ≈ −30°.
 - **This is exactly one turn of a right-handed 3₁₀ helix.** The dihedral angles are identical to the 3₁₀ helix’s own repeating (φ, ψ) — a Type III turn is, geometrically, a single 3₁₀-helical step rather than a distinct shape of its own.
 - **Because of that overlap**, and because Type III’s angles overlap heavily with Type I’s angles too, more recent classification schemes (Hutchinson & Thornton, 1994) usually **fold Type III into Type I** rather than keeping it as a separate category — so don’t be surprised if a modern reference treats “Type III” as effectively a subset of “Type I.”
-#here
+
 **Where Proline and Glycine prefer to sit within this turn:**
 
 - **Proline at position 2 (i+1)**: strongly preferred here. ==Proline’s rigid pyrrolidine ring fixes its own φ angle at almost exactly −60° — a perfect match for this position’s required φ₂.== And since position 2’s amide N-H isn’t the one involved in the turn’s defining hydrogen bond (that bond runs from residue 1’s C=O to residue 4’s N-H), proline’s missing backbone N-H (prolines have no amide hydrogen) #problem-need-to-ask causes no problem here.
@@ -198,13 +198,13 @@ The pattern across both turns is worth holding onto as a single idea: **whicheve
 
 ### Cis vs. trans proline: the kink it puts in the chain
 
-Most peptide bonds in a protein are *trans* (the two flanking Cα atoms point roughly opposite directions across the bond) — *cis* peptide bonds are rare everywhere else in the chain, but they’re dramatically more common specifically **right before a proline**, because proline’s ring geometry makes the energy difference between cis and trans much smaller than it is for a normal peptide bond.
+Most peptide bonds in a protein are *trans* (the two flanking Cα atoms point roughly opposite directions across the bond) — *cis* peptide bonds are rare everywhere else in the chain, ==but they’re dramatically more common specifically **right before a proline**, because proline’s ring geometry makes the energy difference between cis and trans much smaller than it is for a normal peptide bond.==
 
 Your professor’s figure illustrates exactly why this matters: a polypeptide chain carrying a proline **in the cis state produces a sharp kink** in the chain’s path, while the same chain with that same proline **in the trans state stays much straighter** (shown with the red sphere marking the chain’s direction for *trans* versus the blue sphere for *cis*). The companion figure (comparing two linked proline-containing model peptides) shows the same point concretely: a chain built from two *trans*-linked prolines keeps going in roughly the same direction, while introducing a single *cis* linkage bends the chain by somewhere in the range of tens of degrees up to a full reversal, depending on how many of the backbone rotations are involved.
 
 ![Cis or Trans Proline Turns.jpeg](/img/user/Cis%20or%20Trans%20Proline%20Turns.jpeg)
 
-**The turn itself**: cis/trans proline turns are 4-residue turns (the same length as a standard β-turn), built around a proline sitting at position i+1, where the backbone hydrogen bond’s exact partner atoms shift depending on which configuration that Xaa-Pro bond is in:
+**The turn itself**: cis/trans proline turns are 4-residue turns (the same length as a standard β-turn), built around a proline sitting at position i+1, where the backbone hydrogen bond’s exact partner atoms shift depending on which configuration that Xaa-Pro bond is in: #problem-need-to-ask 
 
 - In the ***cis*** proline turn, the main hydrogen bond runs from residue i’s C=O to residue (i+3)’s N-H — the same i-to-i+3 pattern as an ordinary β-turn.
 - In the ***trans*** proline turn, the slides describe a shifted pattern instead, with the hydrogen bond running from residue (i+1)’s C=O to residue (i+4)’s N-H — note that residue i+4 is *outside* the turn’s own four residues, since the turn itself only spans i through i+3. *(This exact atom-by-atom description was hard to make out clearly in the photo, so take the core idea — cis and trans proline shift which backbone atoms actually pair up for the hydrogen bond — as the reliable takeaway, and double-check the precise atom labels against your own slide.)*

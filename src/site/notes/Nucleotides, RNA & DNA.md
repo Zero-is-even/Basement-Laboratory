@@ -1,5 +1,5 @@
 ---
-{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":3.4,"created":"2026-10-08T10:06:46.000+03:30","categories":["[[University notes]]"],"Studying":1,"share_link":"https://share.note.sx/vz9xdkpk#ysdIVA2FxqBOFM8NPKBvTA","share_updated":"2026-10-19T11:02:33+03:30","dg-publish":true,"Review Status":false,"permalink":"/nucleotides-rna-and-dna/","dgPassFrontmatter":true,"ctime":"2026-10-08T10:06:46.000+03:30","mtime":"2026-12-21T14:26:27.957+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":3.4,"created":"2026-10-08","categories":["[[📋/University notes]]"],"Studying":1,"share_link":"https://share.note.sx/vz9xdkpk#ysdIVA2FxqBOFM8NPKBvTA","share_updated":"2026-10-19T11:02:33+03:30","Review Status":false}}
+{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":3.4,"created":"2026-10-08T10:06:46.000+03:30","categories":["[[University notes]]"],"Studying":1,"share_link":"https://share.note.sx/vz9xdkpk#ysdIVA2FxqBOFM8NPKBvTA","share_updated":"2026-10-19T11:02:33+03:30","dg-publish":true,"Review Status":false,"Times read":"i","permalink":"/nucleotides-rna-and-dna/","dgPassFrontmatter":true,"ctime":"2026-10-08T10:06:46.000+03:30","mtime":"2026-12-25T12:07:40.322+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":3.4,"created":"2026-10-08","categories":["[[📋/University notes]]"],"Studying":1,"share_link":"https://share.note.sx/vz9xdkpk#ysdIVA2FxqBOFM8NPKBvTA","share_updated":"2026-10-19T11:02:33+03:30","Review Status":false,"Times read":"i"}}
 ---
 
 - An RNA can become double-stranded (DNA) on it's own, and also two of them together
@@ -13,12 +13,12 @@
 	باز سیتوزین در داخل سلول به راحتی به اوراسیل تبدیل می شود به همین دلیل بهتر است که اوراسیل کلا یک باز غیرطبیعی در DNA تلقی شود تا تشخیص خطا ها راحتتر شود و احتمال اصلاح نشدن آن کاهش پیدا کند ![Urasil and other nucleotides.jpeg](/img/user/Urasil%20and%20other%20nucleotides.jpeg)
 - We don't exactly know how RNA became DNA (if a bunch of RNAs formed one strand and then two strands connected or if each two RNA became a double-stranded and then they connected to each other or...)
 - Gene: something that RNA synthetize is performed based on
-- IVS (intervening sequence): a noncoding section within a gene
+- IVS (intervening sequence): a noncoding section within a gene #problem-need-to-ask 
 - آغاز همانندسازی از چند جا باعث کاهش زمان همانندسازی یک ژنوم بزرگ می شود (بعد از یکی شدن RNA ها برخی از توالی های آغازی آنها که محل شروع همانندسازی را نشان میداده ویژگی خود را حفظ کردند)
 - unlike outside of the cell, RNAs cannot self-replicate, which is one of the reasons they need enzymes (for RNA self-replication there have to be temperature difference in the environment, which is not possible in the cell. so they'll need chemical energy)
-- Reverse transcriptase: and enzyme that can: RNA -> DNA
+- Reverse transcriptase: an enzyme that can: RNA -> DNA
 - the first set of nucleotides, can't be the start of RNA, the structures that work on them need space to attach to (this applies to the end of the RNA as well)
-- LUCA:
+- LUCA #problem-need-to-ask 
 	- Eubaceria
 	- Ancestral Archaea
 		- Modern Archaea 
@@ -30,7 +30,7 @@
 - eubacteria can have polycistrnic genes called operon
 - in bacteria IVSs are gone because there's no need for them, and because of this their genetic material is shorter
 - in modern archaea, IVSs are not gone, but there are polycistronic genes 
-	- because of this if they didn't have RNA slicing or couldn't do it for some reason, they would have proteins connected to each other with 
+	- because of this if they didn't have RNA splicing or couldn't do it for some reason, they would have proteins connected to each other with 
 - all three domains of life have monocistronic and polycistrnic genes
 - eukaryotes and modern archaea can have split genes
 - Split gene: a gene that i interrupted by introns
@@ -38,7 +38,7 @@
 
 | domain         | استقلال رونویسی | استقلال پروتئین سازی |
 | -------------- | --------------- | -------------------- |
-| Eubavteria     | no              | yes                  |
+| Eubacteria     | no              | yes                  |
 | Modern Archaea | no              | no                   |
 | Eukaryotes     | yes             | no                   |
 - RNA processing:

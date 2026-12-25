@@ -1,5 +1,5 @@
 ---
-{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":25.26,"created":"2026-12-21T17:04:49.200+03:30","categories":["[[University notes]]"],"Review Status":false,"dg-publish":true,"tags":["AI"],"Studying":2.5,"permalink":"/cellular-vesicular-transport-mechanisms/","dgPassFrontmatter":true,"ctime":"2026-12-21T17:04:49.200+03:30","mtime":"2026-12-22T00:18:38.651+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":25.26,"created":"2026-12-21","categories":["[[📋/University notes]]"],"Review Status":false,"tags":["AI"],"Studying":2.5}}
+{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":25.26,"created":"2026-12-21T17:04:49.200+03:30","categories":["[[University notes]]"],"Review Status":false,"dg-publish":true,"tags":["AI"],"Studying":2.5,"permalink":"/cellular-vesicular-transport-mechanisms/","dgPassFrontmatter":true,"ctime":"2026-12-21T17:04:49.200+03:30","mtime":"2026-12-25T12:44:25.743+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":25.26,"created":"2026-12-21","categories":["[[📋/University notes]]"],"Review Status":false,"tags":["AI"],"Studying":2.5}}
 ---
 
 > [!SUMMARY] **Lecture Overview**
@@ -12,7 +12,7 @@
 
 ---
 
-## 1. Overview of Vesicular Pathways
+## Overview of Vesicular Pathways
 
 Cells transport materials directionally using specific coat proteins:
 
@@ -26,13 +26,11 @@ graph TD
     Melanocyte[Melanocyte TGN] -->|Clathrin / AP-3| Melanosome[Melanosome]
 ```
 
----
-
-## 2. The Three Primary Protein Coat Systems
+## The Three Primary Protein Coat Systems
 
 Protein coats have two main layers:
 - **Inner Layer (Adaptors)**: Binds directly to cargo receptors and membrane lipid tags.
-- **Outer Layer (Structural Cage)**: Forms a flexible scaffold that bends the membrane into a sphere.
+- **Outer Layer (Structural Cage)**: Forms a flexible scaffold #problem-need-to-ask that bends the membrane into a sphere.
 
 ```mermaid
 graph LR
@@ -48,23 +46,21 @@ graph LR
 
 ### Coat Protein Comparison Table
 
-| Coat Type | Transport Direction | Small GTPase | Layer 1 (Adaptor Layer) | Layer 2 (Outer Cage) | Key Functions / Notes |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **[[COPII\|COPII]]** | **Anterograde** (ER $\rightarrow$ Golgi) | **[[Sar1 GTPase\|Sar1 GTPase]]** | **Sec23 / Sec24** (Sec23 binds Sar1; Sec24 binds cargo receptor motifs) | **Sec13 / Sec31** (Tetrameric structural units) | Budding from ER exit sites; Sec13/31 stimulates Sec23 GAP activity to hydrolyze Sar1-GTP. |
-| **[[COPI\|COPI]]** | **Retrograde** (Golgi $\rightarrow$ ER or intra-Golgi) | **[[ARF1 GTPase\|ARF1 GTPase]]** | **Coatomer Inner Complex** (Ret-2, Ret-3, Sec21, Sec26) | **Coatomer Outer Cage** (Ret-1, Sec27, etc.) | Recycles membrane components and misfolded proteins back to ER; 7-subunit coatomer complex. |
-| **[[Clathrin\|Clathrin]]** | **Endocytosis** & TGN $\rightarrow$ Lysosomes | **[[ARF1 GTPase\|ARF1 GTPase]]** | **AP-1** (TGN), **AP-2** (Plasma Membrane), **AP-3** (Melanosomes) | **Clathrin Triskelions** (3 Heavy + 3 Light Chains) | AP-2 is a 4-subunit heterotetramer ($\alpha, \beta, \mu, \sigma$). Does not contain intrinsic GTPase activity for uncoating. |
+| Coat Type        | Transport Direction                                    | Small GTPase        | Layer 1 (Adaptor Layer)                                                                      | Layer 2 (Outer Cage)                                | Key Functions / Notes                                                                                                        |
+| :--------------- | :----------------------------------------------------- | :------------------ | :------------------------------------------------------------------------------------------- | :-------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------- |
+| **[[COPII\|COPII]]**    | **Anterograde** (ER $\rightarrow$ Golgi)               | **[[Sar1 GTPase\|Sar1 GTPase]]** | **Sec23 / Sec24** #problem-need-to-ask (Sec23 binds Sar1; Sec24 binds cargo receptor motifs) | **Sec13 / Sec31** (Tetrameric structural units)     | Budding from ER exit sites; Sec13/31 stimulates Sec23 GAP activity to hydrolyze Sar1-GTP.                                    |
+| **[[COPI\|COPI]]**     | **Retrograde** (Golgi $\rightarrow$ ER or intra-Golgi) | **[[ARF1 GTPase\|ARF1 GTPase]]** | **Coatomer Inner Complex** (Ret-2, Ret-3, Sec21, Sec26)                                      | **Coatomer Outer Cage** (Ret-1, Sec27, etc.)        | Recycles membrane components and misfolded proteins back to ER; 7-subunit coatomer complex.                                  |
+| **[[Clathrin\|Clathrin]]** | **Endocytosis** & TGN $\rightarrow$ Lysosomes          | **[[ARF1 GTPase\|ARF1 GTPase]]** | **AP-1** (TGN), **AP-2** (Plasma Membrane), **AP-3** (Melanosomes)                           | **Clathrin Triskelions** (3 Heavy + 3 Light Chains) | AP-2 is a 4-subunit heterotetramer ($\alpha, \beta, \mu, \sigma$). Does not contain intrinsic GTPase activity for uncoating. |
 
 ### Structure of Clathrin Triskelions
 - Each **triskelion** is a 3-legged structure made of **3 heavy chains** and **3 light chains**.
 - The legs extend outward from a central **hinge/hub region**.
 - Triskelions overlap at their leg/globular domain terminals to weave a geometric cage (built of pentagons, hexagons, or tetragons) surrounding the vesicle membrane.
-
----
-
-## 3. The Phosphoinositide (PI) Lipid Code
+#problem-need-to-ask find a diagram of this structure 
+## The Phosphoinositide (PI) Lipid Code
 
 > [!KEY-CONCEPT] **Membrane Identity Tags**
-> **Phosphatidylinositol (PI)** lipids on the cytosolic membrane face are reversibly phosphorylated at positions 3, 4, and 5 of their inositol ring by specific **kinases** and **phosphatases**. These lipid species act as localized molecular beacons for recruiting coat adaptors and fusion proteins.
+> **[[Phosphatidylinositol\|Phosphatidylinositol]] (PI)** lipids on the cytosolic membrane face are reversibly phosphorylated at positions 3, 4, and 5 of their inositol ring by specific **kinases** #problem-need-to-ask and **phosphatases**. These lipid species act as localized molecular beacons for recruiting coat adaptors and fusion proteins.
 
 ```mermaid
 graph TD
@@ -74,14 +70,12 @@ graph TD
     PI3P -->|PI 5-kinase| PI35P2["PI(3,5)P₂ (Late Endosome / Lysosome Marker)"]
 ```
 
-- **$\text{PI(4,5)P}_2$**: Highly concentrated on the plasma membrane. Recruits [[AP-2\|AP-2]] adaptor proteins for clathrin-mediated pinocytosis and phagocytosis initiation.
-- **$\text{PI(3,5)P}_2$**: Marker for late endosomes and multivesicular bodies (MVBs). As endosomes mature, membrane invaginations form internal vesicles, and the lipid code converts from green-tagged $\text{PI(4,5)P}_2$ to orange-tagged $\text{PI(3,5)P}_2$.
+- **$\text{PI(4,5)P}_2$**: Highly concentrated on the plasma membrane. Recruits [[AP-2\|AP-2]] #problem-need-to-ask adaptor proteins for clathrin-mediated pinocytosis and phagocytosis initiation.
+- **$\text{PI(3,5)P}_2$**: Marker for late endosomes and multivesicular bodies (MVBs). As endosomes mature, membrane invaginations form internal vesicles, and the lipid code converts from green-tagged $\text{PI(4,5)P}_2$ to orange-tagged $\text{PI(3,5)P}_2$. #problem-need-to-ask 
 
----
+## Vesicle Scission #problem-need-to-ask & Uncoating Mechanics
 
-## 4. Vesicle Scission & Uncoating Mechanics
-
-### Scission by [[Dynamin\|Dynamin]]
+### Scission by [[Dynamin\|Dynamin]] #problem-need-to-ask 
 1. Once the clathrin coat fully forms around the budding bulb, a narrow membrane neck remains attached to the donor membrane.
 2. **Dynamin** (a large monomeric GTPase) wraps around the vesicle neck in a helical ring.
 3. GTP hydrolysis causes dynamin to undergo a mechanical constriction (twisting/squeezing), pinching the neck closed to cut the vesicle free (**fission/scission**).
@@ -89,14 +83,12 @@ graph TD
 ### Uncoating (Removing the Protein Cage)
 A vesicle **cannot fuse** with a target membrane while coated; the coat scaffold physically blocks fusion proteins.
 
-- **Intrinsic Uncoating (COPII / COPI)**: Sec13/31 outer subunits act as GAP activators for Sec23, triggering **[[Sar1 GTPase\|Sar1 GTPase]]** to hydrolyze GTP $\rightarrow$ GDP. Sar1 retracts its hydrophobic tail from the membrane, causing the coat structure to collapse.
+- **Intrinsic #problem-need-to-ask Uncoating (COPII / COPI)**: Sec13/31 outer subunits act as GAP activators for Sec23, triggering **[[Sar1 GTPase\|Sar1 GTPase]]** #problem-need-to-ask to hydrolyze GTP $\rightarrow$ GDP. Sar1 retracts its hydrophobic tail from the membrane, causing the coat structure to collapse.
 - **Chaperone-Mediated Uncoating (Clathrin)**:
   - **HSC70** (an ATPase chaperone) and co-factors **Auxilin** (or **GAK**) use **ATP hydrolysis** to peel away the clathrin triskelion cage.
   - **Synaptojanin** (a lipid phosphatase) hydrolyzes $\text{PI(4,5)P}_2 \rightarrow \text{PI(3)P}$ or $\text{PI}$, removing the lipid binding site for AP-2 adaptors, causing remaining coat fragments to detach.
 
----
-
-## 5. Tethering, Docking, & SNARE Membrane Fusion
+## Tethering, Docking, & SNARE #problem-need-to-ask Membrane Fusion
 
 ```mermaid
 graph TD
@@ -127,9 +119,7 @@ Membrane fusion requires overwhelming the repulsive negative charges between lip
 - **v-SNARE Recycling**: The freed v-SNARE (VAMP) is packaged into a retrograde vesicle and shipped back to the donor compartment.
 - **Kiss-and-Run Mechanism**: In rapid secretory events (such as neurotransmitter release at axon terminals), the vesicle forms a transient fusion pore, discharges cargo, and detaches immediately (*kiss and run*) without fully assimilating into the target membrane.
 
----
-
-## 6. Pathogen Exploitation & Medical Inhibitors
+## Pathogen Exploitation & Medical Inhibitors
 
 > [!KEY-CONCEPT] **Viral Entry & Fusion Blockers**
 > Enveloped viruses (such as **HIV** and **Influenza**) possess surface viral fusion proteins that structurally mimic host SNARE complexes to fuse their viral envelope directly with host cell plasma membranes.
