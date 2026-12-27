@@ -1,5 +1,5 @@
 ---
-{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":10,"created":"2026-10-29T09:09:20.041+03:30","categories":["[[University notes]]"],"share_link":"https://share.note.sx/0njye35n#vL8qOjSJ2t01E1li9x9LVg","share_updated":"2026-10-29T22:02:58+03:30","Studying":2,"dg-publish":true,"Review Status":false,"permalink":"/chondrome-and-plastome/","dgPassFrontmatter":true,"ctime":"2026-10-29T09:09:20.041+03:30","mtime":"2026-12-21T14:26:27.894+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":10,"created":"2026-10-29","categories":["[[📋/University notes]]"],"share_link":"https://share.note.sx/0njye35n#vL8qOjSJ2t01E1li9x9LVg","share_updated":"2026-10-29T22:02:58+03:30","Studying":2,"Review Status":false}}
+{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":10,"created":"2026-10-29T09:09:20.041+03:30","categories":["[[University notes]]"],"share_link":"https://share.note.sx/0njye35n#vL8qOjSJ2t01E1li9x9LVg","share_updated":"2026-10-29T22:02:58+03:30","Studying":2,"dg-publish":true,"Review Status":false,"permalink":"/chondrome-and-plastome/","dgPassFrontmatter":true,"ctime":"2026-10-29T09:09:20.041+03:30","mtime":"2026-12-27T21:50:45.664+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":10,"created":"2026-10-29","categories":["[[📋/University notes]]"],"share_link":"https://share.note.sx/0njye35n#vL8qOjSJ2t01E1li9x9LVg","share_updated":"2026-10-29T22:02:58+03:30","Studying":2,"Review Status":false}}
 ---
 
 - For variant genetic code to happen: point mutation must happen in the segment related to tRNA 
@@ -42,12 +42,12 @@
 		- division of RNAs made from each strand:
 			*strand 1*: 
 			- 2x rRNAs
-			- 12x tRNAs
+			- 12x tRNAs #problem-need-to-ask is the number correct?
 			- 12x Poly-A-containing mRNAs
 			*strand 2*:
 			- 8x tRNAs
 			- 1x small poly-A-containing mRNA
-- Poly A: a protective part in eukaryotic mRNAs that prokaryotes don’t have, much mitochondrion mRNAs do
+- Poly A: a protective part in eukaryotic mRNAs that prokaryotes don’t have, but many mitochondrion mRNAs do (in prokaryotes polyadenylation acts as a signal for RNA degradation)
 - 5$^\prime$-cap is also a protective part on eukaryotic mRNAs
 - Mitochondrion RNA polymerase:
 	- bigger subunit: is similar to bacteriophages RNA polymerase T4 and T7

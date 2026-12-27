@@ -1,5 +1,5 @@
 ---
-{"Course":"[[CMB I]]","Subject":["[[Biology]]","[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":1.2,"created":"2026-10-02T15:42:02.000+03:30","categories":["[[University notes]]"],"share_link":"https://share.note.sx/qn2iijsf#D7iKWrG1GsKQBz0TGwyMQQ","share_updated":"2026-10-19T11:01:39+03:30","dg-publish":true,"Review Status":false,"Times read":"i","permalink":"/origin-and-evolution-of-cells/","dgPassFrontmatter":true,"ctime":"2026-10-02T15:42:02.000+03:30","mtime":"2026-12-25T12:02:55.825+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[Biology]]","[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":1.2,"created":"2026-10-02","categories":["[[📋/University notes]]"],"share_link":"https://share.note.sx/qn2iijsf#D7iKWrG1GsKQBz0TGwyMQQ","share_updated":"2026-10-19T11:01:39+03:30","Review Status":false,"Times read":"i"}}
+{"Course":"[[CMB I]]","Subject":["[[Biology]]","[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":1.2,"created":"2026-10-02T15:42:02.000+03:30","categories":["[[University notes]]"],"share_link":"https://share.note.sx/qn2iijsf#D7iKWrG1GsKQBz0TGwyMQQ","share_updated":"2026-10-19T11:01:39+03:30","dg-publish":true,"Review Status":false,"Times read":"i","permalink":"/origin-and-evolution-of-cells/","dgPassFrontmatter":true,"ctime":"2026-10-02T15:42:02.000+03:30","mtime":"2026-12-27T21:40:14.227+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[Biology]]","[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":1.2,"created":"2026-10-02","categories":["[[📋/University notes]]"],"share_link":"https://share.note.sx/qn2iijsf#D7iKWrG1GsKQBz0TGwyMQQ","share_updated":"2026-10-19T11:01:39+03:30","Review Status":false,"Times read":"i"}}
 ---
 
 - تعریف موجود زنده: انرژی مصرف می کند و چیزی شبیه خودش را تولید می کند 
@@ -20,8 +20,8 @@
 - چون RNA دوست داشته تقسیم بشه، سلول تقسیم میشه
 - LUCA = Last Universal Cell Ancestor
 - Where did RNAs, Proteins and their materials come from"
-	- theory no.1: نازلهء آسمانی بودند (Harold C. Urey)
-	- theory no.2: خود کرهء زمین میتونسته آنها را بسازد (آزمایش های میلر)
+	- theory no.1: extraterrestrial origin
+	- theory no.2: Miller-Urey experiment (1952) demonstrating terrestrial abiotic synthesis
 - تا وقتی که ماشین ساخت پروتئین توسط RNA ها ساخته نشده بود، این دو به هم ربطی نداشتند و پروتئین ها به طور کاملا تصادفی ساخته می شدند
 - There were both RNAs and proteins in the prebiotic soup 
 	- we know we definitely needed proteins, cause only they could transport some of the necessary materials
@@ -36,6 +36,6 @@
 	1. نوکلئوتید های ۴ گانه
 	2. ۲۰ نوع اسید آمینه
 	3. کد های ژنتیکی
-	4. چرخهٔ Glycolysis
+	4.  Glycolysis (it’s considered universal for this course but while widespread, glycolysis is not universal to all living cells (many obligate autotrophs and specialized extremophiles use alternative pathways such as the Entner-Doudoroff pathway or Wood-Ljungdahl pathway).)
 	5. منبع اصلی انرژی ATP است
 - ![Glycolysis.jpeg](/img/user/Glycolysis.jpeg)

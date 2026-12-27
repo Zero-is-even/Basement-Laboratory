@@ -1,5 +1,5 @@
 ---
-{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":7.8,"created":"2026-11-09T10:37:06.543+03:30","categories":["[[University notes]]"],"dg-publish":true,"Review Status":false,"permalink":"/carbon-and-electron-sources-mitochondria-and-energy-conversion/","dgPassFrontmatter":true,"ctime":"2026-11-09T10:37:06.543+03:30","mtime":"2026-12-21T14:26:27.811+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":7.8,"created":"2026-11-09","categories":["[[📋/University notes]]"],"Review Status":false}}
+{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":7.8,"created":"2026-11-09T10:37:06.543+03:30","categories":["[[University notes]]"],"dg-publish":true,"Review Status":false,"permalink":"/carbon-and-electron-sources-mitochondria-and-energy-conversion/","dgPassFrontmatter":true,"ctime":"2026-11-09T10:37:06.543+03:30","mtime":"2026-12-27T21:46:58.356+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":7.8,"created":"2026-11-09","categories":["[[📋/University notes]]"],"Review Status":false}}
 ---
 
 - Cells based off carbon and electron sources
@@ -49,6 +49,7 @@
 - electron in:
 	- Chloroplast: electron comes from water & goes to NADPH/H$^+$ at the end of the electron transfer chain 
 	- Mitochondrion: in mitochondrion the opposite of this happens #problem-need-to-ask 
+#problem-need-to-ask the table
 
 | Rendement               | Choloroplast | Mitochondrtion |
 | ----------------------- | ------------ | -------------- |
@@ -76,4 +77,9 @@
 - Catalase = #problem-need-to-ask 
 	- Abligate aerobe have these too but anaerobes dont
 - داشتن چرخهٔ کربس دلیل بر هوایی بودن نیست -> اگر پذیرندهء نهایی الکترون اکسیژن باشد هوازی است
-- #problem-need-to-ask page 45
+
+	
+	- Energy Source (Chemo/Photo)  
+	- Electron Donor (Organo/Litho) 
+	- Carbon Source (Hetero/Auto)
+- #problem-need-to-ask ![Carbon & Electron Sources, Mitochondria & Energy conversion.png](/img/user/Carbon%20&%20Electron%20Sources,%20Mitochondria%20&%20Energy%20conversion.png)

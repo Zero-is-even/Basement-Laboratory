@@ -1,14 +1,14 @@
 ---
-{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":5.6,"created":"2026-10-14T15:40:29.376+03:30","categories":["[[University notes]]"],"Studying":3,"share_link":"https://share.note.sx/3vojhkq4#71SrTo2OF4KtU6Q5CnM4Vw","share_updated":"2026-10-19T11:02:55+03:30","dg-publish":true,"Review Status":false,"permalink":"/energy-conversione/","dgPassFrontmatter":true,"ctime":"2026-10-14T15:40:29.376+03:30","mtime":"2026-12-21T14:26:27.937+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":5.6,"created":"2026-10-15","categories":["[[📋/University notes]]"],"Studying":3,"share_link":"https://share.note.sx/3vojhkq4#71SrTo2OF4KtU6Q5CnM4Vw","share_updated":"2026-10-19T11:02:55+03:30","Review Status":false}}
+{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":5.6,"created":"2026-10-14T15:40:29.376+03:30","categories":["[[University notes]]"],"Studying":3,"share_link":"https://share.note.sx/3vojhkq4#71SrTo2OF4KtU6Q5CnM4Vw","share_updated":"2026-10-19T11:02:55+03:30","dg-publish":true,"Review Status":false,"permalink":"/energy-conversione/","dgPassFrontmatter":true,"ctime":"2026-10-14T15:40:29.376+03:30","mtime":"2026-12-27T20:39:22.264+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":5.6,"created":"2026-10-15","categories":["[[📋/University notes]]"],"Studying":3,"share_link":"https://share.note.sx/3vojhkq4#71SrTo2OF4KtU6Q5CnM4Vw","share_updated":"2026-10-19T11:02:55+03:30","Review Status":false}}
 ---
 
 - E₀ is used in chemistry where as E₀' is used in biology 
 - when the pressure form natural selection isn’t present, characteristics can disappear even though they are not harmful 
 - H⁺ pumps are like turbo pumps (… this sentence might not make much sense alone, but it does make sense)
 - H⁺ pumps are and electron trasport chains in general are in crista, this will allow for H⁺ to be highly concentrated in that area and so some of them will go back inside through ATP syn
-- V₀V₁ ATP syn (F₀F₁ is the same too, but they are in bacteria/Chloroplast ATP synthase, unlike V₀V₁ which are in animal cells)
-	- V₀: membrane-embedded rotor part
-	- V₁: catalytic head sticking out
+- F₀F₁ ATP synthase — the same enzyme family in bacteria, chloroplasts, AND animal/plant mitochondria. V₀V₁ (V-ATPase) is a different, related enzyme found in lysosomes/vacuoles/endosomes — it normally only consumes ATP to pump protons, it does not run the mitochondrial respiratory chain's ATP synthesis.
+	- F₀: membrane-embedded rotor part  
+	- F₁: catalytic head sticking out
 - Nuclear envelope: double membrane that surround and encloses the nucleus in eukaryotic cells
 	- Endoplasmic reticulum doesn’t have a double membrane though (but that one membrane is bilayered)
 - inside of the sacs can be thought of as the outside of the cell ![Formation of nuclear envelope.jpeg](/img/user/Formation%20of%20nuclear%20envelope.jpeg)
@@ -19,7 +19,7 @@
 - Cytosol: the liquid/gel-like substance part if cytoplasm
 - Closed mitosis vs. Open mitosis:
 	unlike in open mitosis where the nuclear envelope breaks down, in closed mitosis the nuclear envelope remains intact and the spindle fibers form inside the nucleus
-- all chromosomes are attached to the inside of the nuclear envelope 
+- Chromosomes occupy distinct 3D chromosome territories throughout the nucleoplasm; and only specific heterochromatin domains (Lamina-Associated Domains / LADs) attach to the nuclear lamina.
 - ER Lumen = inside of the ER (endoplasmic reticulum) separated from the cytoplasm by ER membrane
 - types of endocytosis:
 	- Pinocytosis
@@ -54,6 +54,8 @@
 		- If we were to assume that the rotor ring has 12 subunits:![Rotor ring from above.jpeg](/img/user/Rotor%20ring%20from%20above.jpeg)
 			- Each $NADH/H^+$ represent 12x $H^+$ =(each $H^+$ turns the rotor $30\degree$)=>  Each $NADH/H^+$ represent 3x ATP
 			-  Each $FADH_2$ represent 8x $H^+$ ==>  Each $FADH_2$ represent 2x ATP
+			Rotor geometry: with a 12-subunit ring, each H+ turns the rotor 30°, so one full rotation = 12 H+ translocated = 3 ATP made (1 per catalytic site per 120° step).  
+			Per-NADH/FADH2 yield (using the H+ numbers already in this note — I:4, III:4, IV:2): each NADH drives I+III+IV = 10x H+ total => ~2.5x ATP. Each FADH2 only drives III+IV (it skips Complex I) = 6x H+ total => ~1.5x ATP.
 - Conformations of $\beta$ subunits in ATP syn:
 	- O state (open) -> empty
 	- L state (loose) -> $ADP$ and $P_i$ 

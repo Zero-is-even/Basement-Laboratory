@@ -1,8 +1,8 @@
 ---
-{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":3.4,"created":"2026-10-08T10:06:46.000+03:30","categories":["[[University notes]]"],"Studying":1,"share_link":"https://share.note.sx/vz9xdkpk#ysdIVA2FxqBOFM8NPKBvTA","share_updated":"2026-10-19T11:02:33+03:30","dg-publish":true,"Review Status":false,"Times read":"i","permalink":"/nucleotides-rna-and-dna/","dgPassFrontmatter":true,"ctime":"2026-10-08T10:06:46.000+03:30","mtime":"2026-12-25T12:07:40.322+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":3.4,"created":"2026-10-08","categories":["[[📋/University notes]]"],"Studying":1,"share_link":"https://share.note.sx/vz9xdkpk#ysdIVA2FxqBOFM8NPKBvTA","share_updated":"2026-10-19T11:02:33+03:30","Review Status":false,"Times read":"i"}}
+{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":3.4,"created":"2026-10-08T10:06:46.000+03:30","categories":["[[University notes]]"],"Studying":1,"share_link":"https://share.note.sx/vz9xdkpk#ysdIVA2FxqBOFM8NPKBvTA","share_updated":"2026-10-19T11:02:33+03:30","dg-publish":true,"Review Status":false,"Times read":"i","permalink":"/nucleotides-rna-and-dna/","dgPassFrontmatter":true,"ctime":"2026-10-08T10:06:46.000+03:30","mtime":"2026-12-27T21:41:47.150+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":3.4,"created":"2026-10-08","categories":["[[📋/University notes]]"],"Studying":1,"share_link":"https://share.note.sx/vz9xdkpk#ysdIVA2FxqBOFM8NPKBvTA","share_updated":"2026-10-19T11:02:33+03:30","Review Status":false,"Times read":"i"}}
 ---
 
-- An RNA can become double-stranded (DNA) on it's own, and also two of them together
+- An RNA can become double-stranded (dsRNA) on it's own, and also two of them together
 - Pros of a double-stranded structure:
 	1. if a mistake happens, it can be corrected using the complementary nucleotide 
 		the cell has different mechanisms to understand which one is correct and which one is a mistake (e.g. it can tell which strand is older. and when they are the same age, it has other mechanisms to tell)
@@ -24,23 +24,24 @@
 		- Modern Archaea 
 		- Eukaryotes
 - there were horizontal gene transfers, between eubacteria and ancestral archaea
-- از نظر ساختار ژنی eubacteria از eukaryotes پیشرفته تر هستند، ولی از نظر سیستم ها و ساختار های خود سلول برعکس است
+- Eukaryotic gene architecture is far more complex (introns, exons, alternative splicing, extensive non-coding regulatory regions); bacterial genomes are streamlined operons optimized for rapid division. But it’s the opposite for cell systems and structures 
 - Cistron: a segment of DNA that codes for *a single* protein
 - monocistron (monocistronic): if a gene has one cistron
 - eubacteria can have polycistrnic genes called operon
 - in bacteria IVSs are gone because there's no need for them, and because of this their genetic material is shorter
 - in modern archaea, IVSs are not gone, but there are polycistronic genes 
 	- because of this if they didn't have RNA splicing or couldn't do it for some reason, they would have proteins connected to each other with 
-- all three domains of life have monocistronic and polycistrnic genes
+- all three domains of life have monocistronic and polycistrnic genes 
+	Yet Eukaryotic nuclear genes are almost exclusively monocistronic (encoding a single polypeptide chain per mRNA transcript). Polycistronic operons are a defining organizational feature of prokaryotes (Bacteria and Archaea).
 - eukaryotes and modern archaea can have split genes
 - Split gene: a gene that i interrupted by introns
-- 
+- #problem-need-to-ask 
 
-| domain         | استقلال رونویسی | استقلال پروتئین سازی |
-| -------------- | --------------- | -------------------- |
-| Eubacteria     | no              | yes                  |
-| Modern Archaea | no              | no                   |
-| Eukaryotes     | yes             | no                   |
+| domain         | Transcription Independence | Translation independence |
+| -------------- | -------------------------- | ------------------------ |
+| Eubacteria     | no                         | yes                      |
+| Modern Archaea | no                         | no                       |
+| Eukaryotes     | yes                        | no                       |
 - RNA processing:
 	1. RNA splicing
 	2. ...

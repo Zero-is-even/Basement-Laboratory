@@ -1,5 +1,5 @@
 ---
-{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":15,"created":"2026-12-16T15:01:27.965+03:30","categories":["[[University notes]]"],"dg-publish":true,"Studying":4.5,"Review Status":false,"permalink":"/cell-cortex-transportaions-and-etc/","dgPassFrontmatter":true,"ctime":"2026-12-16T15:01:27.965+03:30","mtime":"2026-12-21T14:26:27.226+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":15,"created":"2026-12-16","categories":["[[📋/University notes]]"],"Studying":4.5,"Review Status":false}}
+{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":15,"created":"2026-12-16T15:01:27.965+03:30","categories":["[[University notes]]"],"dg-publish":true,"Studying":4.5,"Review Status":false,"permalink":"/cell-cortex-transportaions-and-etc/","dgPassFrontmatter":true,"ctime":"2026-12-16T15:01:27.965+03:30","mtime":"2026-12-27T21:01:45.950+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":15,"created":"2026-12-16","categories":["[[📋/University notes]]"],"Studying":4.5,"Review Status":false}}
 ---
 
 - Unlike prokaryotes, eukaryotes need [[cell cortext\|cell cortext]], which helps their durability 
@@ -64,7 +64,7 @@ $^{\text{start of chapter 12 notes}}$
 - Proplastids:
 	- Chloroplast 
 	- Chromoplast 
-	- Storageplast #problem-need-to-ask 
+	- Storageplast (Non-pigmented nutrient-storing plastids are called Leucoplasts ;specifically Amyloplasts for starch, Elaioplasts for lipids, and Proteinoplasts for proteins).
 - Thylakoid : dents formed from prokaryotic cell‘s membrane 
 	we don’t know if they formed before the prokaryote was inside the host, or after
 - ![Relative Amounts of Membrane Types in Two Kinds of Eukaryotic Cells.jpeg](/img/user/Relative%20Amounts%20of%20Membrane%20Types%20in%20Two%20Kinds%20of%20Eukaryotic%20Cells.jpeg)

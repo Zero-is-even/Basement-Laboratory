@@ -1,10 +1,10 @@
 ---
-{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":9,"created":"2026-10-30T10:37:51.396+03:30","categories":["[[University notes]]"],"Studying":2.5,"dg-publish":true,"Review Status":false,"permalink":"/mitochondria-yes-again-and-chondrome/","dgPassFrontmatter":true,"ctime":"2026-10-30T10:37:51.396+03:30","mtime":"2026-12-21T14:26:27.874+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":9,"created":"2026-10-30","categories":["[[📋/University notes]]"],"Studying":2.5,"Review Status":false}}
+{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":9,"created":"2026-10-30T10:37:51.396+03:30","categories":["[[University notes]]"],"Studying":2.5,"dg-publish":true,"Review Status":false,"permalink":"/mitochondria-yes-again-and-chondrome/","dgPassFrontmatter":true,"ctime":"2026-10-30T10:37:51.396+03:30","mtime":"2026-12-27T21:48:32.216+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":9,"created":"2026-10-30","categories":["[[📋/University notes]]"],"Studying":2.5,"Review Status":false}}
 ---
 
 - Polyphyletic: A group of organisms that did NOT evolve from a common ancestor, but instead came from different evolutionary lineages.
 - There have been different successful symbiosises for prokaryotes with eukaryotes because we have diversity in mitochondria today 
-	- Mitochondrion is a polyphyletic trait (unlike chloroplast which is monophyletic)
+	- Mitochondria are monophyletic—all mitochondria and related organelles derive from a single primary endosymbiotic event with an ancestral ￼-proteobacterium 
 - we have a mitochondrial network, they work alongside each other or separately 
 	- Mitochondria have fission (تقسیم) and fusion (ادغام)![Fusion and fission cycle in mitochondria.jpeg](/img/user/Fusion%20and%20fission%20cycle%20in%20mitochondria.jpeg)
 - Genetic material has drastically decreased in mitochondria -> had been transferred to the host’s genome 
@@ -16,7 +16,7 @@
 	DNA sequences that can move around within a genome (change their position).
 		- Transposon => *Cut* & paste (original copy is deleted)
 		- Retrotransposon => *Copy* & paste (using RNA) (original copy remains intact)
-- in mitochondrion: %98 of the chondrome is ncRNAs (non-coding RNAs)
+- Over 93% of human mitochondrial DNA is coding (encoding 13 proteins, 2 rRNAs, and 22 tRNAs). Non-coding DNA accounts for less than 7%. 
 - ncRNAs:
 	- rRNAs
 	- tRNAs
@@ -36,7 +36,7 @@
 - عددی ثابتی برای میتوکندری در سلول وجود ندارد 
 - اگر سلولی در قحطی باشد می‌تواند میتوکندری ها را بخورد و استفاده کند
 - فعالیت سلول $\alpha$ تعداد میتوکندری
-- no. Types of tRNAs: mitochondrion **(20)** < eubacteria **(24)** < eukaryote **(30 or more)**
+- no. Types of tRNAs: mitochondrion **(20-22)** < eubacteria **(24)** < eukaryote **(30 or more)**
 - Codon degeneracy:
 	#problem-need-to-ask ask for definition
 	- Gly:
@@ -44,13 +44,18 @@
 		GGC
 		GGA
 		GGU
-	- Ala:
+	- Arg:
 		CGG
 		CGC
 		CGA
 		CGU
+	- Ala:
+		GCU
+		GCC
+		GCA
+		GCG
 - Arg, Leu and Ser each have 6 codons ( #problem-need-to-ask full name)
-- No. of codons possible to one a.a: 1,2,4 and 6
+- No. of codons possible to one a.a: 1,2,3,4 and 6
 - Order of code in codon and anticodon are antiparallel 
 	i.e. if 5$^\prime$-GGG-3$^\prime$ then the antic code for it will be 3$^\prime$-CCC-5$^\prime$
 - wobble base: 
@@ -58,7 +63,7 @@
 	- Check inosine #problem-need-to-ask 
 	- In eukaryotes, inosine can only read C and U
 	- In prokaryotes when the base is the first in anticodon (next to 5$^\prime$):
-		- I —reads—> A,U,G,C
+		- I —reads—> A,U,G,C #problem-need-to-ask does I read G?
 		- G —> U,C
 		- U —> A,G
 		- #problem-need-to-ask are G and U wobble bases?!
