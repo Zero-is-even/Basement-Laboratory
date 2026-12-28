@@ -1,5 +1,5 @@
 ---
-{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":13.14,"created":"2026-12-13T17:31:06.902+03:30","categories":["[[University notes]]"],"dg-publish":true,"Studying":4,"Review Status":false,"permalink":"/structure-of-the-membrane/","dgPassFrontmatter":true,"ctime":"2026-12-13T17:31:06.902+03:30","mtime":"2026-12-21T14:26:27.376+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":13.14,"created":"2026-12-13","categories":["[[📋/University notes]]"],"Studying":4,"Review Status":false}}
+{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":13.14,"created":"2026-12-13T17:31:06.902+03:30","categories":["[[University notes]]"],"dg-publish":true,"Studying":4,"Review Status":true,"permalink":"/structure-of-the-membrane/","dgPassFrontmatter":true,"ctime":"2026-12-13T17:31:06.902+03:30","mtime":"2026-12-27T22:03:33.346+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":13.14,"created":"2026-12-13","categories":["[[📋/University notes]]"],"Studying":4,"Review Status":true}}
 ---
 
 - ![Approximate lipid compositions of different cell membranes.png](/img/user/Approximate%20lipid%20compositions%20of%20different%20cell%20membranes.png)

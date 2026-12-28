@@ -53,6 +53,7 @@ views:
       - Course
       - Session/s
       - file.tags
+      - Review Status
     sort:
       - property: Session/s
         direction: DESC

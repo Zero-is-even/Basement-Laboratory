@@ -1,5 +1,5 @@
 ---
-{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":null,"Session/s":1.2,"created":"2026-11-08T07:19:55.675+03:30","categories":["[[University notes]]"],"tags":["TA"],"dg-publish":true,"Review Status":false,"permalink":"/ta-sessions/","dgPassFrontmatter":true,"ctime":"2026-11-08T07:19:55.675+03:30","mtime":"2026-12-21T14:26:27.841+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":null,"Session/s":1.2,"created":"2026-11-08","categories":["[[📋/University notes]]"],"tags":["TA"],"Review Status":false}}
+{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":null,"Session/s":1.2,"created":"2026-11-08T07:19:55.675+03:30","categories":["[[University notes]]"],"tags":["TA"],"dg-publish":true,"Review Status":true,"permalink":"/ta-sessions/","dgPassFrontmatter":true,"ctime":"2026-11-08T07:19:55.675+03:30","mtime":"2026-12-27T22:05:30.531+03:30","dg-note-properties":{"Course":"[[Structural Biochemistry]]","Subject":["[[Biochemistry]]"],"Professor":null,"Session/s":1.2,"created":"2026-11-08","categories":["[[📋/University notes]]"],"tags":["TA"],"Review Status":true}}
 ---
 
 - Epimers: diastereomers that diffère in just one chiral carbon and all the others are the same
