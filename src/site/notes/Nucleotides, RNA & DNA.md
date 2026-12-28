@@ -1,5 +1,5 @@
 ---
-{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":3.4,"created":"2026-10-08T10:06:46.000+03:30","categories":["[[University notes]]"],"Studying":1,"share_link":"https://share.note.sx/vz9xdkpk#ysdIVA2FxqBOFM8NPKBvTA","share_updated":"2026-10-19T11:02:33+03:30","dg-publish":true,"Review Status":true,"Times read":"i","permalink":"/nucleotides-rna-and-dna/","dgPassFrontmatter":true,"ctime":"2026-10-08T10:06:46.000+03:30","mtime":"2026-12-27T22:04:04.681+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":3.4,"created":"2026-10-08","categories":["[[📋/University notes]]"],"Studying":1,"share_link":"https://share.note.sx/vz9xdkpk#ysdIVA2FxqBOFM8NPKBvTA","share_updated":"2026-10-19T11:02:33+03:30","Review Status":true,"Times read":"i"}}
+{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":3.4,"created":"2026-10-08T10:06:46.000+03:30","categories":["[[University notes]]"],"Studying":1,"share_link":"https://share.note.sx/vz9xdkpk#ysdIVA2FxqBOFM8NPKBvTA","share_updated":"2026-10-19T11:02:33+03:30","dg-publish":true,"Review Status":true,"Times read":"i","permalink":"/nucleotides-rna-and-dna/","dgPassFrontmatter":true,"ctime":"2026-10-08T10:06:46.000+03:30","mtime":"2026-12-28T08:42:44.066+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":3.4,"created":"2026-10-08","categories":["[[📋/University notes]]"],"Studying":1,"share_link":"https://share.note.sx/vz9xdkpk#ysdIVA2FxqBOFM8NPKBvTA","share_updated":"2026-10-19T11:02:33+03:30","Review Status":true,"Times read":"i"}}
 ---
 
 - An RNA can become double-stranded (dsRNA) on it's own, and also two of them together
@@ -13,16 +13,25 @@
 	باز سیتوزین در داخل سلول به راحتی به اوراسیل تبدیل می شود به همین دلیل بهتر است که اوراسیل کلا یک باز غیرطبیعی در DNA تلقی شود تا تشخیص خطا ها راحتتر شود و احتمال اصلاح نشدن آن کاهش پیدا کند ![Urasil and other nucleotides.jpeg](/img/user/Urasil%20and%20other%20nucleotides.jpeg)
 - We don't exactly know how RNA became DNA (if a bunch of RNAs formed one strand and then two strands connected or if each two RNA became a double-stranded and then they connected to each other or...)
 - Gene: something that RNA synthetize is performed based on
-- IVS (intervening sequence): a noncoding section within a gene #problem-need-to-ask 
+- IVS (intervening sequence): a noncoding section within a gene 
 - آغاز همانندسازی از چند جا باعث کاهش زمان همانندسازی یک ژنوم بزرگ می شود (بعد از یکی شدن RNA ها برخی از توالی های آغازی آنها که محل شروع همانندسازی را نشان میداده ویژگی خود را حفظ کردند)
 - unlike outside of the cell, RNAs cannot self-replicate, which is one of the reasons they need enzymes (for RNA self-replication there have to be temperature difference in the environment, which is not possible in the cell. so they'll need chemical energy)
 - Reverse transcriptase: an enzyme that can: RNA -> DNA
 - the first set of nucleotides, can't be the start of RNA, the structures that work on them need space to attach to (this applies to the end of the RNA as well)
-- LUCA #problem-need-to-ask 
-	- Eubaceria
-	- Ancestral Archaea
-		- Modern Archaea 
-		- Eukaryotes
+-
+```mermaid
+  graph TD
+
+    LUCA["LUCA<br/>(Last Universal Common Ancestor)"]
+
+    LUCA --> Eubacteria
+
+    LUCA --> AA["Ancestral Archaea"]
+
+    AA --> MA["Modern Archaea"]
+
+    AA --> EUK["Eukaryotes"]
+```
 - there were horizontal gene transfers, between eubacteria and ancestral archaea
 - Eukaryotic gene architecture is far more complex (introns, exons, alternative splicing, extensive non-coding regulatory regions); bacterial genomes are streamlined operons optimized for rapid division. But it’s the opposite for cell systems and structures 
 - Cistron: a segment of DNA that codes for *a single* protein

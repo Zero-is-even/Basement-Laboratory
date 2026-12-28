@@ -1,5 +1,5 @@
 ---
-{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":15,"created":"2026-12-16T15:01:27.965+03:30","categories":["[[University notes]]"],"dg-publish":true,"Studying":4.5,"Review Status":true,"permalink":"/cell-cortex-transportaions-and-etc/","dgPassFrontmatter":true,"ctime":"2026-12-16T15:01:27.965+03:30","mtime":"2026-12-27T22:03:28.912+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":15,"created":"2026-12-16","categories":["[[📋/University notes]]"],"Studying":4.5,"Review Status":true}}
+{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":15,"created":"2026-12-16T15:01:27.965+03:30","categories":["[[University notes]]"],"dg-publish":true,"Studying":4.5,"Review Status":true,"permalink":"/cell-cortex-transportaions-and-etc/","dgPassFrontmatter":true,"ctime":"2026-12-16T15:01:27.965+03:30","mtime":"2026-12-28T09:10:43.319+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":15,"created":"2026-12-16","categories":["[[📋/University notes]]"],"Studying":4.5,"Review Status":true}}
 ---
 
 - Unlike prokaryotes, eukaryotes need [[cell cortext\|cell cortext]], which helps their durability 
@@ -8,7 +8,7 @@
 - Strategies for studying cell cortex:
 	- Turning the membrane inside out
 		i.e. in RBC => inside-out ghost
-- Ghost (cells #problem-need-to-ask):
+- Ghost:
 	- Ghost = membrane with no internal structure 
 	- Called ghost = membrane with no internal structure that has been fixed to be a full sphere 
 	- Ghosts can be either right-side out or inside-our 
@@ -17,12 +17,13 @@
 		On the right: Coiled-coil
 		On the left: Junctional complex 
 	![microscopic human RBC cortex.jpeg](/img/user/microscopic%20human%20RBC%20cortex.jpeg)
-- juctional complex = actin + band 4,1 ( #problem-need-to-ask  ) + adducin + Spectrum + Tropomyosin + Tropomodiulin 
+- juctional complex = actin + band 4,1 + adducin + Spectrum + Tropomyosin + Tropomodiulin 
 - About 5 spectrum heterodimer are connected to each junctional complex
 - Glycoproteins help juctional complexes connect to the membrane 
 - Glycophorin = Band 4
 - Actin = Band 5
 - G3P DHase = Band 6
+- Why are they called band, what does it mean? #problem-need-to-ask 
 - رشتهء پروتئینی $\neq$ پروتئین رشته‌ای 
 	- مثال پروتئین رشته‌ای = Tropomyosin
 - CBX = Chloride Bicarbonate Exporter (sometimes called CBE) -> can move particles both ways
@@ -50,11 +51,11 @@
 	They are connected to cytoskeletons
 - Cell Junction = ساختار های اتصالات سلولی
 - In epithelial tissue, most of the intercellular space is occupied by cell junctions, whereas in connective tissue, most of the extracellular space is occupied by the extracellular matrix (ECM).
-- CAMs connections in diff. cell junctions ( #problem-need-to-ask each of them can only be connected to two molecules or are these general categories and not one single molecule?)
+- CAMs connections in diff. cell junctions (these general categories and not one single molecule #problem-need-to-ask )
 	1. Cytoskeleton + Other CAMs
 	2. Cytoskeleton + Other cell’s plasma membranes
-	3. Cytoskeleton + Macromolecules ( #problem-need-to-ask )
-	4. Cytoskeleton + Cytoskeleton #problem-need-to-ask 
+	3. Cytoskeleton + Macromolecules ( e.g. #problem-need-to-ask )
+	4. Cytoskeleton + Cytoskeleton (e.g. #problem-need-to-ask )
 - $^{\text{Figure 10–35}}$ *Three domains in the  plasma membrane of a guinea pig  sperm.* (A) A drawing of a guinea  pig sperm. (B–D) In the three pairs of  micrographs, phase-contrast micrographs  are on the left, and the same cell is shown  with cell-surface immunofluorescence  staining on the right. Different monoclonal  antibodies selectively label cell-surface  molecules on (B) the anterior head,  (C) the posterior head, and (D) the tail.  (Micrographs courtesy of Selena Carroll  and Diana Myles.)
 	![Three domains in the  plasma membrane of a guinea pig  sperm.jpeg](/img/user/Three%20domains%20in%20the%20%20plasma%20membrane%20of%20a%20guinea%20pig%20%20sperm.jpeg)
 	

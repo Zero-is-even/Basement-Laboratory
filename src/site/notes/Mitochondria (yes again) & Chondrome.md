@@ -1,5 +1,5 @@
 ---
-{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":9,"created":"2026-10-30T10:37:51.396+03:30","categories":["[[University notes]]"],"Studying":2.5,"dg-publish":true,"Review Status":true,"permalink":"/mitochondria-yes-again-and-chondrome/","dgPassFrontmatter":true,"ctime":"2026-10-30T10:37:51.396+03:30","mtime":"2026-12-27T22:03:46.948+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":9,"created":"2026-10-30","categories":["[[📋/University notes]]"],"Studying":2.5,"Review Status":true}}
+{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":9,"created":"2026-10-30T10:37:51.396+03:30","categories":["[[University notes]]"],"Studying":2.5,"dg-publish":true,"Review Status":true,"permalink":"/mitochondria-yes-again-and-chondrome/","dgPassFrontmatter":true,"ctime":"2026-10-30T10:37:51.396+03:30","mtime":"2026-12-28T08:59:58.482+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":9,"created":"2026-10-30","categories":["[[📋/University notes]]"],"Studying":2.5,"Review Status":true}}
 ---
 
 - Polyphyletic: A group of organisms that did NOT evolve from a common ancestor, but instead came from different evolutionary lineages.
@@ -38,7 +38,9 @@
 - فعالیت سلول $\alpha$ تعداد میتوکندری
 - no. Types of tRNAs: mitochondrion **(20-22)** < eubacteria **(24)** < eukaryote **(30 or more)**
 - Codon degeneracy:
-	#problem-need-to-ask ask for definition
+	The basic problem: A codon is a 3-letter "word" made from 4 possible letters (A, C, G, U). With 3 slots and 4 options each, that's 4×4×4 = 64 possible words. But there are only 20 amino acids that proteins are built from (plus a "stop" signal). So you have 64 codes for only ~21 meanings.
+	What happens with the leftover codes: Instead of wasting them, the cell reuses them — multiple different codons end up meaning the same amino acid. That's it. That's degeneracy: more than one codon can "spell" the same amino acid, the same way the words "couch" and "sofa" both mean the same furniture — different words, same meaning.
+	So in short: codon degeneracy = multiple different 3-letter codes mean the same amino acid, and the redundancy is concentrated in the third letter.
 	- Gly:
 		GGG
 		GGC
@@ -68,8 +70,8 @@
 		- U —> A,G
 		- #problem-need-to-ask are G and U wobble bases?!
 - Weird features of human mitochondria: 
-	- Dense gene packing #problem-need-to-ask definition?
-	- Relaxed codon usage #problem-need-to-ask definition?
+	- Dense gene packing = genes packed back-to-back with minimal/no non-coding buffer, unlike nuclear DNA.
+	- Relaxed codon usage = This refers to the mitochondrial genome's ability to use fewer tRNA types than the standard code would normally require, by allowing looser (more permissive) wobble-pairing rules at the third codon position — sometimes called "superwobble."
 	- Variant genetic code
 		- ![Differencees between universal codes and mitochondria genetic codes.jpeg](/img/user/Differencees%20between%20universal%20codes%20and%20mitochondria%20genetic%20codes.jpeg)
 		- Varian genetic codes are possible in mitochondria because of:
