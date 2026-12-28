@@ -1,5 +1,5 @@
 ---
-{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":9,"created":"2026-10-30T10:37:51.396+03:30","categories":["[[University notes]]"],"Studying":2.5,"dg-publish":true,"Review Status":true,"permalink":"/mitochondria-yes-again-and-chondrome/","dgPassFrontmatter":true,"ctime":"2026-10-30T10:37:51.396+03:30","mtime":"2026-12-28T08:59:58.482+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":9,"created":"2026-10-30","categories":["[[📋/University notes]]"],"Studying":2.5,"Review Status":true}}
+{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":9,"created":"2026-10-30T10:37:51.396+03:30","categories":["[[University notes]]"],"Studying":2.5,"dg-publish":true,"Review Status":true,"permalink":"/mitochondria-yes-again-and-chondrome/","dgPassFrontmatter":true,"ctime":"2026-10-30T10:37:51.396+03:30","mtime":"2026-12-28T23:41:40.944+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":9,"created":"2026-10-30","categories":["[[📋/University notes]]"],"Studying":2.5,"Review Status":true}}
 ---
 
 - Polyphyletic: A group of organisms that did NOT evolve from a common ancestor, but instead came from different evolutionary lineages.
@@ -56,19 +56,19 @@
 		GCC
 		GCA
 		GCG
-- Arg, Leu and Ser each have 6 codons ( #problem-need-to-ask full name)
+- Arg (Arginine), Leu (Leucine) and Ser (Serine) each have 6 codons 
 - No. of codons possible to one a.a: 1,2,3,4 and 6
 - Order of code in codon and anticodon are antiparallel 
 	i.e. if 5$^\prime$-GGG-3$^\prime$ then the antic code for it will be 3$^\prime$-CCC-5$^\prime$
 - wobble base: 
 	bonds wobble bases make with a normal base is different from the bond it makes with it’s normal pair (they are not like Watson-Crick bonds)
-	- Check inosine #problem-need-to-ask 
+	- Inosine = a modified nucleoside
 	- In eukaryotes, inosine can only read C and U
 	- In prokaryotes when the base is the first in anticodon (next to 5$^\prime$):
-		- I —reads—> A,U,G,C #problem-need-to-ask does I read G?
+		- I —reads—> A,U,C 
 		- G —> U,C
 		- U —> A,G
-		- #problem-need-to-ask are G and U wobble bases?!
+		(are G and U wobble bases)
 - Weird features of human mitochondria: 
 	- Dense gene packing = genes packed back-to-back with minimal/no non-coding buffer, unlike nuclear DNA.
 	- Relaxed codon usage = This refers to the mitochondrial genome's ability to use fewer tRNA types than the standard code would normally require, by allowing looser (more permissive) wobble-pairing rules at the third codon position — sometimes called "superwobble."

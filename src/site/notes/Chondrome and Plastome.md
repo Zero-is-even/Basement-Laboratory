@@ -1,5 +1,5 @@
 ---
-{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":10,"created":"2026-10-29T09:09:20.041+03:30","categories":["[[University notes]]"],"share_link":"https://share.note.sx/0njye35n#vL8qOjSJ2t01E1li9x9LVg","share_updated":"2026-10-29T22:02:58+03:30","Studying":2,"dg-publish":true,"Review Status":true,"permalink":"/chondrome-and-plastome/","dgPassFrontmatter":true,"ctime":"2026-10-29T09:09:20.041+03:30","mtime":"2026-12-27T22:03:42.490+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":10,"created":"2026-10-29","categories":["[[📋/University notes]]"],"share_link":"https://share.note.sx/0njye35n#vL8qOjSJ2t01E1li9x9LVg","share_updated":"2026-10-29T22:02:58+03:30","Studying":2,"Review Status":true}}
+{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":10,"created":"2026-10-29T09:09:20.041+03:30","categories":["[[University notes]]"],"share_link":"https://share.note.sx/0njye35n#vL8qOjSJ2t01E1li9x9LVg","share_updated":"2026-10-29T22:02:58+03:30","Studying":2,"dg-publish":true,"Review Status":true,"permalink":"/chondrome-and-plastome/","dgPassFrontmatter":true,"ctime":"2026-10-29T09:09:20.041+03:30","mtime":"2026-12-28T23:43:19.547+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":10,"created":"2026-10-29","categories":["[[📋/University notes]]"],"share_link":"https://share.note.sx/0njye35n#vL8qOjSJ2t01E1li9x9LVg","share_updated":"2026-10-29T22:02:58+03:30","Studying":2,"Review Status":true}}
 ---
 
 - For variant genetic code to happen: point mutation must happen in the segment related to tRNA 
@@ -42,7 +42,7 @@
 		- division of RNAs made from each strand:
 			*strand 1*: 
 			- 2x rRNAs
-			- 12x tRNAs #problem-need-to-ask is the number correct?
+			- 14x tRNAs 
 			- 12x Poly-A-containing mRNAs
 			*strand 2*:
 			- 8x tRNAs

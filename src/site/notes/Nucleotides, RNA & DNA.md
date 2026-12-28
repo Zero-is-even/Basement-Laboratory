@@ -1,5 +1,5 @@
 ---
-{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":3.4,"created":"2026-10-08T10:06:46.000+03:30","categories":["[[University notes]]"],"Studying":1,"share_link":"https://share.note.sx/vz9xdkpk#ysdIVA2FxqBOFM8NPKBvTA","share_updated":"2026-10-19T11:02:33+03:30","dg-publish":true,"Review Status":true,"Times read":"i","permalink":"/nucleotides-rna-and-dna/","dgPassFrontmatter":true,"ctime":"2026-10-08T10:06:46.000+03:30","mtime":"2026-12-28T08:42:44.066+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":3.4,"created":"2026-10-08","categories":["[[📋/University notes]]"],"Studying":1,"share_link":"https://share.note.sx/vz9xdkpk#ysdIVA2FxqBOFM8NPKBvTA","share_updated":"2026-10-19T11:02:33+03:30","Review Status":true,"Times read":"i"}}
+{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":3.4,"created":"2026-10-08T10:06:46.000+03:30","categories":["[[University notes]]"],"Studying":1,"share_link":"https://share.note.sx/vz9xdkpk#ysdIVA2FxqBOFM8NPKBvTA","share_updated":"2026-10-19T11:02:33+03:30","dg-publish":true,"Review Status":true,"Times read":"i","permalink":"/nucleotides-rna-and-dna/","dgPassFrontmatter":true,"ctime":"2026-10-08T10:06:46.000+03:30","mtime":"2026-12-28T23:33:41.400+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":3.4,"created":"2026-10-08","categories":["[[📋/University notes]]"],"Studying":1,"share_link":"https://share.note.sx/vz9xdkpk#ysdIVA2FxqBOFM8NPKBvTA","share_updated":"2026-10-19T11:02:33+03:30","Review Status":true,"Times read":"i"}}
 ---
 
 - An RNA can become double-stranded (dsRNA) on it's own, and also two of them together
@@ -44,13 +44,16 @@
 	Yet Eukaryotic nuclear genes are almost exclusively monocistronic (encoding a single polypeptide chain per mRNA transcript). Polycistronic operons are a defining organizational feature of prokaryotes (Bacteria and Archaea).
 - eukaryotes and modern archaea can have split genes
 - Split gene: a gene that i interrupted by introns
-- #problem-need-to-ask 
+- 
 
 | domain         | Transcription Independence | Translation independence |
 | -------------- | -------------------------- | ------------------------ |
 | Eubacteria     | no                         | yes                      |
 | Modern Archaea | no                         | no                       |
 | Eukaryotes     | yes                        | no                       |
+> [!Claude’s note]
+> This matches real biology on "Transcription Independence" (whether transcription happens independently of/separately from translation): in both eubacteria and archaea, the two processes are physically coupled in the same compartment — unlike eukaryotes, where transcription and translation are separated by a nuclear envelope, in bacterial cells, these two processes occur within the same compartment. This means that a pioneering ribosome starts translation on nascent mRNA that is still being actively transcribed by RNA polymerase. This coupling isn't just a bacterial thing either — more recently, similar observations were reported in archaea, extending the occurrence of CTT to all prokaryotes. So "no" (not independent — coupled) for both prokaryotic domains, and "yes" (independent — separated by the nuclear envelope) for Eukaryotes, is accurate.
+> The "Translation independence" column is a bit more unusual framing (I read it as: can translation happen without needing ongoing/simultaneous transcription), and the table's logic there (Eubacteria=yes, Archaea=no, Eukaryotes=no) isn't something I found a direct source confirming or denying in those exact terms — it's a less standard way of phrasing the comparison, so I'd treat that specific column with a bit more caution than the first one. If you want, I can dig specifically into that second column, or if you recall what distinction your professor was actually drawing there, that would help me verify it precisely rather than guessing at the intended meaning.
 - RNA processing:
 	1. RNA splicing
 	2. ...

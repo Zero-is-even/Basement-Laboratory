@@ -1,5 +1,5 @@
 ---
-{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":13.14,"created":"2026-12-13T17:31:06.902+03:30","categories":["[[University notes]]"],"dg-publish":true,"Studying":4,"Review Status":true,"permalink":"/structure-of-the-membrane/","dgPassFrontmatter":true,"ctime":"2026-12-13T17:31:06.902+03:30","mtime":"2026-12-28T09:06:12.125+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":13.14,"created":"2026-12-13","categories":["[[📋/University notes]]"],"Studying":4,"Review Status":true}}
+{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":13.14,"created":"2026-12-13T17:31:06.902+03:30","categories":["[[University notes]]"],"dg-publish":true,"Studying":4,"Review Status":true,"permalink":"/structure-of-the-membrane/","dgPassFrontmatter":true,"ctime":"2026-12-13T17:31:06.902+03:30","mtime":"2026-12-28T23:50:09.227+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":13.14,"created":"2026-12-13","categories":["[[📋/University notes]]"],"Studying":4,"Review Status":true}}
 ---
 
 - ![Approximate lipid compositions of different cell membranes.png](/img/user/Approximate%20lipid%20compositions%20of%20different%20cell%20membranes.png)
@@ -47,7 +47,7 @@
 	3. Depending on the protein, you might need more purification
 	![The use of mild nonionic detergents for solunilizing, purifying, and reconstituting functional membrane protein systems.jpeg](/img/user/The%20use%20of%20mild%20nonionic%20detergents%20for%20solunilizing,%20purifying,%20and%20reconstituting%20functional%20membrane%20protein%20systems.jpeg)
 - Prenyl chain : from isoprel unit’s bonding to eachother 
-- Prenyl chain’s structure #problem-need-to-ask 
+- Prenyl groups are isoprenoid lipid chains — farnesyl (15-carbon, 3 isoprene units) or geranylgeranyl (20-carbon, 4 isoprene units) — covalently attached via a thioether bond to a cysteine residue near the C-terminus of the target protein, anchoring it to the membrane.
 - [[Terpenes\|Terpenes]] : a group of lipids made from terpenyl units
 - ![Membrane protein  attachment by a fatty acid chain or a  prenyl group.jpeg](/img/user/Membrane%20protein%20%20attachment%20by%20a%20fatty%20acid%20chain%20or%20a%20%20prenyl%20group.jpeg)
 	The covalent attachment  of either type of lipid can help localize a  water-soluble protein to a membrane after  its synthesis in the cytosol. 

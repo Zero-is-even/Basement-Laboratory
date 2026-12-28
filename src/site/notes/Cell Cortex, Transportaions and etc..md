@@ -1,5 +1,5 @@
 ---
-{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":15,"created":"2026-12-16T15:01:27.965+03:30","categories":["[[University notes]]"],"dg-publish":true,"Studying":4.5,"Review Status":true,"permalink":"/cell-cortex-transportaions-and-etc/","dgPassFrontmatter":true,"ctime":"2026-12-16T15:01:27.965+03:30","mtime":"2026-12-28T09:10:43.319+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":15,"created":"2026-12-16","categories":["[[📋/University notes]]"],"Studying":4.5,"Review Status":true}}
+{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":15,"created":"2026-12-16T15:01:27.965+03:30","categories":["[[University notes]]"],"dg-publish":true,"Studying":4.5,"Review Status":true,"permalink":"/cell-cortex-transportaions-and-etc/","dgPassFrontmatter":true,"ctime":"2026-12-16T15:01:27.965+03:30","mtime":"2026-12-28T23:53:59.572+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":15,"created":"2026-12-16","categories":["[[📋/University notes]]"],"Studying":4.5,"Review Status":true}}
 ---
 
 - Unlike prokaryotes, eukaryotes need [[cell cortext\|cell cortext]], which helps their durability 
@@ -54,8 +54,8 @@
 - CAMs connections in diff. cell junctions (these general categories and not one single molecule #problem-need-to-ask )
 	1. Cytoskeleton + Other CAMs
 	2. Cytoskeleton + Other cell’s plasma membranes
-	3. Cytoskeleton + Macromolecules ( e.g. #problem-need-to-ask )
-	4. Cytoskeleton + Cytoskeleton (e.g. #problem-need-to-ask )
+	3. Cytoskeleton + Macromolecules ( e.g. hemidesmosomes and focal adhesions — these anchor the cytoskeleton (keratin intermediate filaments for hemidesmosomes, actin filaments for focal adhesions) to extracellular matrix macromolecules (laminin via integrins, for example))
+	4. Cytoskeleton + Cytoskeleton (e.g. adherens junctions and desmosomes — these link the cytoskeleton of one cell (actin for adherens junctions, intermediate filaments for desmosomes) directly to the cytoskeleton of an adjacent cell via transmembrane cadherins.)
 - $^{\text{Figure 10–35}}$ *Three domains in the  plasma membrane of a guinea pig  sperm.* (A) A drawing of a guinea  pig sperm. (B–D) In the three pairs of  micrographs, phase-contrast micrographs  are on the left, and the same cell is shown  with cell-surface immunofluorescence  staining on the right. Different monoclonal  antibodies selectively label cell-surface  molecules on (B) the anterior head,  (C) the posterior head, and (D) the tail.  (Micrographs courtesy of Selena Carroll  and Diana Myles.)
 	![Three domains in the  plasma membrane of a guinea pig  sperm.jpeg](/img/user/Three%20domains%20in%20the%20%20plasma%20membrane%20of%20a%20guinea%20pig%20%20sperm.jpeg)
 	

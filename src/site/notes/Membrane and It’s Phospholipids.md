@@ -1,5 +1,5 @@
 ---
-{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":11.12,"created":"2026-11-24T20:05:56.156+03:30","categories":["[[University notes]]"],"dg-publish":true,"Studying":3,"Review Status":true,"permalink":"/membrane-and-it-s-phospholipids/","dgPassFrontmatter":true,"ctime":"2026-11-24T20:05:56.156+03:30","mtime":"2026-12-27T22:03:38.216+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":11.12,"created":"2026-12-12","categories":["[[📋/University notes]]"],"Studying":3,"Review Status":true}}
+{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":11.12,"created":"2026-11-24T20:05:56.156+03:30","categories":["[[University notes]]"],"dg-publish":true,"Studying":3,"Review Status":true,"permalink":"/membrane-and-it-s-phospholipids/","dgPassFrontmatter":true,"ctime":"2026-11-24T20:05:56.156+03:30","mtime":"2026-12-28T23:48:33.246+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":11.12,"created":"2026-12-12","categories":["[[📋/University notes]]"],"Studying":3,"Review Status":true}}
 ---
 
 - scientists originally thought the membrane had 3 layers based on electron microscope pictures 
@@ -147,7 +147,7 @@ graph LR
 	2. Rough ER (where proteins are added)(transmembrane proteins are synthesized and inserted co-translationally directly at the Rough ER (via the SRP and Sec61 translocon complex))
 	3. Exocytosis 
 - Prokaryotes don’t have flippase and floppase because their membrane isn’t asymmetric 
-- In SER after new phospholipids are made (and thus being added to the half-membrane that doesn’t touch SER lumen #problem-need-to-ask ) by proteins in the SER membrane, scrambelase moves the phospholipids between the two layers only based on concentration so that the form of the membrane (it’s curves) stays the same
+- In SER after new phospholipids are made (and thus being added to the half-membrane that doesn’t touch SER lumen) by proteins in the SER membrane, scrambelase moves the phospholipids between the two layers only based on concentration so that the form of the membrane (it’s curves) stays the same
 - Membrane asymmetry can be gone due to two reasons:
 	1. Death of the cell (duh)
 	2. Mistakes in flippases and floppases 
