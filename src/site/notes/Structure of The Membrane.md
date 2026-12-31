@@ -1,5 +1,5 @@
 ---
-{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":13.14,"created":"2026-12-13T17:31:06.902+03:30","categories":["[[University notes]]"],"dg-publish":true,"Studying":4,"Review Status":true,"permalink":"/structure-of-the-membrane/","dgPassFrontmatter":true,"ctime":"2026-12-13T17:31:06.902+03:30","mtime":"2026-12-28T23:50:09.227+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":13.14,"created":"2026-12-13","categories":["[[📋/University notes]]"],"Studying":4,"Review Status":true}}
+{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":13.14,"created":"2026-12-13T17:31:06.902+03:30","categories":["[[University notes]]"],"dg-publish":true,"Studying":4,"Review Status":true,"permalink":"/structure-of-the-membrane/","dgPassFrontmatter":true,"ctime":"2026-12-13T17:31:06.902+03:30","mtime":"2026-12-31T23:12:54.722+03:30","dg-note-properties":{"Course":"[[CMB I]]","Subject":["[[CMB]]"],"Professor":"[[Dr. Safarian]]","Session/s":13.14,"created":"2026-12-13","categories":["[[📋/University notes]]"],"Studying":4,"Review Status":true}}
 ---
 
 - ![Approximate lipid compositions of different cell membranes.png](/img/user/Approximate%20lipid%20compositions%20of%20different%20cell%20membranes.png)
@@ -41,10 +41,10 @@
 		e.g., Sodium dodecyl sulfate (SDS), Triton X-100, $\beta$-octylglucoside (the last two are not charged) 
 			SDS is charged, and thus can damage the proteins 
 		$^{\text{Figure 10–27}}$ *Solubilizing a membrane  protein with a mild nonionic detergent.*  The detergent disrupts the lipid bilayer  and brings the protein into solution as  protein–lipid–detergent complexes. The  phospholipids in the membrane are also  solubilized by the detergent, as lipiddetergent micelles.![Solubilizing a membrane  protein with a mild nonionic detergent.jpeg](/img/user/Solubilizing%20a%20membrane%20%20protein%20with%20a%20mild%20nonionic%20detergent.jpeg)
-- Affinity chromatography #problem-need-to-ask is this name correct?
-	1. Solubilizing a membrane  protein with a mild nonionic detergent
-	2. Separating the specific protein you want (purifying) 
-	3. Depending on the protein, you might need more purification
+- solubilization, purification, and reconstitution of functional membrane proteins using mild non-ionic detergents:
+	1. **Solubilization**:Solubilizing a membrane  protein with a mild nonionic detergent
+	2. **Purifying/Affinity chromatography**: Separating the specific protein you want
+	3. **Reconstruction**: Depending on the protein, you might need more purification
 	![The use of mild nonionic detergents for solunilizing, purifying, and reconstituting functional membrane protein systems.jpeg](/img/user/The%20use%20of%20mild%20nonionic%20detergents%20for%20solunilizing,%20purifying,%20and%20reconstituting%20functional%20membrane%20protein%20systems.jpeg)
 - Prenyl chain : from isoprel unit’s bonding to eachother 
 - Prenyl groups are isoprenoid lipid chains — farnesyl (15-carbon, 3 isoprene units) or geranylgeranyl (20-carbon, 4 isoprene units) — covalently attached via a thioether bond to a cysteine residue near the C-terminus of the target protein, anchoring it to the membrane.
@@ -79,16 +79,17 @@
 	
 - $^{\text{Figure 10–20}}$ *Using hydropathy plots to  localize potential α-helical membranespanning segments in a polypeptide  chain.* The free energy needed to transfer  successive segments of a polypeptide  chain from a nonpolar solvent to water is  calculated from the amino acid composition  of each segment using data obtained from  model compounds. This calculation is  made for segments of a fixed size (usually  around 10–20 amino acids), beginning with  each successive amino acid in the chain.  The “hydropathy index” of the segment  is plotted on the Y axis as a function of  its location in the chain. A positive value  indicates that free energy is required for  transfer to water (i.e., the segment is  hydrophobic), and the value assigned is  an index of the amount of energy needed.  Peaks in the hydropathy index appear at  the positions of hydrophobic segments  in the amino acid sequence. (A and B)  Hydropathy plots for two membrane  proteins that are discussed later in this  chapter. Glycophorin (A) has a single  membrane-spanning α helix, and one  corresponding peak in the hydropathy  plot. Bacteriorhodopsin (B) has seven  membrane-spanning α helices and seven  corresponding peaks in the hydropathy  plot. (A, adapted from D. Eisenberg, Annu.  Rev. Biochem. 53:595–624, 1984. With  permission from Annual Reviews.)![Hydropathy plots example.jpeg](/img/user/Hydropathy%20plots%20example.jpeg)
 	- With hydropathy plots you can tell which amino acids are inside the membrane
-- #problem-need-to-ask is this for drawing the hydropathy plots? Or is it like used for something else after knowing the hydropathy plots?
+- For drawing the hydropathy plots:
 ![Alanine hydropathy experiment.jpeg](/img/user/Alanine%20hydropathy%20experiment.jpeg)
 	- $\Delta$G for Alanine going form octanol to water ($\Delta$G$_{\text{transfer}}$) = $\Delta G _{\text{dissolution 2}}$ - $\Delta G _{\text{dissolution 1}}$ $\gg$ 0
 		Which means it doesn’t want to go from octanol to water and:
 			$\Delta$G for Alanine going form *water* to *octanol* ($\Delta$G$_{\text{transfer}}$) = $\Delta G _{\text{dissolution 1}}$ - $\Delta G _{\text{dissolution 2}}$ $\ll$ 0
+	this is exactly how hydropathy plots get built. The octanol/water transfer free energies (as in your Alanine example) are the raw per-amino-acid values that make up hydropathy scales (e.g., Kyte–Doolittle); the plot is just those values averaged over a sliding window and graphed by position. Not a separate downstream use — it's the direct source data for the plot.
 - $\Delta G _{\text{transfer from water to octanol}}$ for amino acids:
 	if positive => hydrophile
 	If negative => hydrophobe 
 		If the $\sum\Delta G _{\text{transfer from water to octanol}}$ of all the amino acids in a chain is negative => it is mostly hydrophobe 
-- Metaanalysis #problem-need-to-ask meaning?
+- Metaanalysis = a quantitative statistical method that combines, aggregates, and analyzes data from multiple independent studies that addressed the same scientific question. Instead of relying on a single experiment from one laboratory, researchers pool the dataset of dozens of published papers to extract a stronger, statistically reliable overall conclusion
 - $^{\text{Figure 10–22}}$ *Steps in the folding of a  multipass transmembrane protein.* When a newly synthesized transmembrane  α helix is released into the lipid bilayer, it is  initially surrounded by lipid molecules. As  the protein folds, contacts between the  helices displace some of the lipid molecules  surrounding the helices.
 	![folding of multipass transmembrane protein.jpeg](/img/user/folding%20of%20multipass%20transmembrane%20protein.jpeg)
 - $^{\text{Figure 10–23}}$ *β barrels formed from  different numbers of β strands.*  (A) The E. coli OmpA protein serves as a  receptor for a bacterial virus. (B) The E. coli  OMPLA protein is an enzyme (a lipase) that  hydrolyzes lipid molecules. The amino acids  that catalyze the enzymatic reaction (shown  in red) protrude from the outside surface of  the barrel. (C) A porin from the bacterium  Rhodobacter capsulatus forms a waterfilled pore across the outer membrane.  The diameter of the channel is restricted  by loops (shown in blue) that protrude into  the channel. (D) The E. coli FepA protein  transports iron ions. The inside of the barrel  is completely filled by a globular protein  domain (shown in blue) that contains an  iron-binding site (not shown). 
